@@ -1,0 +1,20 @@
+# Patri on personal-vm. Always run with the project name:
+#   docker compose -p patri up -d --build
+# Follows Deployment-Guide.md section 4: project name "patri", restart unless-stopped,
+# port bound to 127.0.0.1 only (Caddy is the public entry), /health, no resource limits.
+name: patri
+
+services:
+  web:
+    build:
+      context: .
+      args:
+        EXPO_PUBLIC_ENABLE_PHONE_OTP: ${EXPO_PUBLIC_ENABLE_PHONE_OTP:-false}
+        EXPO_PUBLIC_ENABLE_APPLE_SIGNIN: ${EXPO_PUBLIC_ENABLE_APPLE_SIGNIN:-false}
+    image: patri-web:${PATRI_IMAGE_TAG:-latest}
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${PATRI_PORT:-8160}:80"
+    env_file:
+      - path: .env
+        required: false
