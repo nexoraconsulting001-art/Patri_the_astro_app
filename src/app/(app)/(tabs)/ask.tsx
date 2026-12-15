@@ -12,7 +12,7 @@ import { colors, fonts } from '@/theme';
 
 export default function Ask() {
   const { state, dispatch, t } = useStore();
-  const { profile, chart, day } = useActiveChart();
+  const { profile, chart, day, now } = useActiveChart();
   const [q, setQ] = useState('');
   const [message, setMessage] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -25,7 +25,7 @@ export default function Ask() {
   );
 
   if (!profile || !chart || !state.bank) return null;
-  const bank = applyWeeklyTrim(state.bank, Date.now());
+  const bank = applyWeeklyTrim(state.bank, now);
   const expiring = expiringAtNextTrim(bank);
   const history = state.history.filter((h) => h.profileId === profile.id);
 

@@ -45,12 +45,12 @@ function VerseCard({ verse, who, testID }: { verse: Verse; who: string; testID: 
 
 export default function Samvad() {
   const { state, dispatch, t } = useStore();
-  const { chart, day } = useActiveChart();
+  const { chart, day, now } = useActiveChart();
   const [shareNote, setShareNote] = useState(false);
   if (!chart) return null;
   const lastQuestion = state.history[0]?.question ?? t('samvad.defaultQuestion');
   const result = services.explanation.samvad(lastQuestion, services.rules.findings(chart, day), state.language);
-  const sankalp = sankalpForToday(state, Date.now());
+  const sankalp = sankalpForToday(state, now);
   const lang = state.language;
 
   return (

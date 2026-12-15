@@ -9,10 +9,9 @@ import { colors, fonts } from '@/theme';
 
 export default function Kundli() {
   const { state, t } = useStore();
-  const { profile, chart } = useActiveChart();
+  const { profile, chart, day: today } = useActiveChart();
   if (!profile || !chart) return null;
   const hi = state.language === 'hi';
-  const today = new Date().toISOString().slice(0, 10);
   const signName = (i: number) => (hi ? RASHI[i].hi : RASHI[i].en);
 
   return (

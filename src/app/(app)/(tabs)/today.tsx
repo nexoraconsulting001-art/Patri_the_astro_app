@@ -11,7 +11,7 @@ import { colors, fonts } from '@/theme';
 
 export default function Today() {
   const { state, dispatch, t } = useStore();
-  const { profile, chart, day } = useActiveChart();
+  const { profile, chart, day, now } = useActiveChart();
 
   // Viewing Today earns at most one question per IST day (tests P1-08, P1-09).
   useFocusEffect(
@@ -25,7 +25,7 @@ export default function Today() {
   const rashifal = services.calculation.rashifal(chart.rashi, day);
   const panchang = services.calculation.panchang(day, profile.birth.place);
   const rashi = RASHI[chart.rashi];
-  const dateLabel = new Date().toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
+  const dateLabel = new Date(now).toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
   const notice = state.lastTodayNotice;
   const sankalp = state.sankalp;
   const yesterdaySankalp = sankalp && sankalp.day < day && sankalp.followedThrough === undefined ? sankalp : null;
@@ -49,7 +49,7 @@ export default function Today() {
       {yesterdaySankalp ? (
         <Card testID="today-sankalp">
           <Heading>{t('today.sankalpTitle')}</Heading>
-          <Body>"{yesterdaySankalp.text}"</Body>
+          <Body>“{yesterdaySankalp.text}”</Body>
           <Row style={{ marginTop: 8 }}>
             <Button label={t('today.didIt')} testID="sankalp-yes" onPress={() => dispatch({ type: 'answerSankalp', followedThrough: true })} />
             <Button variant="secondary" label={t('today.notYet')} onPress={() => dispatch({ type: 'answerSankalp', followedThrough: false })} />

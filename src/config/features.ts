@@ -14,12 +14,23 @@ function isOn(v: string | undefined): boolean {
   return v === 'true' || v === '1';
 }
 
-export function getFeatureFlags(): FeatureFlags {
+export type FlagEnv = Record<string, string | undefined>;
+
+/** Pure: turns configuration values into switches. */
+export function readFeatureFlags(env: FlagEnv): FeatureFlags {
   return {
     googleSignIn: true,
-    phoneOtp: isOn(process.env.EXPO_PUBLIC_ENABLE_PHONE_OTP),
-    appleSignIn: isOn(process.env.EXPO_PUBLIC_ENABLE_APPLE_SIGNIN),
+    phoneOtp: isOn(env.EXPO_PUBLIC_ENABLE_PHONE_OTP),
+    appleSignIn: isOn(env.EXPO_PUBLIC_ENABLE_APPLE_SIGNIN),
   };
+}
+
+export function getFeatureFlags(): FeatureFlags {
+  // Expo inlines EXPO_PUBLIC_* values at build time, so each must be read by its full name.
+  return readFeatureFlags({
+    EXPO_PUBLIC_ENABLE_PHONE_OTP: process.env.EXPO_PUBLIC_ENABLE_PHONE_OTP,
+    EXPO_PUBLIC_ENABLE_APPLE_SIGNIN: process.env.EXPO_PUBLIC_ENABLE_APPLE_SIGNIN,
+  });
 }
 
 export const APP_NAME = 'Patri';
