@@ -1,0 +1,34 @@
+import { Redirect, Stack } from 'expo-router';
+import { Loading } from '@/components/Loading';
+import { useStore } from '@/state/AppStore';
+import { colors, fonts } from '@/theme';
+
+/** Every screen in this group needs a signed-in user with birth details (test P1-02). */
+export default function AppLayout() {
+  const { state, hydrated, t } = useStore();
+  if (!hydrated) return <Loading />;
+  if (!state.user) return <Redirect href="/sign-in" />;
+  if (state.profiles.length === 0) return <Redirect href="/birth-details" />;
+  return (
+    <Stack
+      screenOptions={{
+        headerStyle: { backgroundColor: colors.bg },
+        headerTintColor: colors.maroon,
+        headerTitleStyle: { fontFamily: fonts.heading },
+        headerBackTitle: t('common.back'),
+        contentStyle: { backgroundColor: colors.bg },
+      }}
+    >
+      <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+      <Stack.Screen name="menu" options={{ title: t('menu.title') }} />
+      <Stack.Screen name="milan" options={{ title: t('milan.title') }} />
+      <Stack.Screen name="reports" options={{ title: t('reports.title') }} />
+      <Stack.Screen name="saved-verses" options={{ title: t('saved.title') }} />
+      <Stack.Screen name="settings" options={{ title: t('settings.title') }} />
+      <Stack.Screen name="help" options={{ title: t('help.title') }} />
+      <Stack.Screen name="family-add" options={{ title: t('family.addTitle') }} />
+      <Stack.Screen name="recite/[id]" options={{ title: '' }} />
+      <Stack.Screen name="calculators/[slug]" options={{ title: t('calc.title') }} />
+    </Stack>
+  );
+}
