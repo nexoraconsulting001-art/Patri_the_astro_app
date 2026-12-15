@@ -3,8 +3,8 @@ import { activeProfile, canAsk, hasCompletedSignup, initialState, reducer, sanka
 
 const ist = (s: string) => new Date(`${s}+05:30`).getTime();
 const user: User = { id: 'u1', name: '', email: 'a@example.com', mobile: null, provider: 'google', language: 'en', createdAt: 0 };
-const self: Profile = { id: 'p1', userId: 'u1', name: 'Ananya', relation: 'self', gender: 'female', birth: { date: '1995-08-21', time: '06:45', timeUnknown: false, place: 'Pune' } };
-const papa: Profile = { ...self, id: 'p2', name: 'Ramesh', relation: 'father', birth: { date: '1965-01-10', time: null, timeUnknown: true, place: 'Nagpur' } };
+const self: Profile = { id: 'p1', userId: 'u1', name: 'Ananya', relation: 'self', gender: 'female', birth: { date: '1995-08-21', time: '06:45', timeUnknown: false, place: 'Pune', placeId: 1259229, lat: 18.5196, lon: 73.8554, timeZone: 'Asia/Kolkata' } };
+const papa: Profile = { ...self, id: 'p2', name: 'Ramesh', relation: 'father', birth: { date: '1965-01-10', time: null, timeUnknown: true, place: 'Nagpur', placeId: 1259229, lat: 18.5196, lon: 73.8554, timeZone: 'Asia/Kolkata' } };
 
 function signedUp(now = ist('2026-12-15T10:00:00')): AppState {
   let s = reducer(initialState, { type: 'signedIn', user });

@@ -7,6 +7,11 @@ export interface BirthForm {
   time: string; // HH:MM
   timeUnknown: boolean;
   place: string;
+  /** Set only when a place is chosen from the search list */
+  placeId: number | null;
+  lat: number | null;
+  lon: number | null;
+  timeZone: string | null;
   gender: Gender | '';
   relation?: Relation;
 }
@@ -33,7 +38,7 @@ export function validateBirthForm(f: BirthForm, now: Date = new Date()): BirthEr
   }
 
   if (!f.place.trim()) e.place = 'err.placeRequired';
-  else if (f.place.trim().length < 2) e.place = 'err.placeInvalid';
+  else if (f.placeId === null || f.lat === null || f.lon === null || !f.timeZone) e.place = 'err.placePick';
 
   if (!f.gender) e.gender = 'err.genderRequired';
   return e;

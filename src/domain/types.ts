@@ -26,7 +26,13 @@ export interface BirthDetails {
   /** HH:MM, 24-hour, or null when the time is unknown */
   time: string | null;
   timeUnknown: boolean;
+  /** Display label, e.g. "Pune, Maharashtra" */
   place: string;
+  /** GeoNames id, coordinates and IANA time zone of the chosen place */
+  placeId: number | null;
+  lat: number | null;
+  lon: number | null;
+  timeZone: string | null;
 }
 
 export interface Profile {

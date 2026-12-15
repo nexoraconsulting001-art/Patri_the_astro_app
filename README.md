@@ -36,6 +36,10 @@ GitHub Actions runs all of this on every push; see `.github/workflows/ci.yml`. D
 | `e2e/` | Playwright tests for P1-01 to P1-14. |
 | `deploy/`, `Dockerfile`, `docker-compose.yml` | Web deploy for personal-vm (project `patri`, port 8160). |
 
+## Place data
+
+Birth places come from the GeoNames city list (every Indian place with 1,000+ people, and places elsewhere with 15,000+), with coordinates and IANA time zone. It is offline: `src/data/places.generated.json`, rebuilt with `node scripts/build-places.mjs` from the pinned `i18n-cities` package. **Place data © [GeoNames](https://www.geonames.org/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**; the credit is also shown under the place field.
+
 ## Phase 1 rules worth knowing
 
 - Question bank: 3 at signup; +1 for each India-time day Today is viewed (the signup day is covered by the welcome 3); every Monday 00:00 IST any balance above 3 is trimmed to 3; never topped up.

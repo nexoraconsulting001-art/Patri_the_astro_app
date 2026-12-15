@@ -1,7 +1,7 @@
 import { useLocalSearchParams } from 'expo-router';
 import React, { useState } from 'react';
 import { Body, Card, Heading, SampleMark, Screen, Title } from '@/components/ui';
-import { BirthFormView } from '@/components/BirthFormView';
+import { BirthFormView, birthFromForm } from '@/components/BirthFormView';
 import { CALCULATORS } from '@/data/catalog';
 import { NAKSHATRA, RASHI } from '@/domain/astro';
 import { pick } from '@/i18n';
@@ -24,7 +24,7 @@ export default function Calculator() {
         onSubmit={(f) => {
           const c = services.calculation.chart({
             id: 'calc', userId: 'calc', name: f.name, relation: 'other', gender: f.gender || 'other',
-            birth: { date: f.date, time: f.timeUnknown ? null : f.time, timeUnknown: f.timeUnknown, place: f.place },
+            birth: birthFromForm(f),
           });
           setResult(`${RASHI[c.rashi].en} · ${NAKSHATRA[c.nakshatra]} · ${c.current.maha}–${c.current.antar}`);
         }}

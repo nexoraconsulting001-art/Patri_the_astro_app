@@ -6,6 +6,7 @@ import { hasErrors, validateBirthForm, type BirthErrors, type BirthForm } from '
 import { useStore } from '@/state/AppStore';
 import { colors, fonts } from '@/theme';
 import { DateTimeField } from './DateTimeField';
+import { PlaceField } from './PlaceField';
 import { Body, Button, Chip, Field, Row, styles } from './ui';
 
 const RELATIONS: Relation[] = ['father', 'mother', 'partner', 'child', 'sibling', 'other'];
@@ -19,7 +20,7 @@ export function BirthFormView({
   showRelation?: boolean;
 }) {
   const { t } = useStore();
-  const [f, setF] = useState<BirthForm>({ name: '', mobile: '', date: '', time: '', timeUnknown: false, place: '', gender: '', relation: showRelation ? 'other' : 'self' });
+  const [f, setF] = useState<BirthForm>({ name: '', mobile: '', date: '', time: '', timeUnknown: false, place: '', placeId: null, lat: null, lon: null, timeZone: null, gender: '', relation: showRelation ? 'other' : 'self' });
   const [errors, setErrors] = useState<BirthErrors>({});
   const [today] = useState(() => toDateString(new Date()));
   const set = (patch: Partial<BirthForm>) => setF((x) => ({ ...x, ...patch }));
@@ -89,7 +90,12 @@ export function BirthFormView({
         <Text style={{ fontFamily: fonts.body, color: colors.ink }}>{t('birth.timeUnknown')}</Text>
       </Pressable>
       {f.timeUnknown ? <Body muted style={{ fontSize: 13, marginBottom: 12 }}>{t('birth.timeUnknownNote')}</Body> : null}
-      <Field label={t('birth.place')} testID="field-place" value={f.place} onChangeText={(place) => set({ place })} error={err('place')} placeholder="Pune, Maharashtra" />
+      <PlaceField
+        testID="field-place"
+        value={{ place: f.place, placeId: f.placeId, lat: f.lat, lon: f.lon, timeZone: f.timeZone }}
+        onChange={(v) => set(v)}
+        error={err('place')}
+      />
       <View style={{ marginBottom: 14 }}>
         <Text style={styles.label}>{t('birth.gender')}</Text>
         <Row>
@@ -106,6 +112,20 @@ export function BirthFormView({
       <Button label={submitLabel} testID="birth-submit" onPress={submit} />
     </View>
   );
+}
+
+/** Birth details as stored on a profile. */
+export function birthFromForm(f: BirthForm) {
+  return {
+    date: f.date,
+    time: f.timeUnknown ? null : f.time,
+    timeUnknown: f.timeUnknown,
+    place: f.place.trim(),
+    placeId: f.placeId,
+    lat: f.lat,
+    lon: f.lon,
+    timeZone: f.timeZone,
+  };
 }
 
 let counter = 0;

@@ -1,6 +1,6 @@
 import { hasErrors, isValidDate, validateBirthForm, type BirthForm } from '../validation';
 
-const ok: BirthForm = { name: 'Ananya', mobile: '', date: '1995-08-21', time: '06:45', timeUnknown: false, place: 'Pune', gender: 'female' };
+const ok: BirthForm = { name: 'Ananya', mobile: '', date: '1995-08-21', time: '06:45', timeUnknown: false, place: 'Pune, Maharashtra', placeId: 1259229, lat: 18.5196, lon: 73.8554, timeZone: 'Asia/Kolkata', gender: 'female' };
 const now = new Date('2026-12-15T00:00:00Z');
 
 describe('P1-06 birth details validation', () => {
@@ -8,7 +8,7 @@ describe('P1-06 birth details validation', () => {
     expect(validateBirthForm(ok, now)).toEqual({});
   });
   it('gives a message per missing field', () => {
-    const e = validateBirthForm({ ...ok, date: '', time: '', place: '' }, now);
+    const e = validateBirthForm({ ...ok, date: '', time: '', place: '', placeId: null, lat: null, lon: null, timeZone: null }, now);
     expect(e).toEqual({ date: 'err.dateRequired', time: 'err.timeRequired', place: 'err.placeRequired' });
     expect(hasErrors(e)).toBe(true);
   });
@@ -29,6 +29,9 @@ describe('P1-06 birth details validation', () => {
     expect(validateBirthForm({ ...ok, mobile: '' }, now).mobile).toBeUndefined();
     expect(validateBirthForm({ ...ok, mobile: '+91 98765 43210' }, now).mobile).toBeUndefined();
     expect(validateBirthForm({ ...ok, mobile: '12345' }, now).mobile).toBe('err.mobileInvalid');
+  });
+  it('P1-06: a typed place that was not chosen from the list is refused', () => {
+    expect(validateBirthForm({ ...ok, place: 'Puneeee', placeId: null, lat: null, lon: null, timeZone: null }, now).place).toBe('err.placePick');
   });
   it('requires name and gender', () => {
     expect(validateBirthForm({ ...ok, name: ' ', gender: '' }, now)).toEqual({ name: 'err.nameRequired', gender: 'err.genderRequired' });

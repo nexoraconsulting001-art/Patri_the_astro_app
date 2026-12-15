@@ -22,7 +22,7 @@ export async function signUp(page: Page, o: SignUpOptions = {}) {
   if (o.mobile) await byId(page, 'field-mobile').fill(o.mobile);
   await byId(page, 'field-date').fill(o.date ?? '1995-08-21');
   await byId(page, 'field-time').fill(o.time ?? '06:45');
-  await byId(page, 'field-place').fill(o.place ?? 'Pune');
+  await choosePlace(page, o.place ?? 'Pune');
   await byId(page, 'gender-female').click();
   await byId(page, 'birth-submit').click();
   await expect(page).toHaveURL(/\/today$/);
@@ -38,3 +38,10 @@ export async function balanceOnAsk(page: Page): Promise<string> {
 
 /** A fixed IST time as a Date, for page.clock. */
 export const ist = (s: string) => new Date(`${s}+05:30`);
+
+/** Types into the place search and picks the first suggestion. */
+export async function choosePlace(page: Page, query: string) {
+  await byId(page, 'field-place').fill(query);
+  await byId(page, 'place-option-0').click();
+  await expect(byId(page, 'field-place-chosen')).toBeVisible();
+}

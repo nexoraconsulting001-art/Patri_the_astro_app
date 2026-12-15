@@ -1,8 +1,8 @@
 import type { Profile } from '@/domain/types';
 import { placeholderCalculation, placeholderExplanation, placeholderPayment, placeholderRules } from '../placeholder';
 
-const a: Profile = { id: 'p1', userId: 'u', name: 'A', relation: 'self', gender: 'female', birth: { date: '1995-08-21', time: '06:45', timeUnknown: false, place: 'Pune' } };
-const b: Profile = { ...a, id: 'p2', name: 'B', birth: { date: '1993-03-02', time: '22:10', timeUnknown: false, place: 'Delhi' } };
+const a: Profile = { id: 'p1', userId: 'u', name: 'A', relation: 'self', gender: 'female', birth: { date: '1995-08-21', time: '06:45', timeUnknown: false, place: 'Pune', placeId: 1259229, lat: 18.5196, lon: 73.8554, timeZone: 'Asia/Kolkata' } };
+const b: Profile = { ...a, id: 'p2', name: 'B', birth: { date: '1993-03-02', time: '22:10', timeUnknown: false, place: 'Delhi', placeId: 1259229, lat: 18.5196, lon: 73.8554, timeZone: 'Asia/Kolkata' } };
 
 describe('placeholder services (P1-14: always marked as sample)', () => {
   it('returns the same chart for the same input', () => {

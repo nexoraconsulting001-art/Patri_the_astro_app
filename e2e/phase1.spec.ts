@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { balanceOnAsk, byId, ist, signUp } from './helpers';
+import { balanceOnAsk, byId, choosePlace, ist, signUp } from './helpers';
 
 test.describe('Phase 1: app structure', () => {
   test('P1-01 layout fits the window with nothing overflowing', async ({ page }) => {
@@ -93,6 +93,26 @@ test.describe('Phase 1: app structure', () => {
     // "I don't know" hides the time picker.
     await byId(page, 'field-time-unknown').click();
     await expect(page.getByTestId('field-time')).toHaveCount(0);
+  });
+
+  test('place search gives coordinates and time zone, and a typed place must be chosen', async ({ page }) => {
+    await page.goto('/sign-in');
+    await byId(page, 'signin-google').click();
+    await byId(page, 'field-place').fill('Aurangabad, Bihar');
+    await expect(byId(page, 'place-option-0')).toContainText('Bihar');
+    await byId(page, 'place-option-0').click();
+    await expect(byId(page, 'field-place')).toHaveValue(/Bihar/);
+    await expect(byId(page, 'field-place-chosen')).toContainText('Asia/Kolkata');
+    // Births abroad keep their own time zone.
+    await byId(page, 'field-place').fill('London, United Kingdom');
+    await byId(page, 'place-option-0').click();
+    await expect(byId(page, 'field-place-chosen')).toContainText('Europe/London');
+    // Typing without choosing is refused.
+    await byId(page, 'field-place').fill('Zzqx town');
+    await expect(byId(page, 'field-place-none')).toBeVisible();
+    await byId(page, 'birth-submit').click();
+    await expect(byId(page, 'field-place-error')).toBeVisible();
+    await expect(byId(page, 'geonames-credit')).toContainText('GeoNames');
   });
 
   test('P1-07 every tab and menu item opens, and back returns', async ({ page }) => {
@@ -216,7 +236,7 @@ test.describe('Phase 1: app structure', () => {
     await byId(page, 'relation-father').click();
     await byId(page, 'field-date').fill('1965-01-10');
     await byId(page, 'field-time-unknown').click();
-    await byId(page, 'field-place').fill('Nagpur');
+    await choosePlace(page, 'Nagpur');
     await byId(page, 'gender-male').click();
     await byId(page, 'birth-submit').click();
     await expect(byId(page, 'family-Ramesh')).toBeVisible();

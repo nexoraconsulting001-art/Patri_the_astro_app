@@ -1,6 +1,6 @@
 import { Redirect, useRouter } from 'expo-router';
 import React from 'react';
-import { BirthFormView, newId } from '@/components/BirthFormView';
+import { BirthFormView, birthFromForm, newId } from '@/components/BirthFormView';
 import { Loading } from '@/components/Loading';
 import { Body, Card, Screen, Title } from '@/components/ui';
 import { useStore } from '@/state/AppStore';
@@ -41,7 +41,7 @@ export default function BirthDetails() {
               name: f.name.trim(),
               relation: 'self',
               gender: f.gender || 'other',
-              birth: { date: f.date, time: f.timeUnknown ? null : f.time, timeUnknown: f.timeUnknown, place: f.place.trim() },
+              birth: birthFromForm(f),
             },
           });
           router.replace('/today');
