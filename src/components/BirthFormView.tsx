@@ -1,9 +1,11 @@
 import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import type { Gender, Relation } from '@/domain/types';
+import { toDateString } from '@/domain/dateFormat';
 import { hasErrors, validateBirthForm, type BirthErrors, type BirthForm } from '@/domain/validation';
 import { useStore } from '@/state/AppStore';
 import { colors, fonts } from '@/theme';
+import { DateTimeField } from './DateTimeField';
 import { Body, Button, Chip, Field, Row, styles } from './ui';
 
 const RELATIONS: Relation[] = ['father', 'mother', 'partner', 'child', 'sibling', 'other'];
@@ -19,6 +21,7 @@ export function BirthFormView({
   const { t } = useStore();
   const [f, setF] = useState<BirthForm>({ name: '', mobile: '', date: '', time: '', timeUnknown: false, place: '', gender: '', relation: showRelation ? 'other' : 'self' });
   const [errors, setErrors] = useState<BirthErrors>({});
+  const [today] = useState(() => toDateString(new Date()));
   const set = (patch: Partial<BirthForm>) => setF((x) => ({ ...x, ...patch }));
   const err = (k: keyof BirthErrors) => (errors[k] ? t(errors[k]!) : undefined);
 
@@ -53,9 +56,27 @@ export function BirthFormView({
           </Row>
         </View>
       ) : null}
-      <Field label={t('birth.date')} testID="field-date" value={f.date} onChangeText={(date) => set({ date })} error={err('date')} placeholder="1995-08-21" />
+      <DateTimeField
+        mode="date"
+        label={t('birth.date')}
+        testID="field-date"
+        value={f.date}
+        onChange={(date) => set({ date })}
+        error={err('date')}
+        placeholder={t('birth.datePick')}
+        min="1900-01-01"
+        max={today}
+      />
       {!f.timeUnknown ? (
-        <Field label={t('birth.time')} testID="field-time" value={f.time} onChangeText={(time) => set({ time })} error={err('time')} placeholder="06:45" />
+        <DateTimeField
+          mode="time"
+          label={t('birth.time')}
+          testID="field-time"
+          value={f.time}
+          onChange={(time) => set({ time })}
+          error={err('time')}
+          placeholder={t('birth.timePick')}
+        />
       ) : null}
       <Pressable
         accessibilityRole="checkbox"

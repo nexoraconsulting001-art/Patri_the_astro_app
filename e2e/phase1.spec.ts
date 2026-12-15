@@ -72,6 +72,29 @@ test.describe('Phase 1: app structure', () => {
     await expect(byId(page, 'field-time-error')).toBeVisible();
   });
 
+  test('birth date and time use the browser date and time pickers', async ({ page }) => {
+    await page.clock.install({ time: new Date('2026-12-15T10:00:00+05:30') });
+    await page.goto('/sign-in');
+    await byId(page, 'signin-google').click();
+    const date = byId(page, 'field-date');
+    const time = byId(page, 'field-time');
+    await expect(date).toHaveAttribute('type', 'date');
+    await expect(date).toHaveAttribute('max', '2026-12-15');
+    await expect(date).toHaveAttribute('min', '1900-01-01');
+    await expect(time).toHaveAttribute('type', 'time');
+    await date.fill('1995-08-21');
+    await time.fill('18:45');
+    await expect(date).toHaveValue('1995-08-21');
+    await expect(time).toHaveValue('18:45');
+    // A future date typed past the picker is still refused by validation.
+    await date.fill('2030-01-01');
+    await byId(page, 'birth-submit').click();
+    await expect(byId(page, 'field-date-error')).toBeVisible();
+    // "I don't know" hides the time picker.
+    await byId(page, 'field-time-unknown').click();
+    await expect(page.getByTestId('field-time')).toHaveCount(0);
+  });
+
   test('P1-07 every tab and menu item opens, and back returns', async ({ page }) => {
     await signUp(page);
     for (const tab of ['ask', 'samvad', 'kundli', 'family', 'today']) {
