@@ -1,5 +1,6 @@
-import type { Profile, User } from '@/domain/types';
-import { activeProfile, canAsk, hasCompletedSignup, initialState, reducer, sankalpForToday, type AppState } from '../model';
+import { SAMPLE_VERSES } from '@/data/verses';
+import type { Profile, SamvadEntry, User } from '@/domain/types';
+import { activeProfile, canAsk, hasCompletedSignup, initialState, loggedGuidance, migrate, recentGuidanceVerseIds, reducer, sankalpForToday, type AppState } from '../model';
 
 const ist = (s: string) => new Date(`${s}+05:30`).getTime();
 const user: User = { id: 'u1', name: '', email: 'a@example.com', mobile: null, provider: 'google', language: 'en', createdAt: 0 };
@@ -47,12 +48,13 @@ describe('P1-09/P1-11 through the reducer', () => {
   it('asking spends one and records history; at zero nothing is recorded', () => {
     let s = signedUp();
     s = { ...s, bank: { ...s.bank!, balance: 1 } };
-    const entry = { id: 'q1', profileId: 'p1', question: 'Q?', answer: 'A', verseRefs: [], askedAt: 0, isSample: true };
-    s = reducer(s, { type: 'askAnswered', entry, now: ist('2026-12-15T12:00:00') });
+    const answer = { question: 'Q?', headline: 'H', reading: 'R', points: [], timing: '', verse: SAMPLE_VERSES[0], verseWhy: '', guidance: 'G', isSample: true };
+    const entry: SamvadEntry = { id: 'q1', profileId: 'p1', question: 'Q?', answer, askedAt: 0, isSample: true };
+    s = reducer(s, { type: 'samvadAnswered', entry, now: ist('2026-12-15T12:00:00') });
     expect(s.bank?.balance).toBe(0);
     expect(s.history).toHaveLength(1);
     expect(canAsk(s, ist('2026-12-15T12:01:00'))).toBe(false);
-    s = reducer(s, { type: 'askAnswered', entry: { ...entry, id: 'q2' }, now: ist('2026-12-15T12:02:00') });
+    s = reducer(s, { type: 'samvadAnswered', entry: { ...entry, id: 'q2' }, now: ist('2026-12-15T12:02:00') });
     expect(s.history).toHaveLength(1);
     expect(s.bank?.balance).toBe(0);
   });
@@ -82,5 +84,33 @@ describe('saved verses and sankalp', () => {
     const s = reducer(signedUp(), { type: 'setSankalp', text: 'x', done: true, now: ist('2026-12-15T09:00:00') });
     expect(sankalpForToday(s, ist('2026-12-15T22:00:00'))?.done).toBe(true);
     expect(sankalpForToday(s, ist('2026-12-16T00:01:00'))).toBeNull();
+  });
+});
+
+describe('daily guidance log (P4-17)', () => {
+  it('logs once per profile and day, and reports the 14 days before today', () => {
+    let s = signedUp();
+    s = reducer(s, { type: 'logGuidance', entry: { profileId: 'p1', day: '2026-12-15', verseIds: ['a', 'b'] } });
+    s = reducer(s, { type: 'logGuidance', entry: { profileId: 'p1', day: '2026-12-15', verseIds: ['x', 'y'] } });
+    s = reducer(s, { type: 'logGuidance', entry: { profileId: 'p1', day: '2026-12-16', verseIds: ['c', 'd'] } });
+    expect(loggedGuidance(s, 'p1', '2026-12-15')?.verseIds).toEqual(['a', 'b']);
+    expect(recentGuidanceVerseIds(s, 'p1', '2026-12-16')).toEqual(['a', 'b']);
+    expect(recentGuidanceVerseIds(s, 'p2', '2026-12-16')).toEqual([]);
+  });
+});
+
+describe('stored state from the earlier build', () => {
+  it('drops plain-text Ask answers and renames the old Ramayana sample id', () => {
+    const v1 = { ...signedUp(), version: 1, history: [{ id: 'q', profileId: 'p1', question: 'Q', answer: 'old text', verseRefs: [], askedAt: 0, isSample: true }], savedVerses: [{ verseId: 'ramayana-ayodhya-dharma', savedAt: 1 }] };
+    const s = migrate(v1)!;
+    expect(s.version).toBe(2);
+    expect(s.history).toEqual([]);
+    expect(s.guidanceLog).toEqual([]);
+    expect(s.savedVerses[0].verseId).toBe('ramayana-2-19-20');
+    expect(s.profiles).toHaveLength(1);
+  });
+  it('ignores unknown data', () => {
+    expect(migrate(null)).toBeNull();
+    expect(migrate({ version: 9 })).toBeNull();
   });
 });

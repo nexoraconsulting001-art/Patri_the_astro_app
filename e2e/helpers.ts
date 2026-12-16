@@ -29,8 +29,8 @@ export async function signUp(page: Page, o: SignUpOptions = {}) {
   await expect(byId(page, 'screen-today')).toBeVisible();
 }
 
-export async function balanceOnAsk(page: Page): Promise<string> {
-  await page.goto('/ask');
+export async function balanceOnSamvad(page: Page): Promise<string> {
+  await page.goto('/samvad');
   const el = byId(page, 'bank-balance');
   await expect(el).toBeVisible();
   return (await el.innerText()).trim();

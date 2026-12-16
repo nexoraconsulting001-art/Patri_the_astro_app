@@ -34,3 +34,10 @@ export function getFeatureFlags(): FeatureFlags {
 }
 
 export const APP_NAME = 'Patri';
+
+/**
+ * Phase 1 sample build: the verse library holds only placeholder entries that
+ * await scholar review, so pending entries are shown under the sample mark.
+ * Set to false before launch: then only approved verses are served (P4-14).
+ */
+export const SERVE_PENDING_SAMPLE_VERSES = true;

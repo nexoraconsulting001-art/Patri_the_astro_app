@@ -1,9 +1,20 @@
-import type { ReportProduct } from '@/domain/types';
+import type { LifeArea, ReportProduct } from '@/domain/types';
 
-export const SUGGESTED_QUESTIONS = {
-  en: ['When will I get married?', 'Is this a good time to buy a house?', 'How do I handle stress at work?', 'Should I change jobs for a higher salary?'],
-  hi: ['मेरी शादी कब होगी?', 'क्या यह घर खरीदने का अच्छा समय है?', 'काम के तनाव को कैसे संभालूँ?', 'क्या मुझे अधिक वेतन के लिए नौकरी बदलनी चाहिए?'],
-};
+export interface SuggestedQuestion {
+  lifeArea: LifeArea;
+  en: string;
+  hi: string;
+}
+
+/** The question bank shown as suggestions in Samvad. Tapping one fills the box; nothing is spent until it is sent (P6-11). */
+export const SUGGESTED_QUESTIONS: SuggestedQuestion[] = [
+  { lifeArea: 'career', en: 'Will I find a better job this year?', hi: 'क्या इस साल मुझे बेहतर नौकरी मिलेगी?' },
+  { lifeArea: 'marriage', en: 'When will I get married?', hi: 'मेरी शादी कब होगी?' },
+  { lifeArea: 'property', en: 'Is this a good time to buy a house?', hi: 'क्या यह घर खरीदने का अच्छा समय है?' },
+  { lifeArea: 'peace', en: 'How do I handle stress at work?', hi: 'काम के तनाव को कैसे संभालूँ?' },
+  { lifeArea: 'money', en: 'Should I change jobs for a higher salary?', hi: 'क्या मुझे अधिक वेतन के लिए नौकरी बदलनी चाहिए?' },
+  { lifeArea: 'health', en: 'What should I watch for my health this year?', hi: 'इस साल स्वास्थ्य में किस बात का ध्यान रखूँ?' },
+];
 
 export const REPORT_PRODUCTS: ReportProduct[] = [
   { id: 'career-2027', title: { en: 'Career and money 2027', hi: 'करियर और धन 2027' }, blurb: { en: 'Job changes, growth windows, D10 chart', hi: 'नौकरी बदलाव, प्रगति के समय, D10 कुंडली' } },
