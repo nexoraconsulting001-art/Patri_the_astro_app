@@ -21,13 +21,13 @@ export default function AppLayout() {
     >
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
       <Stack.Screen name="menu" options={{ title: t('menu.title') }} />
-      <Stack.Screen name="milan" options={{ title: t('milan.title') }} />
       <Stack.Screen name="reports" options={{ title: t('reports.title') }} />
       <Stack.Screen name="saved-verses" options={{ title: t('saved.title') }} />
       <Stack.Screen name="settings" options={{ title: t('settings.title') }} />
       <Stack.Screen name="help" options={{ title: t('help.title') }} />
       <Stack.Screen name="family-add" options={{ title: t('family.addTitle') }} />
-      <Stack.Screen name="recite/[id]" options={{ title: '' }} />
+      <Stack.Screen name="recite/[id]" options={{ headerShown: false, presentation: 'fullScreenModal' }} />
+      <Stack.Screen name="share" options={{ title: t('share.title') }} />
       <Stack.Screen name="calculators/[slug]" options={{ title: t('calc.title') }} />
     </Stack>
   );

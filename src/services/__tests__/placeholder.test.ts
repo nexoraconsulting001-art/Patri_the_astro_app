@@ -14,7 +14,8 @@ describe('placeholder services (P1-14: always marked as sample)', () => {
     expect(placeholderCalculation.panchang('2026-12-15', 'Pune').isSample).toBe(true);
     expect(placeholderCalculation.milan(a, b).isSample).toBe(true);
     const chart = placeholderCalculation.chart(a);
-    expect(placeholderExplanation.samvad('q', placeholderRules.findings(chart, '2026-12-15'), 'en').isSample).toBe(true);
+    const findings = placeholderRules.findings(chart, '2026-12-15');
+    expect(placeholderExplanation.dailyGuidance({ profileId: 'p1', day: '2026-12-15', findings, recentVerseIds: [] }).isSample).toBe(true);
   });
   it('gives a chart with 9 grahas, the Moon in the rashi, and no lagna when time is unknown', () => {
     const c = placeholderCalculation.chart(a);
@@ -34,11 +35,35 @@ describe('placeholder services (P1-14: always marked as sample)', () => {
     expect(m.total).toBeLessThanOrEqual(36);
     expect(placeholderCalculation.milan(b, a).total).toBe(m.total);
   });
-  it('Samvad uses one Ramayana and one Gita verse with references', () => {
-    const r = placeholderExplanation.samvad('q', [], 'en');
-    expect(r.ram.source).toBe('ramayana');
-    expect(r.krishna.source).toBe('gita');
-    expect(r.krishna.reference).toBe('Bhagavad Gita 2.47');
+  it('daily guidance gives one Ramayana and one Gita verse, the same all day', () => {
+    const findings = placeholderRules.findings(placeholderCalculation.chart(a), '2026-12-16');
+    const input = { profileId: 'p1', day: '2026-12-16', findings, recentVerseIds: [] };
+    const g = placeholderExplanation.dailyGuidance(input);
+    expect(g.ram.source).toBe('ramayana');
+    expect(g.krishna.source).toBe('gita');
+    expect(g.aajKaMarg.en.length).toBeGreaterThan(0);
+    expect(g.aajKaMarg.hi).toMatch(/[ऀ-ॿ]/);
+    expect(placeholderExplanation.dailyGuidance(input)).toEqual(g);
+  });
+  it('P6-10 a Samvad answer has the reading and timing first, then exactly one verse and one guidance line', async () => {
+    const findings = placeholderRules.findings(placeholderCalculation.chart(a), '2026-12-16');
+    const r = await placeholderExplanation.answer('Will I find a better job this year?', findings, 'en');
+    expect(r.headline.length).toBeGreaterThan(0);
+    expect(r.reading.length).toBeGreaterThan(0);
+    expect(r.timing).toMatch(/^Window: \d{4}-\d{2}-\d{2} to \d{4}-\d{2}-\d{2}$/);
+    expect(r.verse.tags.lifeAreas).toContain('career');
+    expect(typeof r.guidance).toBe('string');
+    // No verse text other than the one library verse appears in the answer.
+    const text = [r.headline, r.reading, r.timing, r.verseWhy, r.guidance, ...r.points].join(' ');
+    expect(text).not.toMatch(/[।॥]/);
+    const hi = await placeholderExplanation.answer('मेरी शादी कब होगी?', findings, 'hi');
+    expect(hi.verse.tags.lifeAreas).toContain('marriage');
+    expect(hi.timing).toMatch(/^समय:/);
+  });
+  it('findings carry verse-library triggers and a dasha window', () => {
+    const f = placeholderRules.findings(placeholderCalculation.chart(a), '2026-12-16');
+    expect(f[0].triggers.length).toBeGreaterThan(0);
+    expect(f[0].window?.from).toMatch(/^\d{4}-/);
   });
   it('payments are switched off and charge nothing', async () => {
     await expect(placeholderPayment.buyReport('career-2027', 29)).resolves.toEqual({ ok: false, reason: 'disabled' });

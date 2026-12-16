@@ -46,10 +46,11 @@ export default function TabsLayout() {
         sceneStyle: { backgroundColor: colors.bg },
       }}
     >
+      {/* Bottom menu as in the approved mockup: Today, Kundli, Samvad (centre), Milan, Family. */}
       <Tabs.Screen name="today" options={{ title: t('tab.today'), tabBarButtonTestID: 'tab-today', tabBarIcon: ({ focused }) => <TabGlyph glyph="☀" focused={focused} /> }} />
-      <Tabs.Screen name="ask" options={{ title: t('tab.ask'), tabBarButtonTestID: 'tab-ask', tabBarIcon: ({ focused }) => <TabGlyph glyph="?" focused={focused} /> }} />
-      <Tabs.Screen name="samvad" options={{ title: t('tab.samvad'), tabBarButtonTestID: 'tab-samvad', tabBarIcon: ({ focused }) => <TabGlyph glyph="ॐ" focused={focused} /> }} />
       <Tabs.Screen name="kundli" options={{ title: t('tab.kundli'), tabBarButtonTestID: 'tab-kundli', tabBarIcon: ({ focused }) => <TabGlyph glyph="◇" focused={focused} /> }} />
+      <Tabs.Screen name="samvad" options={{ title: t('tab.samvad'), tabBarButtonTestID: 'tab-samvad', tabBarIcon: ({ focused }) => <TabGlyph glyph="ॐ" focused={focused} /> }} />
+      <Tabs.Screen name="milan" options={{ title: t('tab.milan'), tabBarButtonTestID: 'tab-milan', tabBarIcon: ({ focused }) => <TabGlyph glyph="♡" focused={focused} /> }} />
       <Tabs.Screen name="family" options={{ title: t('tab.family'), tabBarButtonTestID: 'tab-family', tabBarIcon: ({ focused }) => <TabGlyph glyph="❀" focused={focused} /> }} />
     </Tabs>
   );

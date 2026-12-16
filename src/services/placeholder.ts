@@ -5,9 +5,11 @@
  */
 import { GRAHAS, KOOTAS, NAKSHATRA, VIMSHOTTARI } from '@/domain/astro';
 import type {
-  Chart, DashaPeriod, Graha, GrahaPosition, MilanResult, Panchang, Profile, Rashifal, SamvadResult, User,
+  Chart, ChartTrigger, DailyGuidance, DashaPeriod, Graha, GrahaPosition, LifeArea, MilanResult, Panchang, Profile, Rashifal, SamvadAnswer, User,
 } from '@/domain/types';
+import { SERVE_PENDING_SAMPLE_VERSES } from '@/config/features';
 import { SAMPLE_VERSES } from '@/data/verses';
+import { lifeAreaOfQuestion, selectVerse } from '@/domain/verseLibrary';
 import type {
   AuthService, CalculationService, ExplanationService, Finding, PaymentService, RulesService,
 } from './types';
@@ -128,33 +130,122 @@ export const placeholderCalculation: CalculationService = {
   },
 };
 
+const DASHA_TRIGGER: Partial<Record<Graha, ChartTrigger>> = {
+  Saturn: 'saturn-dasha', Jupiter: 'jupiter-dasha', Rahu: 'rahu-dasha', Mars: 'mars-dasha',
+};
+
 export const placeholderRules: RulesService = {
   findings(chart: Chart, day: string): Finding[] {
-    return [
-      { id: `f-${chart.profileId}-${day}-1`, ruleId: 'sample-dasha', text: `Running ${chart.current.maha}–${chart.current.antar} dasha (sample).` },
+    const { maha, antar, from, to } = chart.current;
+    const out: Finding[] = [
+      {
+        id: `f-${chart.profileId}-${day}-dasha`,
+        ruleId: 'sample-dasha',
+        text: { en: `${maha}–${antar} dasha (sample)`, hi: `${maha}–${antar} दशा (नमूना)` },
+        triggers: [DASHA_TRIGGER[maha] ?? 'general'],
+        window: { from, to },
+      },
     ];
+    if (hash(`${chart.profileId}|${day}`) % 3 === 0) {
+      out.push({
+        id: `f-${chart.profileId}-${day}-moon8`,
+        ruleId: 'sample-moon-8th',
+        text: { en: 'Transit Moon in the 8th from your Moon sign (sample)', hi: 'गोचर चंद्र आपकी राशि से 8वें भाव में (नमूना)' },
+        triggers: ['moon-8th-transit'],
+      });
+    }
+    return out;
   },
 };
 
-export const placeholderExplanation: ExplanationService = {
-  async answer(question: string, findings: Finding[], lang) {
-    const f = findings.map((x) => x.text).join(' ');
-    return lang === 'hi'
-      ? `नमूना उत्तर: "${question}" का असली उत्तर आपकी कुंडली के नियमों से चरण 4 में बनेगा। ${f}`
-      : `Sample answer: the real answer to "${question}" will come from your chart's rules in Phase 4. ${f}`;
+/** Sample teaching and daily step for each placeholder verse. Phase 7 replaces these with reviewed text. */
+const VERSE_NOTES: Record<string, { teaching: { en: string; hi: string }; marg: { en: string; hi: string } }> = {
+  'ramayana-2-19-20': {
+    teaching: { en: 'dharma before profit', hi: 'लाभ से पहले धर्म' },
+    marg: { en: 'Stop counting the gain today. Finish one pending task, honestly.', hi: 'आज लाभ का हिसाब छोड़िए। एक अधूरा काम ईमानदारी से पूरा कीजिए।' },
   },
-  samvad(question: string, _findings: Finding[]): SamvadResult {
-    const ram = SAMPLE_VERSES.find((v) => v.source === 'ramayana')!;
-    const krishna = SAMPLE_VERSES.find((v) => v.source === 'gita')!;
+  'ramayana-2-18-30': {
+    teaching: { en: 'keep your word', hi: 'अपना वचन निभाइए' },
+    marg: { en: 'Keep one promise today that you have been putting off.', hi: 'आज एक टाला हुआ वचन पूरा कीजिए।' },
+  },
+  'gita-2-47': {
+    teaching: { en: 'mind the work, not the fruit', hi: 'फल नहीं, कर्म पर ध्यान' },
+    marg: { en: 'Give your full attention to one piece of work today, and let the result be.', hi: 'आज एक काम पर पूरा ध्यान दीजिए, और परिणाम छोड़ दीजिए।' },
+  },
+  'gita-6-5': {
+    teaching: { en: 'lift yourself by your own effort', hi: 'अपने प्रयास से स्वयं को उठाइए' },
+    marg: { en: 'Take one small step today that you have been waiting for someone else to start.', hi: 'आज वह एक छोटा कदम खुद उठाइए जिसके लिए आप किसी और का इंतज़ार कर रहे थे।' },
+  },
+  'gita-2-14': {
+    teaching: { en: 'bear what comes and goes with patience', hi: 'आने-जाने वाले सुख-दुख धैर्य से सहिए' },
+    marg: { en: "When today feels heavy, pause and remember it will pass. Don't decide in a hurry.", hi: 'आज मन भारी लगे तो रुकिए और याद रखिए, यह भी बीत जाएगा। जल्दबाज़ी में निर्णय न लें।' },
+  },
+  'gita-3-35': {
+    teaching: { en: 'your own path, even imperfect', hi: 'अपना मार्ग, अधूरा भी, श्रेष्ठ' },
+    marg: { en: "Do today's task your own way. Don't copy someone else's path.", hi: 'आज अपना काम अपने ढंग से कीजिए। किसी और के मार्ग की नकल न करें।' },
+  },
+};
+
+const noteFor = (id: string) =>
+  VERSE_NOTES[id] ?? { teaching: { en: 'a teaching for today', hi: 'आज की सीख' }, marg: { en: 'Take one honest step today.', hi: 'आज एक ईमानदार कदम उठाइए।' } };
+
+const DAILY_AREAS: LifeArea[] = ['career', 'money', 'family', 'peace'];
+
+const SAMPLE_HEADLINES: Record<LifeArea, { en: string; hi: string }> = {
+  career: { en: 'Yes, openings will come, but not in a rush.', hi: 'हाँ, अवसर बनेंगे, पर जल्दबाज़ी में नहीं।' },
+  money: { en: 'Gains are steady if you avoid quick shortcuts.', hi: 'जल्दी के रास्तों से बचें तो लाभ स्थिर रहेगा।' },
+  marriage: { en: 'The coming period favours talks; go step by step.', hi: 'आने वाला समय बातचीत के लिए अनुकूल है; धीरे-धीरे आगे बढ़ें।' },
+  family: { en: 'Patience at home brings the change you want.', hi: 'घर में धैर्य से वह बदलाव आएगा जो आप चाहते हैं।' },
+  health: { en: 'Steady routines matter more than quick fixes now.', hi: 'अभी जल्दी के उपायों से अधिक नियमित दिनचर्या ज़रूरी है।' },
+  peace: { en: 'This pressure is a phase; your steadiness carries you through.', hi: 'यह दबाव एक दौर है; आपकी स्थिरता आपको पार ले जाएगी।' },
+  education: { en: 'Effort now pays off in the next window.', hi: 'अभी का परिश्रम अगले समय में फल देगा।' },
+  property: { en: 'Prepare now; decide when the window opens.', hi: 'अभी तैयारी करें; समय आने पर निर्णय लें।' },
+};
+
+export const placeholderExplanation: ExplanationService = {
+  async answer(question: string, findings: Finding[], lang): Promise<SamvadAnswer> {
+    const area = lifeAreaOfQuestion(question);
+    const triggers = findings.flatMap((f) => f.triggers);
+    const verse = selectVerse(SAMPLE_VERSES, { lifeArea: area, triggers, seed: question }, { allowPending: SERVE_PENDING_SAMPLE_VERSES });
+    if (!verse) throw new Error('No servable verse in the library');
+    const dasha = findings.find((f) => f.window);
+    const w = dasha?.window;
+    const note = noteFor(verse.id);
+    const hi = lang === 'hi';
     return {
       question,
+      headline: SAMPLE_HEADLINES[area][lang],
+      reading: hi
+        ? 'नमूना उत्तर। असली उत्तर चरण 4 में आपकी कुंडली के नियमों से बनेगा: भाव, ग्रह और दशा।'
+        : 'Sample answer. The real reading comes from your chart rules in Phase 4: houses, planets and dasha.',
+      points: findings.map((f) => f.text[lang]),
+      timing: w ? (hi ? `समय: ${w.from} से ${w.to} तक` : `Window: ${w.from} to ${w.to}`) : '',
+      verse,
+      verseWhy: hi ? `इस उत्तर के लिए सीख: ${note.teaching.hi}।` : `The teaching for this answer: ${note.teaching.en}.`,
+      guidance: note.marg[lang],
+      isSample: true,
+    };
+  },
+
+  dailyGuidance({ profileId, day, findings, recentVerseIds }): DailyGuidance {
+    const triggers = findings.flatMap((f) => f.triggers);
+    const lifeArea = DAILY_AREAS[hash(`${profileId}|${day}|area`) % DAILY_AREAS.length];
+    const opts = { allowPending: SERVE_PENDING_SAMPLE_VERSES };
+    const seed = `${profileId}|${day}`;
+    const ram = selectVerse(SAMPLE_VERSES, { source: 'ramayana', lifeArea, triggers, avoid: recentVerseIds, seed }, opts);
+    const krishna = selectVerse(SAMPLE_VERSES, { source: 'gita', lifeArea, triggers, avoid: recentVerseIds, seed }, opts);
+    if (!ram || !krishna) throw new Error('No servable verse in the library');
+    const r = noteFor(ram.id).teaching;
+    const k = noteFor(krishna.id).teaching;
+    return {
+      day,
       ram,
       krishna,
-      aajKaMarg: {
-        en: 'Do your present work fully today. Decide on the new role by what it teaches you and whether it keeps you in dharma, not by the salary alone.',
-        hi: 'आज अपना वर्तमान कार्य पूरे मन से करें। नई नौकरी का निर्णय केवल वेतन से नहीं, इससे करें कि वह क्या सिखाती है और क्या आपको धर्म में रखती है।',
+      aajKaMarg: noteFor(krishna.id).marg,
+      why: {
+        en: `Ram: ${r.en}. Krishna: ${k.en}. One step for today from both.`,
+        hi: `राम: ${r.hi}। कृष्ण: ${k.hi}। दोनों से आज का एक कदम।`,
       },
-      why: { en: 'Sample: joined from both verses for your current dasha.', hi: 'नमूना: आपकी वर्तमान दशा के लिए दोनों श्लोकों से जोड़ा गया।' },
       isSample: true,
     };
   },

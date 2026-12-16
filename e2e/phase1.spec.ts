@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { balanceOnAsk, byId, choosePlace, ist, signUp } from './helpers';
+import { balanceOnSamvad, byId, choosePlace, ist, signUp } from './helpers';
 
 test.describe('Phase 1: app structure', () => {
   test('P1-01 layout fits the window with nothing overflowing', async ({ page }) => {
@@ -11,7 +11,7 @@ test.describe('Phase 1: app structure', () => {
     await expect(byId(page, 'signin-google')).toBeVisible();
     await noOverflow();
     await signUp(page);
-    for (const path of ['/today', '/ask', '/samvad', '/kundli', '/family', '/menu', '/reports', '/milan']) {
+    for (const path of ['/today', '/samvad', '/kundli', '/milan', '/family', '/menu', '/reports', '/share', '/recite/gita-2-47']) {
       await page.goto(path);
       await expect(page.getByTestId(/^screen-/).filter({ visible: true }).first()).toBeVisible();
       await noOverflow();
@@ -22,7 +22,7 @@ test.describe('Phase 1: app structure', () => {
   });
 
   test('P1-02 inner screens redirect to sign-in before signup', async ({ page }) => {
-    for (const path of ['/today', '/kundli', '/ask', '/samvad', '/family', '/menu', '/milan', '/reports', '/calculators/free-kundli']) {
+    for (const path of ['/today', '/kundli', '/samvad', '/milan', '/family', '/menu', '/reports', '/share', '/recite/gita-2-47', '/calculators/free-kundli']) {
       await page.goto(path);
       await expect(page).toHaveURL(/\/sign-in$/);
       await expect(page.getByTestId('screen-today')).toHaveCount(0);
@@ -44,9 +44,10 @@ test.describe('Phase 1: app structure', () => {
     await expect(page.getByTestId('signin-apple')).toHaveCount(0);
   });
 
-  test('P1-05 stand-in sign-in and birth details land on Today; mobile is optional', async ({ page }) => {
+  test('P1-05 stand-in sign-in and birth details land on Aaj ka Rashifal; mobile is optional', async ({ page }) => {
     await signUp(page); // no mobile number entered
     await expect(byId(page, 'today-greeting')).toContainText('Ananya');
+    await expect(byId(page, 'today-title')).toHaveText('Aaj ka Rashifal');
   });
 
   test('P1-05 an entered mobile number is accepted without verification', async ({ page }) => {
@@ -117,13 +118,13 @@ test.describe('Phase 1: app structure', () => {
 
   test('P1-07 every tab and menu item opens, and back returns', async ({ page }) => {
     await signUp(page);
-    for (const tab of ['ask', 'samvad', 'kundli', 'family', 'today']) {
+    for (const tab of ['kundli', 'samvad', 'milan', 'family', 'today']) {
       await byId(page, `tab-${tab}`).click();
       await expect(page).toHaveURL(new RegExp(`/${tab}$`));
       await expect(byId(page, `screen-${tab}`)).toBeVisible();
     }
     const menuItems: [string, string][] = [
-      ['menu-reports', 'screen-reports'], ['menu-saved', 'screen-saved-verses'], ['menu-milan', 'screen-milan'],
+      ['menu-reports', 'screen-reports'], ['menu-saved', 'screen-saved-verses'],
       ['menu-settings', 'screen-settings'], ['menu-help', 'screen-help'], ['calc-free-kundli', 'screen-calculator'],
       ['calc-numerology', 'screen-calculator'],
     ];
@@ -143,16 +144,22 @@ test.describe('Phase 1: app structure', () => {
     await expect(byId(page, 'screen-milan')).toBeVisible();
     await page.goBack();
     await expect(byId(page, 'screen-kundli')).toBeVisible();
-    await byId(page, 'tab-samvad').click();
+    await byId(page, 'open-menu').click();
+    await byId(page, 'menu-milan').click();
+    await expect(byId(page, 'screen-milan')).toBeVisible();
+    await byId(page, 'tab-today').click();
+    const sanskrit = (await byId(page, 'verse-krishna-sanskrit').innerText()).split('\n')[0];
     await byId(page, 'verse-krishna-listen').click();
-    await expect(byId(page, 'recite-sanskrit')).toContainText('कर्मण्येवाधिकारस्ते');
+    await expect(byId(page, 'recite-sanskrit')).toContainText(sanskrit);
     await expect(byId(page, 'recite-no-clip')).toBeVisible();
+    await byId(page, 'recite-close').click();
+    await expect(byId(page, 'screen-today')).toBeVisible();
   });
 
   test('P1-08 a new user has 3 questions', async ({ page }) => {
     await signUp(page);
     await expect(byId(page, 'bank-pill-count')).toHaveText('3');
-    expect(await balanceOnAsk(page)).toBe('3');
+    expect(await balanceOnSamvad(page)).toBe('3');
   });
 
   test('P1-09 the bank rises by exactly 1 per day viewed, not per view', async ({ page }) => {
@@ -168,7 +175,7 @@ test.describe('Phase 1: app structure', () => {
     await expect(byId(page, 'today-credit-notice')).toContainText('already');
     await viewToday('2026-12-17T08:00:00');
     await viewToday('2026-12-18T08:00:00');
-    expect(await balanceOnAsk(page)).toBe('6');
+    expect(await balanceOnSamvad(page)).toBe('6');
   });
 
   test('P1-10 on Monday a balance of 7 is trimmed to 3', async ({ page }) => {
@@ -179,42 +186,41 @@ test.describe('Phase 1: app structure', () => {
       await page.goto('/today');
       await expect(byId(page, 'today-credit-notice')).toBeVisible();
     }
-    expect(await balanceOnAsk(page)).toBe('7');
+    expect(await balanceOnSamvad(page)).toBe('7');
     await expect(byId(page, 'bank-expiring')).toBeVisible();
     await page.clock.setSystemTime(ist('2026-12-21T00:05:00')); // Monday
-    expect(await balanceOnAsk(page)).toBe('3');
+    expect(await balanceOnSamvad(page)).toBe('3');
   });
 
   test('P1-10 on Monday a balance of 2 stays 2', async ({ page }) => {
     await page.clock.install({ time: ist('2026-12-15T10:00:00') });
     await signUp(page);
-    await page.goto('/ask');
+    await page.goto('/samvad');
     await byId(page, 'suggested-0').click();
-    await byId(page, 'ask-submit').click();
+    await byId(page, 'samvad-submit').click();
     await expect(byId(page, 'bank-balance')).toHaveText('2');
     await page.clock.setSystemTime(ist('2026-12-21T00:05:00'));
-    expect(await balanceOnAsk(page)).toBe('2');
+    expect(await balanceOnSamvad(page)).toBe('2');
   });
 
-  test('P1-11 asking with balance 1 succeeds, with 0 is blocked', async ({ page }) => {
+  test('P1-11 a Samvad question with balance 1 succeeds, with 0 is blocked', async ({ page }) => {
     await signUp(page);
-    await page.goto('/ask');
+    await page.goto('/samvad');
     for (const expected of ['2', '1', '0']) {
-      await byId(page, 'ask-input').fill(`Question leaving ${expected}`);
-      await byId(page, 'ask-submit').click();
+      await byId(page, 'samvad-input').fill(`Question leaving ${expected}`);
+      await byId(page, 'samvad-submit').click();
       await expect(byId(page, 'bank-balance')).toHaveText(expected);
     }
-    await expect(page.getByTestId('ask-history-item').filter({ visible: true })).toHaveCount(3);
-    await byId(page, 'ask-input').fill('One more?');
-    await byId(page, 'ask-submit').click();
-    await expect(byId(page, 'ask-message')).toBeVisible();
+    await expect(page.getByTestId('samvad-history-item').filter({ visible: true })).toHaveCount(3);
+    await byId(page, 'samvad-input').fill('One more?');
+    await byId(page, 'samvad-submit').click();
+    await expect(byId(page, 'samvad-message')).toBeVisible();
     await expect(byId(page, 'bank-balance')).toHaveText('0');
-    await expect(page.getByTestId('ask-history-item').filter({ visible: true })).toHaveCount(3);
+    await expect(page.getByTestId('samvad-history-item').filter({ visible: true })).toHaveCount(3);
   });
 
   test('P1-12 Hindi changes labels; Sanskrit verse stays Sanskrit', async ({ page }) => {
     await signUp(page);
-    await byId(page, 'tab-samvad').click();
     const sanskrit = await byId(page, 'verse-krishna-sanskrit').innerText();
     const meaningEn = await byId(page, 'verse-krishna-meaning').innerText();
     await byId(page, 'lang-hi').click();
@@ -256,7 +262,7 @@ test.describe('Phase 1: app structure', () => {
 
   test('P1-14 every placeholder screen shows the sample data mark', async ({ page }) => {
     await signUp(page);
-    for (const path of ['/today', '/ask', '/samvad', '/kundli', '/family', '/milan', '/reports', '/calculators/sade-sati', '/recite/gita-2-47']) {
+    for (const path of ['/today', '/samvad', '/kundli', '/family', '/milan', '/reports', '/share', '/calculators/sade-sati', '/recite/gita-2-47']) {
       await page.goto(path);
       await expect(byId(page, 'sample-data-mark')).toBeVisible();
     }
@@ -281,15 +287,91 @@ test.describe('Phase 1: app structure', () => {
     await expect(byId(page, 'reports-notice')).toBeVisible();
   });
 
-  test('Samvad: save a verse and take the sankalp', async ({ page }) => {
+  test('Aaj ka Rashifal: save a verse and take the sankalp', async ({ page }) => {
     await signUp(page);
-    await byId(page, 'tab-samvad').click();
     await byId(page, 'verse-krishna-save').click();
+    await expect(byId(page, 'verse-krishna-save')).toContainText('Saved');
     await byId(page, 'sankalp-take').click();
     await expect(byId(page, 'sankalp-take')).toContainText('taken');
     await page.goto('/saved-verses');
-    await expect(byId(page, 'saved-gita-2-47')).toBeVisible();
-    await byId(page, 'unsave-gita-2-47').click();
+    const unsave = page.locator('[data-testid^="unsave-"]').filter({ visible: true });
+    await expect(unsave).toHaveCount(1);
+    await unsave.click();
     await expect(byId(page, 'saved-empty')).toBeVisible();
+  });
+});
+
+test.describe('Approved design: Ram and Krishna guidance', () => {
+  test('bottom menu is Today, Kundli, Samvad, Milan, Family, and Ask is gone', async ({ page }) => {
+    await signUp(page);
+    const tabs = ['today', 'kundli', 'samvad', 'milan', 'family'];
+    const xs: number[] = [];
+    for (const tab of tabs) xs.push((await byId(page, `tab-${tab}`).boundingBox())!.x);
+    expect([...xs].sort((a, b) => a - b)).toEqual(xs);
+    await expect(page.getByTestId('tab-ask')).toHaveCount(0);
+    await page.goto('/ask');
+    await expect(byId(page, 'screen-not-found')).toBeVisible();
+  });
+
+  test('Aaj ka Rashifal shows one Ramayana and one Gita verse with exact citations, Aaj ka marg and the teaching note', async ({ page }) => {
+    await signUp(page);
+    await expect(byId(page, 'verse-ram-ref')).toContainText(/Valmiki Ramayana \d+\.\d+\.\d+ · Shri Ram to /);
+    await expect(byId(page, 'verse-krishna-ref')).toContainText(/Bhagavad Gita \d+\.\d+ · Shri Krishna to Arjuna/);
+    await expect(byId(page, 'today-marg-text')).not.toBeEmpty();
+    await expect(byId(page, 'today-basis')).toContainText('dasha');
+    await expect(byId(page, 'guide-note')).toContainText('does not speak for Ram or Krishna');
+    // The choice stays the same for the day.
+    const ram = await byId(page, 'verse-ram-ref').innerText();
+    await page.reload();
+    await expect(byId(page, 'verse-ram-ref')).toHaveText(ram);
+  });
+
+  test('P6-11 and P6-10 a suggestion fills the box free; the answer gives reading and timing, then one verse and one guidance line', async ({ page }) => {
+    await signUp(page);
+    await page.goto('/samvad');
+    await byId(page, 'suggested-0').click();
+    await expect(byId(page, 'samvad-input')).toHaveValue('Will I find a better job this year?');
+    await expect(byId(page, 'bank-balance')).toHaveText('3');
+    await byId(page, 'samvad-submit').click();
+    await expect(byId(page, 'bank-balance')).toHaveText('2');
+    await expect(byId(page, 'samvad-headline')).not.toBeEmpty();
+    await expect(byId(page, 'samvad-timing')).toContainText(/Window: \d{4}-\d{2}-\d{2} to/);
+    await expect(page.getByTestId('samvad-verse').filter({ visible: true })).toHaveCount(1);
+    await expect(byId(page, 'samvad-verse-ref')).toContainText(/(Bhagavad Gita|Valmiki Ramayana) [\d.]+ · /);
+    await expect(byId(page, 'samvad-guidance')).not.toBeEmpty();
+    const answer = await byId(page, 'samvad-answer').innerText();
+    expect(answer.match(/॥/g)?.length).toBe(1); // exactly one verse text
+    await byId(page, 'samvad-verse-listen').click();
+    await expect(byId(page, 'screen-recite')).toBeVisible();
+  });
+
+  test('full-screen verse view: switch Ram and Krishna, change meaning language, Sanskrit stays', async ({ page }) => {
+    await signUp(page);
+    await byId(page, 'verse-ram-listen').click();
+    await expect(byId(page, 'recite-ref')).toContainText('Valmiki Ramayana');
+    const sanskrit = await byId(page, 'recite-sanskrit').innerText();
+    const meaningEn = await byId(page, 'recite-meaning').innerText();
+    await byId(page, 'recite-meaning-hi').click();
+    await expect(byId(page, 'recite-meaning')).not.toHaveText(meaningEn);
+    await expect(byId(page, 'recite-meaning')).toContainText(/[ऀ-ॿ]/);
+    await expect(byId(page, 'recite-sanskrit')).toHaveText(sanskrit);
+    await byId(page, 'recite-who-gita').click();
+    await expect(byId(page, 'recite-ref')).toContainText('Bhagavad Gita');
+    await expect(byId(page, 'recite-note')).toContainText('not the deity speaking');
+    await byId(page, 'recite-save').click();
+    await expect(byId(page, 'recite-save')).toContainText('Saved');
+  });
+
+  test('WhatsApp share card has the marg and citations but no kundli or birth details', async ({ page }) => {
+    await signUp(page);
+    const marg = await byId(page, 'today-marg-text').innerText();
+    await byId(page, 'today-share').click();
+    await expect(byId(page, 'screen-share')).toBeVisible();
+    await expect(byId(page, 'share-marg')).toHaveText(marg);
+    await expect(byId(page, 'share-cite-gita')).toContainText('Bhagavad Gita');
+    await expect(byId(page, 'share-cite-ramayana')).toContainText('Valmiki Ramayana');
+    const card = await byId(page, 'share-card').innerText();
+    for (const secret of ['Ananya', 'Pune', '1995', '06:45', 'dasha']) expect(card).not.toContain(secret);
+    await expect(byId(page, 'share-whatsapp')).toBeVisible();
   });
 });
