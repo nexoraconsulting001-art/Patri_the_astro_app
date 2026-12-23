@@ -302,8 +302,9 @@ test.describe('Phase 1: app structure', () => {
 });
 
 test.describe('Approved design: Ram and Krishna guidance', () => {
-  test('bottom menu is Today, Kundli, Samvad, Milan, Family, and Ask is gone', async ({ page }) => {
+  test('bottom menu is Aaj ka Rashifal, Kundli, Samvad, Milan, Family, and Ask is gone', async ({ page }) => {
     await signUp(page);
+    await expect(byId(page, 'tab-today')).toContainText('Aaj ka Rashifal');
     const tabs = ['today', 'kundli', 'samvad', 'milan', 'family'];
     const xs: number[] = [];
     for (const tab of tabs) xs.push((await byId(page, `tab-${tab}`).boundingBox())!.x);

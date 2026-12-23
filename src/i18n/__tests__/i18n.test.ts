@@ -8,8 +8,8 @@ describe('P1-12 language switch', () => {
     for (const k of Object.keys(en) as (keyof typeof en)[]) expect(hi[k].length).toBeGreaterThan(0);
   });
   it('changes labels between languages', () => {
-    expect(translate('en', 'tab.today')).toBe('Today');
-    expect(translate('hi', 'tab.today')).toBe('आज');
+    expect(translate('en', 'tab.today')).toBe('Aaj ka Rashifal');
+    expect(translate('hi', 'tab.today')).toBe('आज का राशिफल');
   });
   it('fills in variables', () => {
     expect(translate('en', 'reports.buy', { price: 29 })).toBe('Buy for ₹29');

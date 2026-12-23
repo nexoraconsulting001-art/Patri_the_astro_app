@@ -4,7 +4,7 @@ import type { Gender, Relation } from '@/domain/types';
 import { toDateString } from '@/domain/dateFormat';
 import { hasErrors, validateBirthForm, type BirthErrors, type BirthForm } from '@/domain/validation';
 import { useStore } from '@/state/AppStore';
-import { colors, fonts } from '@/theme';
+import { colors, fonts, radius } from '@/theme';
 import { DateTimeField } from './DateTimeField';
 import { PlaceField } from './PlaceField';
 import { Body, Button, Chip, Field, Row, styles } from './ui';
@@ -57,28 +57,34 @@ export function BirthFormView({
           </Row>
         </View>
       ) : null}
-      <DateTimeField
-        mode="date"
-        label={t('birth.date')}
-        testID="field-date"
-        value={f.date}
-        onChange={(date) => set({ date })}
-        error={err('date')}
-        placeholder={t('birth.datePick')}
-        min="1900-01-01"
-        max={today}
-      />
-      {!f.timeUnknown ? (
-        <DateTimeField
-          mode="time"
-          label={t('birth.time')}
-          testID="field-time"
-          value={f.time}
-          onChange={(time) => set({ time })}
-          error={err('time')}
-          placeholder={t('birth.timePick')}
-        />
-      ) : null}
+      <View style={{ flexDirection: 'row', gap: 12 }}>
+        <View style={{ flex: 1 }}>
+          <DateTimeField
+            mode="date"
+            label={t('birth.date')}
+            testID="field-date"
+            value={f.date}
+            onChange={(date) => set({ date })}
+            error={err('date')}
+            placeholder={t('birth.datePick')}
+            min="1900-01-01"
+            max={today}
+          />
+        </View>
+        <View style={{ flex: 1 }}>
+          {!f.timeUnknown ? (
+            <DateTimeField
+              mode="time"
+              label={t('birth.time')}
+              testID="field-time"
+              value={f.time}
+              onChange={(time) => set({ time })}
+              error={err('time')}
+              placeholder={t('birth.timePick')}
+            />
+          ) : null}
+        </View>
+      </View>
       <Pressable
         accessibilityRole="checkbox"
         accessibilityState={{ checked: f.timeUnknown }}
@@ -98,11 +104,23 @@ export function BirthFormView({
       />
       <View style={{ marginBottom: 14 }}>
         <Text style={styles.label}>{t('birth.gender')}</Text>
-        <Row>
-          {(['female', 'male', 'other'] as Gender[]).map((g) => (
-            <Chip key={g} label={t(`gender.${g}`)} testID={`gender-${g}`} selected={f.gender === g} onPress={() => set({ gender: g })} />
-          ))}
-        </Row>
+        <View style={{ flexDirection: 'row', gap: 10 }}>
+          {(['female', 'male', 'other'] as Gender[]).map((g) => {
+            const on = f.gender === g;
+            return (
+              <Pressable
+                key={g}
+                testID={`gender-${g}`}
+                accessibilityRole="button"
+                accessibilityState={{ selected: on }}
+                onPress={() => set({ gender: g })}
+                style={{ flex: 1, minHeight: 48, borderRadius: radius.input, borderWidth: on ? 2 : 1, borderColor: on ? colors.maroon : colors.line, backgroundColor: on ? colors.amberSoft : 'rgba(255,255,255,0.5)', alignItems: 'center', justifyContent: 'center' }}
+              >
+                <Text style={{ fontFamily: fonts.bodyBold, color: colors.ink }}>{t(`gender.${g}`)}</Text>
+              </Pressable>
+            );
+          })}
+        </View>
         {errors.gender ? (
           <Text style={styles.error} testID="field-gender-error">
             {t(errors.gender)}

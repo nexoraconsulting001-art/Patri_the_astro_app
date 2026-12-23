@@ -1,11 +1,12 @@
 import { useRouter } from 'expo-router';
 import React, { useState } from 'react';
 import { Text, View } from 'react-native';
-import { Body, Button, Card, Chip, Heading, Row, SampleMark, Screen, Title } from '@/components/ui';
+import { Avatar, Body, Button, Card, Chip, Row, SampleMark, Screen, Title } from '@/components/ui';
+import { NAKSHATRA } from '@/domain/astro';
 import { services } from '@/services';
 import { useStore } from '@/state/AppStore';
 import { activeProfile } from '@/state/model';
-import { colors, fonts } from '@/theme';
+import { colors, fonts, radius, shadow } from '@/theme';
 
 export default function Milan() {
   const { state, t } = useStore();
@@ -34,30 +35,48 @@ export default function Milan() {
           ))}
         </Row>
       )}
-      {result ? (
+      {result && b ? (
         <>
-          <Card testID="milan-result" style={{ alignItems: 'center' }}>
-            <Text style={{ fontFamily: fonts.display, fontSize: 48, color: colors.maroon }} testID="milan-total">
-              {result.total}
-              <Text style={{ fontSize: 22, color: colors.muted }}>/36</Text>
-            </Text>
-            <Body muted>{t('milan.gunas')}</Body>
-            <Body style={{ marginTop: 6, textAlign: 'center' }}>{result.note}</Body>
-          </Card>
-          <Card>
-            <Heading>Ashtakoota</Heading>
-            {result.parts.map((p) => (
-              <View key={p.name} style={{ flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 3 }}>
-                <Body>{p.name}</Body>
-                <Body muted>
+          <View testID="milan-result" style={{ backgroundColor: colors.maroon, borderRadius: radius.card, padding: 18, marginBottom: 14, boxShadow: shadow.raised }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+              <Person name={a.name} sub={NAKSHATRA[services.calculation.chart(a).nakshatra]} light />
+              <View style={{ alignItems: 'center' }}>
+                <Text style={{ fontFamily: fonts.display, fontSize: 44, color: '#fff' }} testID="milan-total">
+                  {result.total}
+                  <Text style={{ fontSize: 20, color: colors.goldSoft }}>/36</Text>
+                </Text>
+                <Text style={{ fontFamily: fonts.body, fontSize: 13, color: colors.goldSoft }}>{t('milan.gunas')}</Text>
+              </View>
+              <Person name={b.name} sub={NAKSHATRA[services.calculation.chart(b).nakshatra]} />
+            </View>
+            <Text style={{ fontFamily: fonts.body, fontSize: 14, lineHeight: 20, color: '#fff', textAlign: 'center', marginTop: 12 }}>{result.note}</Text>
+          </View>
+          <Card testID="milan-kootas">
+            {result.parts.map((p, i) => (
+              <View key={p.name} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 9, borderTopWidth: i ? 1 : 0, borderTopColor: colors.line }}>
+                <Text style={{ width: 100, fontFamily: fonts.bodyBold, fontSize: 14, color: colors.ink }}>{p.name}</Text>
+                <View style={{ flex: 1, height: 8, borderRadius: 4, backgroundColor: colors.line, overflow: 'hidden' }}>
+                  <View style={{ width: `${(p.score / p.max) * 100}%`, height: 8, borderRadius: 4, backgroundColor: colors.saffron }} />
+                </View>
+                <Text style={{ width: 34, textAlign: 'right', fontFamily: fonts.bodyBold, fontSize: 14, color: colors.ink }}>
                   {p.score}/{p.max}
-                </Body>
+                </Text>
               </View>
             ))}
           </Card>
-          <Button variant="secondary" label={t('milan.full')} onPress={() => router.push('/reports')} testID="milan-full-report" />
+          <Button label={t('milan.full')} onPress={() => router.push('/reports')} testID="milan-full-report" />
         </>
       ) : null}
     </Screen>
+  );
+}
+
+function Person({ name, sub, light }: { name: string; sub: string; light?: boolean }) {
+  return (
+    <View style={{ alignItems: 'center', width: 84 }}>
+      {light ? <Avatar name={name} light size={52} /> : <Avatar name={name} index={3} size={52} />}
+      <Text numberOfLines={1} style={{ fontFamily: fonts.bodyBold, fontSize: 15, color: '#fff', marginTop: 6 }}>{name}</Text>
+      <Text style={{ fontFamily: fonts.body, fontSize: 12, color: colors.goldSoft }}>{sub}</Text>
+    </View>
   );
 }

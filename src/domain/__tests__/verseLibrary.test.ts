@@ -1,10 +1,12 @@
 import { SAMPLE_VERSES } from '@/data/verses';
 import { LIFE_AREAS, type Verse } from '../types';
 import {
-  approveVerse, editVerse, formatCitation, fullCitation, importLibrary, isServable, launchReadiness, lifeAreaOfQuestion, selectVerse, validateVerse,
+  checkVerse, compareWithEditions, copiedPhrases, editVerse, formatCitation, fullCitation, importLibrary, isServable, LAUNCH_VERSES,
+  launchReadiness, lifeAreaOfQuestion, selectVerse, validateVerse, type ReferenceEdition,
 } from '../verseLibrary';
 
-const approved = SAMPLE_VERSES.map((v) => approveVerse(v, 'Scholar A', '2026-12-16'));
+const pass = (v: Verse): Verse => ({ ...v, check: { status: 'passed', checkedAt: '2026-12-23', issues: [] } });
+const approved = SAMPLE_VERSES.map(pass);
 const strict = { allowPending: false };
 
 describe('P4-10 every library entry is complete', () => {
@@ -21,10 +23,11 @@ describe('P4-10 every library entry is complete', () => {
       { ...v, id: 'no-sarga', citation: { ...v.citation, chapter: null } },
       { ...v, id: 'no-triggers', tags: { ...v.tags, triggers: [] } },
       { ...v, id: 'no-situation', tags: { ...v.tags, situations: [] } },
+      { ...v, id: 'no-sources', sources: { ...v.sources, translations: [] } },
     ];
     const r = importLibrary(broken);
     expect(r.accepted).toHaveLength(0);
-    expect(r.rejected.map((x) => x.errors[0])).toEqual(['sanskrit', 'meaning.hi', 'citation.edition', 'citation.chapter', 'tags.triggers', 'tags.situations']);
+    expect(r.rejected.map((x) => x.errors[0])).toEqual(['sanskrit', 'meaning.hi', 'citation.edition', 'citation.chapter', 'tags.triggers', 'tags.situations', 'sources.translations']);
   });
   it('rejects a repeated id', () => {
     expect(importLibrary([SAMPLE_VERSES[0], SAMPLE_VERSES[0]]).rejected[0].errors).toContain('duplicate id');
@@ -37,11 +40,52 @@ describe('P4-10 every library entry is complete', () => {
   });
 });
 
-describe('P4-12 translation sources', () => {
-  it('blocks any meaning that is not our own or public domain', () => {
-    const v = { ...SAMPLE_VERSES[0], translation: { kind: 'licensed', name: 'Some book' } } as unknown as Verse;
+const gita = SAMPLE_VERSES.find((v) => v.id === 'gita-2-47')!;
+const editions = (sanskrit = gita.sanskrit, number = '2.47'): ReferenceEdition[] =>
+  ['Edition A', 'Edition B', 'Edition C'].map((name) => ({ name, sanskrit, number }));
+const translations = [
+  { name: 'Translation A', en: 'Thy business is with the action only, never with its fruits.' },
+  { name: 'Translation B', en: 'You have a right to act, but not to the results of action.' },
+  { name: 'Translation C', en: 'Work alone is your concern, not the outcome; be not attached to inaction.' },
+];
+
+describe('P4-12 meanings are our own', () => {
+  it('only our own translation is allowed', () => {
+    const v = { ...gita, translation: { kind: 'public-domain', name: 'Some book' } } as unknown as Verse;
     expect(validateVerse(v)).toContain('translation');
-    expect(validateVerse({ ...SAMPLE_VERSES[0], translation: { kind: 'public-domain', name: '' } })).toContain('translation');
+  });
+  it('passes a meaning that shares no sentence with the translations it was checked against', () => {
+    expect(copiedPhrases(gita.meaning.en, translations.map((t) => t.en))).toEqual([]);
+    expect(checkVerse(gita, { editions: editions(), translations }, '2026-12-23').check).toEqual({ status: 'passed', checkedAt: '2026-12-23', issues: [] });
+  });
+  it('a copied sentence or a long copied run blocks the entry', () => {
+    const copied = editVerse(gita, { meaning: { ...gita.meaning, en: 'You have a right to act, but not to the results of action. Keep going.' } });
+    const r = checkVerse(copied, { editions: editions(), translations }, '2026-12-23');
+    expect(r.check.status).toBe('flagged');
+    expect(r.check.issues.join(' ')).toContain('meaning.en copies');
+    expect(isServable(r, true)).toBe(false);
+  });
+  it('needs at least three translations and three editions to pass', () => {
+    const r = checkVerse(gita, { editions: editions().slice(0, 2), translations: translations.slice(0, 1) }, '2026-12-23');
+    expect(r.check.status).toBe('flagged');
+  });
+});
+
+describe('P4-13 Sanskrit and citation match the reference editions', () => {
+  it('flags a word that differs and keeps the entry off', () => {
+    const wrong = gita.sanskrit.replace('कदाचन', 'कदापि');
+    const issues = compareWithEditions(gita, editions(wrong));
+    expect(issues).toHaveLength(3);
+    expect(issues[0]).toContain('word 4');
+    const r = checkVerse(gita, { editions: editions(wrong), translations }, '2026-12-23');
+    expect(r.check.status).toBe('flagged');
+    expect(selectVerse([r], { triggers: ['general'], seed: 's' }, { allowPending: false })).toBeNull();
+  });
+  it('flags a citation that differs', () => {
+    expect(compareWithEditions(gita, editions(gita.sanskrit, '2.48'))[0]).toContain('citation 2.48');
+  });
+  it('ignores dandas, verse numbers and line breaks', () => {
+    expect(compareWithEditions(gita, editions(gita.sanskrit.replace(/\n/g, ' ').replace('॥', '॥ ४७ ॥')))).toEqual([]);
   });
 });
 
@@ -52,10 +96,10 @@ describe('P4-14 and P4-15 the selector', () => {
     expect(v.tags.triggers.includes('saturn-dasha') || v.tags.lifeAreas.includes('career')).toBe(true);
     for (let i = 0; i < 5; i++) expect(selectVerse(approved, q, strict)!.id).toBe(v.id);
   });
-  it('never serves pending or rejected verses in production', () => {
+  it('never serves pending or flagged verses in production', () => {
     expect(selectVerse(SAMPLE_VERSES, { triggers: ['saturn-dasha'], seed: 's' }, strict)).toBeNull();
-    const rejected = approved.map((v) => ({ ...v, reviewStatus: 'rejected' as const }));
-    expect(selectVerse(rejected, { triggers: ['general'], seed: 's' }, { allowPending: true })).toBeNull();
+    const flagged = approved.map((v) => ({ ...v, check: { status: 'flagged' as const, checkedAt: '2026-12-23', issues: ['x'] } }));
+    expect(selectVerse(flagged, { triggers: ['general'], seed: 's' }, { allowPending: true })).toBeNull();
     expect(isServable(SAMPLE_VERSES[0], true)).toBe(true);
     expect(isServable(SAMPLE_VERSES[0], false)).toBe(false);
   });
@@ -69,14 +113,13 @@ describe('P4-14 and P4-15 the selector', () => {
   });
 });
 
-describe('P4-16 editing an approved entry', () => {
-  it('returns it to pending so it is not served until approved again', () => {
+describe('P4-16 editing a checked entry', () => {
+  it('returns it to pending so it is not served until checked again', () => {
     const v = approved[0];
     const edited = editVerse(v, { meaning: { ...v.meaning, en: 'Changed wording.' } });
-    expect(edited.reviewStatus).toBe('pending');
-    expect(edited.reviewedBy).toBeNull();
+    expect(edited.check).toEqual({ status: 'pending', checkedAt: null, issues: [] });
     expect(isServable(edited, false)).toBe(false);
-    expect(validateVerse({ ...v, reviewedBy: null })).toContain('review');
+    expect(validateVerse({ ...v, check: { status: 'passed', checkedAt: null, issues: [] } })).toContain('check');
   });
 });
 
@@ -94,12 +137,19 @@ describe('P4-17 no repeats while unused matches remain', () => {
   });
 });
 
-describe('P4-11 launch gate', () => {
+describe('P4-11 launch gate: 50 checked verses, at least 5 per life area', () => {
   it('is not ready with the sample library', () => {
     const r = launchReadiness(approved);
     expect(r.ready).toBe(false);
-    expect(r.approved).toBe(SAMPLE_VERSES.length);
+    expect(r.passed).toBe(SAMPLE_VERSES.length);
     expect(Object.keys(r.perArea).sort()).toEqual([...LIFE_AREAS].sort());
+  });
+  it('is ready at 50 with every life area covered 5 times, and not when one area is short', () => {
+    const lib = Array.from({ length: LAUNCH_VERSES }, (_, i) => ({ ...approved[0], id: `v${i}`, tags: { ...approved[0].tags, lifeAreas: [LIFE_AREAS[i % LIFE_AREAS.length]] } }));
+    expect(launchReadiness(lib).ready).toBe(true);
+    const short = lib.map((v) => (v.tags.lifeAreas[0] === 'health' ? { ...v, tags: { ...v.tags, lifeAreas: ['peace' as const] } } : v));
+    expect(launchReadiness(short).ready).toBe(false);
+    expect(launchReadiness(lib.slice(0, 49)).ready).toBe(false);
   });
 });
 

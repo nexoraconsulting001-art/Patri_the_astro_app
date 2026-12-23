@@ -1,9 +1,8 @@
-import { useRouter } from 'expo-router';
+import { Link, useRouter, type Href } from 'expo-router';
 import React from 'react';
-import { Text, View } from 'react-native';
+import { Pressable, Text, View } from 'react-native';
 import { LanguageToggle } from '@/components/LanguageToggle';
-import { Body, Button, Card, Heading, NavRow, Screen } from '@/components/ui';
-import { APP_NAME } from '@/config/features';
+import { Avatar, Body, Button, Screen, Section } from '@/components/ui';
 import { CALCULATORS } from '@/data/catalog';
 import { pick } from '@/i18n';
 import { services } from '@/services';
@@ -16,28 +15,37 @@ export default function Menu() {
   const user = state.user!;
   return (
     <Screen testID="screen-menu">
-      <Text style={{ fontFamily: fonts.display, fontSize: 30, color: colors.maroon }}>{APP_NAME}</Text>
-      <Card>
-        <Heading>{user.name}</Heading>
-        <Body muted>{user.mobile ?? user.email ?? ''}</Body>
-      </Card>
-      <Card>
-        <NavRow href="/reports" label={t('menu.reports')} testID="menu-reports" />
-        <NavRow href="/saved-verses" label={t('menu.saved')} testID="menu-saved" />
-        <NavRow href="/milan" label={t('menu.milan')} testID="menu-milan" />
-        <NavRow href="/settings" label={t('menu.settings')} testID="menu-settings" />
-        <NavRow href="/help" label={t('menu.help')} testID="menu-help" />
-        <View style={{ paddingTop: 12 }}>
-          <Body muted style={{ marginBottom: 6 }}>{t('menu.language')}</Body>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14, marginBottom: 14 }}>
+        <Avatar name={user.name} size={52} />
+        <View style={{ flex: 1 }}>
+          <Text style={{ fontFamily: fonts.heading, fontSize: 18, color: colors.ink }}>{user.name}</Text>
+          <Body muted style={{ fontSize: 13 }}>{user.mobile ?? user.email ?? ''}</Body>
+        </View>
+      </View>
+      <View>
+        <MenuLink href="/reports" label={t('menu.reports')} testID="menu-reports" />
+        <MenuLink href="/saved-verses" label={t('menu.saved')} testID="menu-saved" />
+        <MenuLink href="/milan" label={t('menu.milan')} testID="menu-milan" />
+        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', minHeight: 48 }}>
+          <Text style={{ fontFamily: fonts.bodyBold, fontSize: 16, color: colors.ink }}>{t('menu.language')}</Text>
           <LanguageToggle />
         </View>
-      </Card>
-      <Card testID="menu-calculators">
-        <Heading>{t('menu.calculators')}</Heading>
-        {CALCULATORS.map((c) => (
-          <NavRow key={c.slug} href={{ pathname: '/calculators/[slug]', params: { slug: c.slug } }} label={pick(state.language, c.title)} testID={`calc-${c.slug}`} />
-        ))}
-      </Card>
+        <MenuLink href="/settings" label={t('menu.settings')} testID="menu-settings" />
+        <MenuLink href="/help" label={t('menu.help')} testID="menu-help" />
+      </View>
+      <View style={{ height: 1, backgroundColor: colors.line, marginVertical: 14 }} />
+      <View testID="menu-calculators">
+        <Section>{t('menu.calculators')}</Section>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginBottom: 16 }}>
+          {CALCULATORS.map((c) => (
+            <Link key={c.slug} href={{ pathname: '/calculators/[slug]', params: { slug: c.slug } }} asChild>
+              <Pressable testID={`calc-${c.slug}`} accessibilityRole="link" style={{ width: '48%', flexGrow: 1, minHeight: 48, backgroundColor: '#fff', borderRadius: 12, borderWidth: 1, borderColor: colors.line, paddingHorizontal: 14, paddingVertical: 10, justifyContent: 'center' }}>
+                <Text style={{ fontFamily: fonts.bodyBold, fontSize: 14, color: colors.ink }}>{pick(state.language, c.title)}</Text>
+              </Pressable>
+            </Link>
+          ))}
+        </View>
+      </View>
       <Button
         variant="secondary"
         label={t('menu.signOut')}
@@ -49,5 +57,15 @@ export default function Menu() {
         }}
       />
     </Screen>
+  );
+}
+
+function MenuLink({ href, label, testID }: { href: Href; label: string; testID: string }) {
+  return (
+    <Link href={href} asChild>
+      <Pressable testID={testID} accessibilityRole="link" style={{ minHeight: 48, justifyContent: 'center' }}>
+        <Text style={{ fontFamily: fonts.bodyBold, fontSize: 16, color: colors.ink }}>{label}</Text>
+      </Pressable>
+    </Link>
   );
 }
