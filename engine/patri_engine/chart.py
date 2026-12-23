@@ -103,7 +103,12 @@ def _sidereal_series(t, fn) -> tuple[float, float]:
     return vals[1], d / (2 * SPEED_STEP_DAYS)
 
 
-def compute_positions_at(t, latitude: float | None = None, longitude: float | None = None) -> Chart:
+def compute_positions_at(
+    t,
+    latitude: float | None = None,
+    longitude: float | None = None,
+    utc: datetime | None = None,
+) -> Chart:
     """Positions for a Skyfield Time (used for births and daily transits).
     The lagna is computed only when a place is given."""
     check_in_range(t)
@@ -130,7 +135,9 @@ def compute_positions_at(t, latitude: float | None = None, longitude: float | No
     return Chart(
         engine_version=ENGINE_VERSION,
         settings=dict(SETTINGS),
-        utc=t.utc_iso(places=0),
+        # Before 1972 Skyfield's UTC label differs from clock time (UT1), so
+        # prefer the UTC the caller converted from the birth clock time.
+        utc=utc.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if utc else t.utc_iso(places=0),
         jd_ut=float(t.ut1),
         ayanamsa=_ay.lahiri_mean(t),
         lagna=lagna,
@@ -143,7 +150,7 @@ def compute_birth_chart(birth: BirthInput) -> Chart:
     local = datetime.combine(birth.birth_date, birth.birth_time)
     wt = local_to_utc(local, birth.tz)
     t = skyfield_time(wt.utc)
-    chart = compute_positions_at(t, birth.latitude, birth.longitude)
+    chart = compute_positions_at(t, birth.latitude, birth.longitude, utc=wt.utc)
     if wt.ambiguous:
         chart.warnings.append("time_ambiguous_dst")
     if wt.nonexistent:

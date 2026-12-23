@@ -8,6 +8,18 @@ Python calculation engine for Patri. Step 1 covers:
 - Rahu/Ketu by the **true** (osculating) node (`positions.py`)
 - lagna (`lagna.py`)
 
+Step 2 (`kundli.py`, `compute_kundli`) adds, from Brihat Parashara Hora Shastra:
+
+- whole-sign houses from the lagna and from the Moon (Chandra lagna)
+- nakshatra, pada and nakshatra lord (`nakshatra.py`)
+- dignity: exalted, moolatrikona, own, debilitated, with BPHS degree ranges;
+  combustion with Surya Siddhanta orbs; natural friendships (`dignity.py`)
+- D9 (navamsa) and D10 (dasamsa) signs (`vargas.py`)
+- Vimshottari dasha: balance at birth, mahadasha, antardasha, pratyantardasha,
+  with a 365.25-day dasha year (`dasha.py`)
+
+Rahu and Ketu get no dignity or friendship, because traditions disagree.
+
 Every result carries `engine_version` and `settings` so a reading can be
 reproduced later.
 

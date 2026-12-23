@@ -1,7 +1,7 @@
 """Fixed calculation settings. Every result carries these so a reading can be
 reproduced exactly later."""
 
-ENGINE_VERSION = "0.1.0"
+ENGINE_VERSION = "0.2.0"
 
 SETTINGS = {
     "ephemeris": "NASA JPL DE440 (de440s.bsp) via Skyfield",
@@ -9,6 +9,12 @@ SETTINGS = {
     "node": "true",  # Rahu/Ketu = true (osculating) lunar node, decided by Pardhan 2026-12-23
     "positions": "apparent geocentric, true equinox and ecliptic of date",
     "zodiac": "sidereal",
+    "houses": "whole sign",
+    "dasha": "Vimshottari",
+    # Length of a dasha year in days. 365.25 (Julian year) is the common
+    # software default; the value is recorded so readings can be reproduced.
+    "dasha_year_days": 365.25,
+    "combustion": "Surya Siddhanta orbs",
 }
 
 # Lagna is not calculated inside the polar circles: there the ecliptic can lie
