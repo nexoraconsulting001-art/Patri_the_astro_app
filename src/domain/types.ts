@@ -130,11 +130,17 @@ export interface VerseCitation {
   context: { en: string; hi: string };
 }
 
-/** Where each meaning comes from. Only our own or public-domain translations may be used (P4-12). */
+/** Meanings are always our own, written from the Sanskrit (decided 23 December). */
 export interface TranslationSource {
-  kind: 'own' | 'public-domain';
-  /** "Patri team" for our own; title, translator and year for public domain */
+  kind: 'own';
+  /** e.g. "Patri team" */
   name: string;
+}
+
+/** What an entry is checked against: Sanskrit reference editions and published translations (compared, never copied). */
+export interface VerseSources {
+  editions: string[];
+  translations: string[];
 }
 
 export interface VerseTags {
@@ -143,7 +149,16 @@ export interface VerseTags {
   triggers: ChartTrigger[];
 }
 
-export type ReviewStatus = 'pending' | 'approved' | 'rejected';
+/**
+ * Result of the automated check that replaces the scholar review: Sanskrit and
+ * citation compared word by word with the reference editions, meanings compared
+ * with published translations for errors and copied sentences.
+ */
+export interface VerseCheck {
+  status: 'pending' | 'passed' | 'flagged';
+  checkedAt: string | null;
+  issues: string[];
+}
 
 export interface Verse {
   id: string;
@@ -152,11 +167,10 @@ export interface Verse {
   sanskrit: string;
   meaning: { en: string; hi: string };
   translation: TranslationSource;
+  sources: VerseSources;
   tags: VerseTags;
-  /** Only scholar-approved verses are served in production. Any edit returns an entry to pending (P4-16). */
-  reviewStatus: ReviewStatus;
-  reviewedBy: string | null;
-  reviewedAt: string | null;
+  /** Only entries whose check passed are served in production. Any edit returns an entry to pending (P4-16). */
+  check: VerseCheck;
   clipUrl: string | null;
   audioUrl: string | null;
 }

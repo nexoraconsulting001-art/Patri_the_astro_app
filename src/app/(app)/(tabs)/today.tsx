@@ -2,15 +2,18 @@ import { Link, useFocusEffect, useRouter } from 'expo-router';
 import React, { useCallback } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { LanguageToggle } from '@/components/LanguageToggle';
-import { Body, Button, Card, Heading, Row, SampleMark, Screen, Stat } from '@/components/ui';
-import { VerseCard } from '@/components/VerseCard';
-import { RASHI } from '@/domain/astro';
+import { Body, Button, Card, Heading, Ornament, Row, SampleMark, Screen, Stat } from '@/components/ui';
+import { Figure } from '@/components/Figure';
+import { BubbleIcon } from '@/components/icons';
+import type { Verse } from '@/domain/types';
+import { ListenButton, VerseCard } from '@/components/VerseCard';
+import { NAKSHATRA, RASHI } from '@/domain/astro';
 import { pick } from '@/i18n';
 import { services } from '@/services';
 import { useDailyGuidance } from '@/hooks/useToday';
 import { useStore } from '@/state/AppStore';
 import { sankalpForToday } from '@/state/model';
-import { colors, fonts, radius } from '@/theme';
+import { colors, fonts, radius, shadow } from '@/theme';
 
 /** Aaj ka Rashifal: the daily screen, with Ram and Krishna guidance chosen from the day's horoscope. */
 export default function Today() {
@@ -39,16 +42,16 @@ export default function Today() {
   return (
     <Screen testID="screen-today">
       <SampleMark />
-      <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
-        <View>
-          <Body muted testID="today-date">{dateLabel}</Body>
-          <Text accessibilityRole="header" style={{ fontFamily: fonts.display, fontSize: 30, color: colors.maroon }} testID="today-title">
+      <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+        <View style={{ flex: 1 }}>
+          <Body muted style={{ fontSize: 13 }} testID="today-date">{dateLabel}</Body>
+          <Text accessibilityRole="header" style={{ fontFamily: fonts.display, fontSize: 30, lineHeight: 38, color: colors.maroon }} testID="today-title">
             {t('today.title')}
           </Text>
         </View>
         <LanguageToggle />
       </View>
-      <Text style={{ fontFamily: fonts.heading, fontSize: 18, color: colors.inkSoft, marginBottom: 10 }} testID="today-greeting">
+      <Text style={{ fontFamily: fonts.heading, fontSize: 15, color: colors.inkSoft, marginBottom: 10 }} testID="today-greeting">
         {t('today.greeting')}, {profile.name}
       </Text>
 
@@ -72,40 +75,55 @@ export default function Today() {
       ) : null}
 
       <Card testID="today-rashifal">
-        <Body muted style={{ fontSize: 13 }}>{t('today.rashifal')}</Body>
-        <Text style={{ fontFamily: fonts.display, fontSize: 28, color: colors.maroon }} testID="today-rashi">
-          {rashi.hi} <Text style={{ fontFamily: fonts.heading, fontSize: 18, color: colors.inkSoft }}>{lang === 'hi' ? '' : rashi.west}</Text>
-        </Text>
-        <Body style={{ marginVertical: 8 }}>{pick(lang, rashifal.text)}</Body>
+        <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+          <Text style={{ flex: 1, fontFamily: fonts.heading, fontSize: 17, color: colors.maroon }} testID="today-rashi">
+            {t('today.moonLine', { rashi: lang === 'hi' ? rashi.hi : rashi.west, nak: NAKSHATRA[chart.nakshatra] })}
+          </Text>
+          {chart.isSample ? <Text style={{ fontFamily: fonts.body, fontSize: 12, color: colors.muted }}>{t('today.sampleChart')}</Text> : null}
+        </View>
+        <Text style={{ fontFamily: fonts.bodyBold, fontSize: 16, lineHeight: 24, color: colors.ink, marginVertical: 10 }}>{pick(lang, rashifal.text)}</Text>
         <Row>
-          <Stat label={t('today.luckyColour')} value={pick(lang, rashifal.luckyColour)} />
-          <Stat label={t('today.luckyNo')} value={String(rashifal.luckyNumber)} />
-          <Stat label={t('today.mood')} value={pick(lang, rashifal.mood)} />
+          <Pill label={`${t('today.luckyColour')}: ${pick(lang, rashifal.luckyColour)}`} />
+          <Pill label={`${t('today.luckyNo')}: ${rashifal.luckyNumber}`} />
+          <Pill green label={`${t('today.mood')}: ${pick(lang, rashifal.mood)}`} />
         </Row>
-        <Body muted style={{ fontSize: 13, marginTop: 8 }} testID="today-basis">
+        <Body muted style={{ fontSize: 12, lineHeight: 18, marginTop: 10 }} testID="today-basis">
           {t('today.basis')} {findings.map((f) => f.text[lang]).join('; ')}
         </Body>
       </Card>
 
-      <View testID="today-guidance" style={{ marginTop: 6 }}>
-        <Text style={{ fontFamily: fonts.display, fontSize: 24, color: colors.maroon }}>{t('guide.title')}</Text>
-        <Body muted style={{ marginBottom: 10 }}>{t('guide.sub')}</Body>
-        <VerseCard verse={guidance.ram} label={t('guide.ramView')} openLabel={t('guide.listen')} testID="verse-ram" pairId={guidance.krishna.id} />
-        <VerseCard verse={guidance.krishna} label={t('guide.krishnaView')} openLabel={t('guide.listen')} testID="verse-krishna" pairId={guidance.ram.id} />
-
-        <View testID="today-marg" style={{ backgroundColor: colors.maroon, borderRadius: radius.card, padding: 16, marginBottom: 12 }}>
-          <Text style={{ fontFamily: fonts.display, fontSize: 22, color: colors.glow }}>{t('guide.marg')}</Text>
-          <Text style={{ fontFamily: fonts.bodyBold, fontSize: 17, lineHeight: 24, color: colors.bg, marginTop: 6 }} testID="today-marg-text">{marg}</Text>
-          <Text style={{ fontFamily: fonts.body, fontSize: 13, lineHeight: 19, color: colors.goldSoft, marginTop: 6 }}>{pick(lang, guidance.why)}</Text>
+      <View testID="today-guidance">
+        <Ornament />
+        <Text accessibilityRole="header" style={{ fontFamily: fonts.display, fontSize: 25, lineHeight: 34, color: colors.ink, textAlign: 'center' }}>{t('guide.title')}</Text>
+        <Body muted style={{ marginBottom: 14, textAlign: 'center', fontSize: 14 }}>{t('guide.sub')}</Body>
+        <View style={{ flexDirection: 'row', gap: 12, marginBottom: 14 }}>
+          <FigureCard verse={guidance.ram} pairId={guidance.krishna.id} tone={colors.ramGreen} btnTone={colors.maroon} name={t('guide.ram')} source={t('guide.ramSource')} testID="verse-ram-listen" label={t('guide.listen')} crown="tall" />
+          <FigureCard verse={guidance.krishna} pairId={guidance.ram.id} tone={colors.krishnaBlue} btnTone={colors.krishnaBlue} name={t('guide.krishna')} source={t('guide.krishnaSource')} testID="verse-krishna-listen" label={t('guide.listen')} crown="feather" />
         </View>
-        <Button
-          testID="sankalp-take"
-          variant={sankalp?.done ? 'secondary' : 'primary'}
-          label={sankalp?.done ? `✓ ${t('guide.sankalpDone')}` : t('guide.sankalp')}
-          onPress={() => dispatch({ type: 'setSankalp', text: marg, done: !sankalp?.done, now: Date.now() })}
-        />
-        <Button variant="secondary" testID="today-share" label={t('guide.share')} onPress={() => router.push('/share')} />
-        <Body muted style={{ fontSize: 12, marginTop: 4 }} testID="guide-note">{t('guide.note')}</Body>
+        <VerseCard verse={guidance.ram} label={t('guide.ramView')} testID="verse-ram" pairId={guidance.krishna.id} />
+        <VerseCard verse={guidance.krishna} label={t('guide.krishnaView')} testID="verse-krishna" pairId={guidance.ram.id} />
+
+        <View testID="today-marg" style={{ backgroundColor: colors.amberSoft, borderRadius: radius.card, padding: 18, marginBottom: 14, boxShadow: shadow.card }}>
+          <Text style={{ fontFamily: fonts.display, fontSize: 24, color: colors.maroon }}>{t('guide.marg')}</Text>
+          <Text style={{ fontFamily: fonts.bodyBold, fontSize: 17, lineHeight: 25, color: colors.ink, marginTop: 6 }} testID="today-marg-text">{marg}</Text>
+          <Text style={{ fontFamily: fonts.body, fontSize: 14, lineHeight: 21, color: colors.inkSoft, marginTop: 8, marginBottom: 14 }}>{pick(lang, guidance.why)}</Text>
+          <Button
+            testID="sankalp-take"
+            variant={sankalp?.done ? 'secondary' : 'primary'}
+            label={sankalp?.done ? `✓ ${t('guide.sankalpDone')}` : `+  ${t('guide.sankalp')}`}
+            onPress={() => dispatch({ type: 'setSankalp', text: marg, done: !sankalp?.done, now: Date.now() })}
+          />
+        </View>
+        <Pressable
+          testID="today-share"
+          accessibilityRole="button"
+          onPress={() => router.push('/share')}
+          style={{ backgroundColor: colors.whatsapp, borderRadius: radius.button, minHeight: 52, alignItems: 'center', justifyContent: 'center', flexDirection: 'row', gap: 8, boxShadow: shadow.card }}
+        >
+          <BubbleIcon color="#fff" />
+          <Text style={{ fontFamily: fonts.bodyBold, fontSize: 16, color: '#fff' }}>{t('guide.share')}</Text>
+        </Pressable>
+        <Body muted style={{ fontSize: 12, lineHeight: 17, marginTop: 10, textAlign: 'center' }} testID="guide-note">{t('guide.note')}</Body>
       </View>
 
       <Card testID="today-panchang" style={{ marginTop: 12 }}>
@@ -136,5 +154,25 @@ export default function Today() {
         </Pressable>
       </Link>
     </Screen>
+  );
+}
+
+function Pill({ label, green }: { label: string; green?: boolean }) {
+  return (
+    <View style={{ backgroundColor: green ? '#E3EEDF' : colors.amberSoft, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 7 }}>
+      <Text style={{ fontFamily: fonts.bodyBold, fontSize: 13, color: colors.ink }}>{label}</Text>
+    </View>
+  );
+}
+
+/** Arch card with the placeholder figure, name, source and Listen (opens the verse clip). */
+function FigureCard(p: { verse: Verse; pairId: string; tone: string; btnTone: string; name: string; source: string; label: string; testID: string; crown: 'tall' | 'feather' }) {
+  return (
+    <View style={{ flex: 1, alignItems: 'center', backgroundColor: colors.cream, borderTopLeftRadius: 80, borderTopRightRadius: 80, borderBottomLeftRadius: radius.card, borderBottomRightRadius: radius.card, borderWidth: 1, borderColor: colors.goldSoft, paddingTop: 10, paddingBottom: 14, overflow: 'hidden' }}>
+      <Figure tone={p.tone} crown={p.crown} size={130} />
+      <Text style={{ fontFamily: fonts.display, fontSize: 20, color: p.tone === colors.ramGreen ? colors.maroon : colors.krishnaBlue, marginTop: 8 }}>{p.name}</Text>
+      <Text style={{ fontFamily: fonts.body, fontSize: 12, color: colors.muted, marginBottom: 8 }}>{p.source}</Text>
+      <ListenButton verse={p.verse} pairId={p.pairId} label={p.label} testID={p.testID} tone={p.btnTone} />
+    </View>
   );
 }

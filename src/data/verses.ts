@@ -2,20 +2,31 @@ import type { Verse } from '@/domain/types';
 
 /**
  * Sample entries in the library format (plan Phase 4). These are PLACEHOLDERS:
- * every entry is 'pending' until the scholar approves its text, citation and
- * both meanings, and production serves approved entries only. Meanings are
- * draft translations of our own, to be checked in review. Sanskrit is shown
- * as written in every language.
+ * every entry is 'pending' until the automated check passes (Sanskrit and
+ * citation against 3 reference editions, meanings against 3 published
+ * translations, compared and never copied), and production serves passed
+ * entries only. Meanings are our own drafts. Sanskrit is shown as written in
+ * every language. The launch library is 50 checked verses.
  *
  * Ramayana numbering differs between editions, so each entry names the one it
  * follows. The two Ramayana verses here were checked against the southern
  * recension numbering used by valmikiramayan.net and vedapath.app.
  */
-const RAMAYANA_EDITION = 'Southern recension numbering (as on valmikiramayan.net); edition to be fixed in scholar review';
+const RAMAYANA_EDITION = 'Southern recension numbering (as on valmikiramayan.net)';
 const GITA_EDITION = 'Standard 700-verse numbering (as in Gita Press, Gorakhpur)';
-const OWN = { kind: 'own', name: 'Patri team draft, pending scholar review' } as const;
+const OWN = { kind: 'own', name: 'Patri team' } as const;
 
-const base = { reviewStatus: 'pending', reviewedBy: null, reviewedAt: null, clipUrl: null, audioUrl: null } as const;
+/** What each entry is compared with: reference editions for the Sanskrit, and published translations (compared, never copied). */
+const GITA_SOURCES = {
+  editions: ['Gita Press, Gorakhpur', 'Gita Supersite, IIT Kanpur', 'Sanskrit Wikisource'],
+  translations: ['Kashinath Trimbak Telang (1882)', 'Edwin Arnold (1885)', 'Annie Besant (1895)'],
+};
+const RAMAYANA_SOURCES = {
+  editions: ['valmikiramayan.net', 'vedapath.app', 'Sanskrit Wikisource'],
+  translations: ['Ralph T. H. Griffith (1870–1874)', 'Manmatha Nath Dutt (1891–1894)', 'valmikiramayan.net word glosses'],
+};
+
+const base = { check: { status: 'pending', checkedAt: null, issues: [] as string[] }, clipUrl: null, audioUrl: null } as const;
 
 export const SAMPLE_VERSES: Verse[] = [
   {
@@ -32,6 +43,7 @@ export const SAMPLE_VERSES: Verse[] = [
       hi: 'देवी, मैं धन का अनुयायी बनकर संसार में नहीं रहना चाहता। मुझे ऋषियों के समान, केवल धर्म में स्थित जानो।',
     },
     translation: OWN,
+    sources: RAMAYANA_SOURCES,
     tags: { lifeAreas: ['career', 'money'], situations: ['tempted', 'conflict'], triggers: ['moon-8th-transit', 'saturn-dasha', 'general'] },
   },
   {
@@ -48,6 +60,7 @@ export const SAMPLE_VERSES: Verse[] = [
       hi: 'देवी, राजा जो चाहते हैं वह मुझे बताइए। मैं वह करूँगा, यह मेरा वचन है: राम दो बार नहीं बोलता।',
     },
     translation: OWN,
+    sources: RAMAYANA_SOURCES,
     tags: { lifeAreas: ['family', 'marriage', 'career'], situations: ['conflict', 'confused'], triggers: ['seventh-house-afflicted', 'jupiter-dasha', 'general'] },
   },
   {
@@ -64,6 +77,7 @@ export const SAMPLE_VERSES: Verse[] = [
       hi: 'तुम्हारा अधिकार केवल कर्म पर है, उसके फल पर कभी नहीं। फल को उद्देश्य मत बनाओ, और कर्म न करने में भी आसक्त मत हो।',
     },
     translation: OWN,
+    sources: GITA_SOURCES,
     tags: { lifeAreas: ['career', 'education', 'money'], situations: ['anxious', 'impatient'], triggers: ['saturn-dasha', 'moon-8th-transit', 'tenth-house-strong', 'general'] },
   },
   {
@@ -80,6 +94,7 @@ export const SAMPLE_VERSES: Verse[] = [
       hi: 'मनुष्य स्वयं अपना उद्धार करे, स्वयं को गिरने न दे। मनुष्य स्वयं ही अपना मित्र है और स्वयं ही अपना शत्रु।',
     },
     translation: OWN,
+    sources: GITA_SOURCES,
     tags: { lifeAreas: ['career', 'education', 'peace', 'health'], situations: ['low', 'stuck'], triggers: ['tenth-house-strong', 'jupiter-dasha', 'rahu-dasha', 'general'] },
   },
   {
@@ -96,6 +111,7 @@ export const SAMPLE_VERSES: Verse[] = [
       hi: 'हे कुन्तीपुत्र, संसार के संपर्क से सर्दी-गर्मी और सुख-दुख आते हैं। वे आते-जाते हैं, टिकते नहीं: हे भारत, उन्हें धैर्य से सहो।',
     },
     translation: OWN,
+    sources: GITA_SOURCES,
     tags: { lifeAreas: ['health', 'peace', 'marriage', 'family'], situations: ['anxious', 'loss', 'impatient'], triggers: ['sade-sati', 'saturn-dasha', 'moon-8th-transit', 'general'] },
   },
   {
@@ -112,6 +128,7 @@ export const SAMPLE_VERSES: Verse[] = [
       hi: 'अपना धर्म, अधूरा निभाया भी, दूसरे के अच्छे से निभाए धर्म से श्रेष्ठ है। अपने धर्म में मरना भी श्रेष्ठ है; दूसरे का धर्म भय देता है।',
     },
     translation: OWN,
+    sources: GITA_SOURCES,
     tags: { lifeAreas: ['career', 'family', 'property'], situations: ['confused', 'tempted'], triggers: ['rahu-dasha', 'mars-dasha', 'general'] },
   },
 ];

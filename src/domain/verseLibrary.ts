@@ -1,7 +1,9 @@
 /**
  * Verse library rules (plan Phase 4, tests P4-10 to P4-17). Pure functions:
- * the library is fixed, reviewed data and the app only chooses from it. No
- * verse text or meaning is ever generated.
+ * the library is fixed, checked data and the app only chooses from it. No
+ * verse text or meaning is generated at run time. The automated check
+ * (Sanskrit against reference editions, meanings against published
+ * translations) replaces a scholar review (decided 23 December).
  */
 import {
   CHART_TRIGGERS, LIFE_AREAS, SITUATIONS,
@@ -30,12 +32,15 @@ export function validateVerse(v: Verse): string[] {
     if (!c.context?.en?.trim() || !c.context?.hi?.trim()) e.push('citation.context');
   }
   const t = v.translation;
-  if (!t || (t.kind !== 'own' && t.kind !== 'public-domain') || !t.name?.trim()) e.push('translation');
+  if (!t || t.kind !== 'own' || !t.name?.trim()) e.push('translation');
+  if (!v.sources?.editions?.length || v.sources.editions.some((x) => !x.trim())) e.push('sources.editions');
+  if (!v.sources?.translations?.length || v.sources.translations.some((x) => !x.trim())) e.push('sources.translations');
   const tags = v.tags;
   if (!tags?.lifeAreas?.length || tags.lifeAreas.some((x) => !LIFE_AREAS.includes(x))) e.push('tags.lifeAreas');
   if (!tags?.situations?.length || tags.situations.some((x) => !SITUATIONS.includes(x))) e.push('tags.situations');
   if (!tags?.triggers?.length || tags.triggers.some((x) => !CHART_TRIGGERS.includes(x))) e.push('tags.triggers');
-  if (v.reviewStatus === 'approved' && (!v.reviewedBy || !v.reviewedAt)) e.push('review');
+  if (!v.check || !['pending', 'passed', 'flagged'].includes(v.check.status)) e.push('check');
+  else if (v.check.status === 'passed' && (!v.check.checkedAt || v.check.issues.length > 0)) e.push('check');
   return e;
 }
 
@@ -61,21 +66,107 @@ export function importLibrary(entries: Verse[]): ImportResult {
   return { accepted, rejected };
 }
 
-/** Any change to an entry sends it back to review (P4-16). */
-export function editVerse(v: Verse, patch: Partial<Omit<Verse, 'id' | 'reviewStatus' | 'reviewedBy' | 'reviewedAt'>>): Verse {
-  return { ...v, ...patch, reviewStatus: 'pending', reviewedBy: null, reviewedAt: null };
-}
+const PENDING: Verse['check'] = { status: 'pending', checkedAt: null, issues: [] };
 
-export function approveVerse(v: Verse, reviewer: string, dateIso: string): Verse {
-  return { ...v, reviewStatus: 'approved', reviewedBy: reviewer, reviewedAt: dateIso };
+/** Any change to an entry sends it back to pending until checked again (P4-16). */
+export function editVerse(v: Verse, patch: Partial<Omit<Verse, 'id' | 'check'>>): Verse {
+  return { ...v, ...patch, check: PENDING };
 }
 
 /**
- * Whether a verse may be shown. Production serves approved verses only.
- * The Phase 1 sample build also shows pending samples, always under the sample mark.
+ * Whether a verse may be shown. Production serves passed entries only.
+ * The sample build also shows pending samples, always under the sample mark.
  */
 export function isServable(v: Verse, allowPending: boolean): boolean {
-  return v.reviewStatus === 'approved' || (allowPending && v.reviewStatus === 'pending');
+  return v.check.status === 'passed' || (allowPending && v.check.status === 'pending');
+}
+
+/** Devanagari text reduced to words: dandas, digits, punctuation and joiners removed. */
+export function sanskritWords(text: string): string[] {
+  return text
+    .normalize('NFC')
+    .replace(/[\u200B-\u200D\uFEFF]/g, '')
+    .replace(/[।॥|.,;:!?'"“”‘’()[\]0-9०-९-]/g, ' ')
+    .split(/\s+/)
+    .filter(Boolean);
+}
+
+export interface ReferenceEdition {
+  name: string;
+  sanskrit: string;
+  /** The same verse's number in that edition, e.g. "2.19.20" or "2.47" */
+  number: string;
+}
+
+/** P4-13: every word and the citation must match each reference edition. Returns the mismatches. */
+export function compareWithEditions(v: Verse, editions: ReferenceEdition[]): string[] {
+  const ours = sanskritWords(v.sanskrit);
+  const c = v.citation;
+  const number = c.chapter ? `${c.book}.${c.chapter}.${c.verse}` : `${c.book}.${c.verse}`;
+  const issues: string[] = [];
+  for (const ed of editions) {
+    if (ed.number !== number) issues.push(`${ed.name}: citation ${ed.number}, ours ${number}`);
+    const theirs = sanskritWords(ed.sanskrit);
+    const n = Math.max(ours.length, theirs.length);
+    for (let i = 0; i < n; i++) {
+      if (ours[i] !== theirs[i]) issues.push(`${ed.name}: word ${i + 1} "${theirs[i] ?? '-'}", ours "${ours[i] ?? '-'}"`);
+    }
+  }
+  return issues;
+}
+
+function plainWords(text: string): string[] {
+  return text.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{M}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean);
+}
+
+/** A run of this many consecutive words shared with a published translation counts as copied. */
+export const COPY_RUN = 8;
+
+/**
+ * P4-12: the meaning must be our own. Returns every sentence (4 words or more)
+ * or run of COPY_RUN consecutive words that also appears in a translation it
+ * was checked against.
+ */
+export function copiedPhrases(meaning: string, translations: string[]): string[] {
+  const ours = plainWords(meaning);
+  const found = new Set<string>();
+  for (const t of translations) {
+    const theirs = ` ${plainWords(t).join(' ')} `;
+    for (const sentence of meaning.split(/(?<=[.!?।])\s+/)) {
+      const w = plainWords(sentence);
+      if (w.length >= 4 && theirs.includes(` ${w.join(' ')} `)) found.add(w.join(' '));
+    }
+    for (let i = 0; i + COPY_RUN <= ours.length; i++) {
+      const run = ours.slice(i, i + COPY_RUN).join(' ');
+      if (theirs.includes(` ${run} `)) found.add(run);
+    }
+  }
+  return [...found];
+}
+
+/** Each entry is compared with at least this many reference editions and published translations. */
+export const MIN_EDITIONS = 3;
+export const MIN_TRANSLATIONS = 3;
+
+/**
+ * The automated check. Passes only when the Sanskrit and citation match every
+ * reference edition and neither meaning copies from the translations. Anything
+ * else is flagged and the entry stays off until fixed (P4-12, P4-13).
+ */
+export function checkVerse(
+  v: Verse,
+  refs: { editions: ReferenceEdition[]; translations: { name: string; en?: string; hi?: string }[] },
+  dateIso: string,
+): Verse {
+  const issues = validateVerse({ ...v, check: PENDING });
+  if (refs.editions.length < MIN_EDITIONS) issues.push(`needs ${MIN_EDITIONS} reference editions, got ${refs.editions.length}`);
+  if (refs.translations.length < MIN_TRANSLATIONS) issues.push(`needs ${MIN_TRANSLATIONS} translations to compare, got ${refs.translations.length}`);
+  issues.push(...compareWithEditions(v, refs.editions));
+  for (const lang of ['en', 'hi'] as const) {
+    const texts = refs.translations.map((t) => t[lang]).filter((x): x is string => !!x);
+    for (const phrase of copiedPhrases(v.meaning[lang], texts)) issues.push(`meaning.${lang} copies "${phrase}"`);
+  }
+  return { ...v, check: { status: issues.length ? 'flagged' : 'passed', checkedAt: dateIso, issues } };
 }
 
 export interface VerseQuery {
@@ -100,7 +191,7 @@ function fnv(s: string): number {
 
 /**
  * Chooses one verse. Only servable entries tagged with a requested trigger or
- * the life area qualify; with none, an approved "general" verse of that life
+ * the life area qualify; with none, a checked "general" verse of that life
  * area, then any general verse. Never returns invented text: null if the
  * library has nothing servable (P4-14, P4-15). Same input, same verse.
  */
@@ -127,12 +218,16 @@ export function selectVerse(library: Verse[], q: VerseQuery, opts: { allowPendin
   return [...list].sort((a, b) => score(b) - score(a) || fnv(q.seed + a.id) - fnv(q.seed + b.id))[0];
 }
 
-/** Launch gate (P4-11): 200 to 300 approved, and at least 10 for each life area. */
+/** Launch size (decided 23 December): 50 checked verses, at least 5 for each life area; growing to 200–300 later. */
+export const LAUNCH_VERSES = 50;
+export const MIN_PER_LIFE_AREA = 5;
+
+/** Launch gate (P4-11). */
 export function launchReadiness(library: Verse[]) {
-  const approved = library.filter((v) => v.reviewStatus === 'approved');
-  const perArea = Object.fromEntries(LIFE_AREAS.map((a) => [a, approved.filter((v) => v.tags.lifeAreas.includes(a)).length])) as Record<LifeArea, number>;
-  const ready = approved.length >= 200 && approved.length <= 300 && LIFE_AREAS.every((a) => perArea[a] >= 10);
-  return { approved: approved.length, perArea, ready };
+  const passed = library.filter((v) => v.check.status === 'passed');
+  const perArea = Object.fromEntries(LIFE_AREAS.map((a) => [a, passed.filter((v) => v.tags.lifeAreas.includes(a)).length])) as Record<LifeArea, number>;
+  const ready = passed.length >= LAUNCH_VERSES && LIFE_AREAS.every((a) => perArea[a] >= MIN_PER_LIFE_AREA);
+  return { passed: passed.length, perArea, ready };
 }
 
 const WORK_HI = { 'Valmiki Ramayana': 'वाल्मीकि रामायण', 'Bhagavad Gita': 'भगवद्गीता' } as const;

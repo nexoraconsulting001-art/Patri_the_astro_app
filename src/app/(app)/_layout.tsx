@@ -12,7 +12,8 @@ export default function AppLayout() {
   return (
     <Stack
       screenOptions={{
-        headerStyle: { backgroundColor: colors.bg },
+        headerStyle: { backgroundColor: colors.dawn },
+        headerShadowVisible: false,
         headerTintColor: colors.maroon,
         headerTitleStyle: { fontFamily: fonts.heading },
         headerBackTitle: t('common.back'),
@@ -27,7 +28,7 @@ export default function AppLayout() {
       <Stack.Screen name="help" options={{ title: t('help.title') }} />
       <Stack.Screen name="family-add" options={{ title: t('family.addTitle') }} />
       <Stack.Screen name="recite/[id]" options={{ headerShown: false, presentation: 'fullScreenModal' }} />
-      <Stack.Screen name="share" options={{ title: t('share.title') }} />
+      <Stack.Screen name="share" options={{ headerShown: false, presentation: 'transparentModal', animation: 'slide_from_bottom', contentStyle: { backgroundColor: 'transparent' } }} />
       <Stack.Screen name="calculators/[slug]" options={{ title: t('calc.title') }} />
     </Stack>
   );
