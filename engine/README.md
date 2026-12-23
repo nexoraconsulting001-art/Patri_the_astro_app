@@ -1,0 +1,41 @@
+# Patri engine
+
+Python calculation engine for Patri. Step 1 covers:
+
+- birth time to world time with the IANA time-zone history (`timeconv.py`)
+- apparent planet positions from NASA JPL DE440 via Skyfield (`positions.py`)
+- Lahiri (Chitra Paksha) ayanamsa (`ayanamsa.py`)
+- Rahu/Ketu by the **true** (osculating) node (`positions.py`)
+- lagna (`lagna.py`)
+
+Every result carries `engine_version` and `settings` so a reading can be
+reproduced later.
+
+## Run the tests
+
+```bash
+cd engine
+python -m venv .venv && . .venv/bin/activate
+pip install -e .[dev]
+./scripts/fetch_ephemeris.sh
+pytest
+```
+
+## Accuracy checks
+
+`tests/reference/swisseph_reference.json` holds 100 charts (1850-2149, 25 places
+in India and abroad, plus hand-picked cases) computed with Swiss Ephemeris
+2.10.03. The tests require agreement within **1 arc-second** for every planet,
+the true node and the lagna, and 0.01" for the ayanamsa. Signs must match.
+CI fails, and nothing can be deployed, if any check fails.
+
+Swiss Ephemeris is used **only** to build that file (`scripts/make_reference.py`,
+extra `reference`). It is never imported by `patri_engine` and never shipped or
+served, so its AGPL licence does not apply to Patri.
+
+## Known limits
+
+- Dates outside 1849-12-26 to 2150-01-22 (the DE440s range) are refused.
+- Lagna is not calculated beyond 66 degrees latitude (polar circles).
+- Before 1956, Bombay and Calcutta used their own local times. The IANA zone
+  uses IST, so the chart adds the warning `india_pre_1956_local_time`.
