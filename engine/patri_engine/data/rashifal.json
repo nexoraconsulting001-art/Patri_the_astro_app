@@ -1,0 +1,71 @@
+{
+ "_about": "Fixed daily lines for Aaj ka Rashifal, by the day's lead life area and tone. Written by us; reviewed text, not generated. Rule meanings are in rules.json.",
+ "marg": {
+  "self": {
+   "supportive": {"en": "Your energy is with you today. Take one clear step on something you have been putting off.", "hi": "आज ऊर्जा आपके साथ है। जिस काम को टालते आ रहे हैं, उस पर एक साफ़ कदम उठाइए।"},
+   "needs_care": {"en": "Be gentle with yourself today. Keep to your routine and let small things pass.", "hi": "आज अपने प्रति नरमी रखिए। अपनी दिनचर्या पर टिके रहिए और छोटी बातों को जाने दीजिए।"}
+  },
+  "career": {
+   "supportive": {"en": "Work done sincerely today is noticed. Give your full attention to the task in front of you.", "hi": "आज ईमानदारी से किया गया काम दिखाई देता है। सामने के काम पर पूरा ध्यान दीजिए।"},
+   "needs_care": {"en": "At work, listen more than you speak today, and check details before you commit.", "hi": "काम पर आज बोलने से अधिक सुनिए, और कोई वचन देने से पहले बारीकियाँ जाँच लीजिए।"}
+  },
+  "money": {
+   "supportive": {"en": "A steady day for money matters. Plan, save a little, and spend with purpose.", "hi": "धन के मामलों के लिए स्थिर दिन है। योजना बनाइए, थोड़ा बचाइए और सोच-समझकर खर्च कीजिए।"},
+   "needs_care": {"en": "Hold back on large spending or lending today. Write down what comes in and what goes out.", "hi": "आज बड़े खर्च या उधार देने से रुकिए। जो आता है और जो जाता है, उसे लिख लीजिए।"}
+  },
+  "family": {
+   "supportive": {"en": "Spend unhurried time with family today. A kind word at home goes a long way.", "hi": "आज परिवार के साथ बिना जल्दबाज़ी के समय बिताइए। घर में कहा गया एक मीठा शब्द बहुत दूर तक जाता है।"},
+   "needs_care": {"en": "Family moods may be tender today. Speak softly and avoid reopening old disagreements.", "hi": "आज परिवार में मन कोमल हो सकते हैं। धीरे बोलिए और पुराने मतभेद फिर से मत छेड़िए।"}
+  },
+  "education": {
+   "supportive": {"en": "A good day to learn. Revise one topic well rather than skimming many.", "hi": "सीखने के लिए अच्छा दिन है। कई विषयों को सरसरी नज़र से देखने के बजाय एक विषय अच्छी तरह दोहराइए।"},
+   "needs_care": {"en": "Focus may wander today. Study in short, quiet sessions and keep distractions away.", "hi": "आज ध्यान भटक सकता है। छोटे, शांत सत्रों में पढ़िए और ध्यान भटकाने वाली चीज़ें दूर रखिए।"}
+  },
+  "wellbeing": {
+   "supportive": {"en": "Good energy for healthy habits today. Move your body and eat simply.", "hi": "आज अच्छी आदतों के लिए अच्छी ऊर्जा है। शरीर को चलाइए और सादा भोजन कीजिए।"},
+   "needs_care": {"en": "Rest well today and do not overload your day. Calm breathing helps.", "hi": "आज अच्छा विश्राम कीजिए और दिन पर ज़्यादा बोझ मत डालिए। शांत साँसें सहायता करती हैं।"}
+  },
+  "spirituality": {
+   "supportive": {"en": "A day that supports prayer and reflection. Give a few quiet minutes to your practice.", "hi": "यह दिन पूजा और चिंतन में सहायक है। अपनी साधना को कुछ शांत मिनट दीजिए।"},
+   "needs_care": {"en": "When the mind is restless today, return to a simple prayer or a few minutes of silence.", "hi": "आज मन बेचैन हो तो एक सरल प्रार्थना या कुछ मिनट के मौन की ओर लौटिए।"}
+  },
+  "relationships": {
+   "supportive": {"en": "Warmth comes easily today. Reach out to someone you value and tell them so.", "hi": "आज आत्मीयता सहज है। किसी प्रिय व्यक्ति से संपर्क कीजिए और उन्हें यह बताइए।"},
+   "needs_care": {"en": "Choose patience in conversations today. Assume good intent before you react.", "hi": "आज बातचीत में धैर्य चुनिए। प्रतिक्रिया देने से पहले सामने वाले की नीयत को अच्छा मानिए।"}
+  }
+ },
+ "sankalp": {
+  "self": {
+   "supportive": {"en": "Today I will finish one task I have been delaying.", "hi": "आज मैं एक टाला हुआ काम पूरा करूँगा।"},
+   "needs_care": {"en": "Today I will keep calm and not react in haste.", "hi": "आज मैं शांत रहूँगा और जल्दबाज़ी में प्रतिक्रिया नहीं दूँगा।"}
+  },
+  "career": {
+   "supportive": {"en": "Today I will give my best to one important piece of work.", "hi": "आज मैं एक ज़रूरी काम को अपना सर्वश्रेष्ठ दूँगा।"},
+   "needs_care": {"en": "Today I will check my work twice before handing it over.", "hi": "आज मैं अपना काम सौंपने से पहले दो बार जाँचूँगा।"}
+  },
+  "money": {
+   "supportive": {"en": "Today I will set aside a small amount as savings.", "hi": "आज मैं थोड़ी राशि बचत के लिए अलग रखूँगा।"},
+   "needs_care": {"en": "Today I will avoid any purchase I do not truly need.", "hi": "आज मैं कोई ऐसी खरीद नहीं करूँगा जिसकी सच में ज़रूरत न हो।"}
+  },
+  "family": {
+   "supportive": {"en": "Today I will share a meal or a talk with my family.", "hi": "आज मैं परिवार के साथ भोजन या बातचीत करूँगा।"},
+   "needs_care": {"en": "Today I will speak gently at home, even if I disagree.", "hi": "आज मैं घर में नरमी से बोलूँगा, भले ही मैं असहमत रहूँ।"}
+  },
+  "education": {
+   "supportive": {"en": "Today I will study one topic with full attention.", "hi": "आज मैं एक विषय पूरे ध्यान से पढ़ूँगा।"},
+   "needs_care": {"en": "Today I will study for twenty quiet minutes without my phone.", "hi": "आज मैं बीस मिनट बिना फ़ोन के शांति से पढ़ूँगा।"}
+  },
+  "wellbeing": {
+   "supportive": {"en": "Today I will walk or exercise for at least twenty minutes.", "hi": "आज मैं कम से कम बीस मिनट टहलूँगा या व्यायाम करूँगा।"},
+   "needs_care": {"en": "Today I will sleep on time and give my body rest.", "hi": "आज मैं समय पर सोऊँगा और शरीर को आराम दूँगा।"}
+  },
+  "spirituality": {
+   "supportive": {"en": "Today I will spend ten minutes in prayer or reading scripture.", "hi": "आज मैं दस मिनट प्रार्थना या शास्त्र पढ़ने में लगाऊँगा।"},
+   "needs_care": {"en": "Today I will sit in silence for five minutes and let the mind settle.", "hi": "आज मैं पाँच मिनट मौन बैठूँगा और मन को शांत होने दूँगा।"}
+  },
+  "relationships": {
+   "supportive": {"en": "Today I will thank someone who has helped me.", "hi": "आज मैं किसी ऐसे व्यक्ति को धन्यवाद दूँगा जिसने मेरी मदद की है।"},
+   "needs_care": {"en": "Today I will listen fully before I reply.", "hi": "आज मैं उत्तर देने से पहले पूरी बात सुनूँगा।"}
+  }
+ }
+}

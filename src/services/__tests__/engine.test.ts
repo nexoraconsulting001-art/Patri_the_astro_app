@@ -1,0 +1,78 @@
+import { LIBRARY_VERSES, findVerse } from '@/data/verses';
+import type { Profile } from '@/domain/types';
+import { importLibrary, launchReadiness, validateVerse } from '@/domain/verseLibrary';
+import { canCalculate, engineEnabled, fetchChart, fetchMilan, fetchToday } from '../engine';
+
+const profile: Profile = {
+  id: 'p1', userId: 'u1', name: 'Asha', relation: 'self', gender: 'female',
+  birth: { date: '1990-05-17', time: '10:00', timeUnknown: false, place: 'New Delhi', placeId: 1, lat: 28.61, lon: 77.21, timeZone: 'Asia/Kolkata' },
+};
+
+function fakeFetch(body: unknown, ok = true) {
+  const calls: { url: string; body: unknown }[] = [];
+  const f = (async (url: string, init?: { body?: string }) => {
+    calls.push({ url, body: init?.body ? JSON.parse(init.body) : null });
+    return { ok, json: async () => body } as Response;
+  }) as unknown as typeof fetch;
+  return { f, calls };
+}
+
+const today = {
+  chart: { profileId: 'p1', lagna: 3, rashi: 1, nakshatra: 3, grahas: [], mahadasha: [], current: { maha: 'Jupiter', antar: 'Venus', from: '2020-01-01', to: '2036-01-01', theme: 'wisdom' }, isSample: false },
+  rashifal: { rashi: 1, day: '2026-12-23', text: { en: 'e', hi: 'h' }, mood: { en: 'Steady', hi: 'स्थिर' }, why: { en: 'w', hi: 'व' }, isSample: false },
+  panchang: { day: '2026-12-23', place: 'New Delhi', tithi: 'Chaturdashi', nakshatra: 'Rohini', vara: 'Budhvar', rahuKaal: '12:18–13:36', abhijit: '', isSample: false },
+  guidance: { day: '2026-12-23', ramId: 'valmiki.4.18.13', krishnaId: 'gita.2.47', aajKaMarg: { en: 'm', hi: 'म' }, why: { en: 'w', hi: 'व' }, sankalp: { en: 's', hi: 'स' }, isSample: false },
+  highlights: [],
+};
+
+describe('engine client', () => {
+  it('is off without a URL and never fetches', async () => {
+    const { f, calls } = fakeFetch(today);
+    expect(engineEnabled('')).toBe(false);
+    expect(await fetchToday(profile, '2026-12-23', [], '', f)).toBeNull();
+    expect(calls).toHaveLength(0);
+  });
+
+  it('needs coordinates and a time zone', async () => {
+    const noPlace = { ...profile, birth: { ...profile.birth, lat: null, lon: null, timeZone: null } };
+    expect(canCalculate(noPlace)).toBe(false);
+    const { f, calls } = fakeFetch(today);
+    expect(await fetchChart(noPlace, '/api', f)).toBeNull();
+    expect(calls).toHaveLength(0);
+  });
+
+  it('turns verse ids into the library verses', async () => {
+    const { f, calls } = fakeFetch(today);
+    const r = await fetchToday(profile, '2026-12-23', ['gita.6.5'], '/api', f);
+    expect(calls[0].url).toBe('/api/today');
+    expect(calls[0].body).toMatchObject({ day: '2026-12-23', recentVerseIds: ['gita.6.5'] });
+    expect(r?.guidance.ram.id).toBe('valmiki.4.18.13');
+    expect(r?.guidance.krishna.citation.work).toBe('Bhagavad Gita');
+    expect(r?.chart.isSample).toBe(false);
+  });
+
+  it('refuses a verse the library does not hold, and server errors', async () => {
+    const bad = { ...today, guidance: { ...today.guidance, krishnaId: 'gita.99.99' } };
+    expect(await fetchToday(profile, '2026-12-23', [], '/api', fakeFetch(bad).f)).toBeNull();
+    expect(await fetchMilan(profile, profile, '/api', fakeFetch({}, false).f)).toBeNull();
+  });
+});
+
+describe('launch library from the engine', () => {
+  it('holds 50 passed verses that the app accepts', () => {
+    expect(LIBRARY_VERSES).toHaveLength(50);
+    for (const v of LIBRARY_VERSES) expect(validateVerse(v)).toEqual([]);
+    expect(importLibrary(LIBRARY_VERSES).rejected).toEqual([]);
+    expect(LIBRARY_VERSES.every((v) => v.check.status === 'passed')).toBe(true);
+    expect(LIBRARY_VERSES.filter((v) => v.source === 'gita')).toHaveLength(25);
+  });
+
+  it('meets the launch gate', () => {
+    expect(launchReadiness(LIBRARY_VERSES).ready).toBe(true);
+  });
+
+  it('finds library and sample verses by id', () => {
+    expect(findVerse('gita.2.47')?.source).toBe('gita');
+    expect(findVerse('gita-2-47')?.source).toBe('gita');
+  });
+});

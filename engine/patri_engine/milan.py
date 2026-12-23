@@ -1,0 +1,173 @@
+"""Ashtakoota (36 gun) matching from the two Moon positions.
+
+Agreed rules (same in every source checked): varna by Moon sign, tara,
+graha maitri from the natural friendships, bhakoot, nadi, the nakshatra ->
+yoni and nakshatra -> gana assignments, and the enemy (0) and same (4) yoni
+pairs.
+
+Tables that differ between published sources are marked UNVERIFIED below:
+the vashya matrix, the in-between yoni scores, and the mixed-gana scores.
+They follow the North Indian tables published by saravali.de. Before launch
+they must be checked against the reference app chosen for Patri.
+"""
+
+from __future__ import annotations
+
+from dataclasses import asdict, dataclass
+
+from .dignity import SIGN_LORDS, relationship
+from .nakshatra import nakshatra_of
+from .zodiac import degree_in_sign, sign_index
+
+CONVENTION = "north_indian_saravali_v1"
+UNVERIFIED = ["vashya", "yoni (scores 1-3)", "gana (mixed pairs)"]
+
+# 0 Brahmin, 1 Kshatriya, 2 Vaishya, 3 Shudra (water, fire, earth, air signs)
+VARNA_BY_SIGN = [1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 0]
+
+# 0 chatushpada, 1 manava, 2 jalachara, 3 vanachara, 4 keeta
+def vashya_group(moon_lon: float) -> int:
+    s, d = sign_index(moon_lon), degree_in_sign(moon_lon)
+    if s in (0, 1):
+        return 0
+    if s in (2, 5, 6, 10):
+        return 1
+    if s in (3, 11):
+        return 2
+    if s == 4:
+        return 3
+    if s == 7:
+        return 4
+    if s == 8:  # Dhanu: first half human, second half quadruped
+        return 1 if d < 15 else 0
+    if s == 9:  # Makara: first half quadruped, second half water
+        return 0 if d < 15 else 2
+    raise AssertionError(s)
+
+
+# UNVERIFIED: VASHYA[bride][groom]
+VASHYA = [
+    [2.0, 0.5, 1.0, 0.0, 2.0],
+    [0.5, 2.0, 0.0, 0.0, 0.0],
+    [1.0, 0.0, 2.0, 2.0, 2.0],
+    [0.0, 0.0, 2.0, 2.0, 0.0],
+    [1.0, 0.0, 1.0, 0.0, 2.0],
+]
+
+YONI_ANIMALS = ["horse", "elephant", "sheep", "serpent", "dog", "cat", "rat", "cow",
+                "buffalo", "tiger", "deer", "monkey", "mongoose", "lion"]
+YONI_BY_NAKSHATRA = [0, 1, 2, 3, 3, 4, 5, 2, 5, 6, 6, 7, 8, 9, 8, 9, 10, 10, 4, 11, 12, 11, 13, 0, 13, 7, 1]
+# Symmetric. 4 = same, 0 = sworn enemies; 1-3 UNVERIFIED.
+YONI = [
+    [4, 2, 2, 3, 2, 2, 2, 1, 0, 1, 1, 3, 2, 1],
+    [2, 4, 3, 3, 2, 2, 2, 2, 3, 1, 2, 3, 2, 0],
+    [2, 3, 4, 2, 1, 2, 1, 3, 3, 1, 2, 0, 3, 1],
+    [3, 3, 2, 4, 2, 1, 1, 1, 1, 2, 2, 2, 0, 2],
+    [2, 2, 1, 2, 4, 2, 1, 2, 2, 1, 0, 2, 1, 1],
+    [2, 2, 2, 1, 2, 4, 0, 2, 2, 1, 3, 3, 2, 1],
+    [2, 2, 1, 1, 1, 0, 4, 2, 2, 2, 2, 2, 1, 2],
+    [1, 2, 3, 1, 2, 2, 2, 4, 3, 0, 3, 2, 2, 1],
+    [0, 3, 3, 1, 2, 2, 2, 3, 4, 1, 2, 2, 2, 1],
+    [1, 1, 1, 2, 1, 1, 2, 0, 1, 4, 1, 1, 2, 1],
+    [1, 2, 2, 2, 0, 3, 2, 3, 2, 1, 4, 2, 2, 1],
+    [3, 3, 0, 2, 2, 3, 2, 2, 2, 1, 2, 4, 3, 2],
+    [2, 2, 3, 0, 1, 2, 1, 2, 2, 2, 2, 3, 4, 2],
+    [1, 0, 1, 2, 1, 1, 2, 1, 1, 1, 1, 2, 2, 4],
+]
+
+# 0 deva, 1 manushya, 2 rakshasa
+GANA_BY_NAKSHATRA = [0, 1, 2, 1, 0, 1, 0, 0, 2, 2, 1, 1, 0, 2, 0, 2, 0, 2, 2, 1, 1, 0, 2, 2, 1, 1, 0]
+# UNVERIFIED (mixed pairs): GANA[bride][groom]
+GANA = [
+    [6, 6, 0],
+    [5, 6, 0],
+    [1, 0, 6],
+]
+
+# 0 aadi, 1 madhya, 2 antya (zig-zag through the 27 nakshatras)
+NADI_BY_NAKSHATRA = [0, 1, 2, 2, 1, 0] * 4 + [0, 1, 2]
+
+MAITRI_SCORE = {
+    ("friend", "friend"): 5.0,
+    ("friend", "neutral"): 4.0,
+    ("neutral", "neutral"): 3.0,
+    ("friend", "enemy"): 1.0,
+    ("neutral", "enemy"): 0.5,
+    ("enemy", "enemy"): 0.0,
+}
+
+
+@dataclass
+class Koota:
+    name: str
+    score: float
+    max_score: float
+    detail: dict
+
+
+@dataclass
+class MilanResult:
+    total: float
+    max_total: float
+    kootas: list[Koota]
+    nadi_dosha: bool
+    bhakoot_dosha: bool
+    convention: str
+    unverified: list[str]
+    note: str
+
+    def to_dict(self):
+        return asdict(self)
+
+
+def _tara_good(from_nak: int, to_nak: int) -> bool:
+    count = (to_nak - from_nak) % 27 + 1  # inclusive count
+    return count % 9 not in (3, 5, 7)  # vipat, pratyari, vadha
+
+
+def ashtakoota(groom_moon_lon: float, bride_moon_lon: float) -> MilanResult:
+    gs, bs = sign_index(groom_moon_lon), sign_index(bride_moon_lon)
+    gn, bn = nakshatra_of(groom_moon_lon).index, nakshatra_of(bride_moon_lon).index
+    kootas = []
+
+    gv, bv = VARNA_BY_SIGN[gs], VARNA_BY_SIGN[bs]
+    kootas.append(Koota("varna", 1.0 if gv <= bv else 0.0, 1, {"groom": gv, "bride": bv}))
+
+    gw, bw = vashya_group(groom_moon_lon), vashya_group(bride_moon_lon)
+    kootas.append(Koota("vashya", VASHYA[bw][gw], 2, {"groom": gw, "bride": bw}))
+
+    t = 1.5 * _tara_good(bn, gn) + 1.5 * _tara_good(gn, bn)
+    kootas.append(Koota("tara", t, 3, {}))
+
+    gy, by = YONI_BY_NAKSHATRA[gn], YONI_BY_NAKSHATRA[bn]
+    kootas.append(Koota("yoni", float(YONI[by][gy]), 4, {"groom": YONI_ANIMALS[gy], "bride": YONI_ANIMALS[by]}))
+
+    gl, bl = SIGN_LORDS[gs], SIGN_LORDS[bs]
+    if gl == bl:
+        m = 5.0
+    else:
+        pair = sorted([relationship(gl, bl), relationship(bl, gl)], key=["friend", "neutral", "enemy"].index)
+        m = MAITRI_SCORE[tuple(pair)]
+    kootas.append(Koota("graha_maitri", m, 5, {"groom_lord": gl, "bride_lord": bl}))
+
+    gg, bg = GANA_BY_NAKSHATRA[gn], GANA_BY_NAKSHATRA[bn]
+    kootas.append(Koota("gana", float(GANA[bg][gg]), 6, {"groom": gg, "bride": bg}))
+
+    d1 = (gs - bs) % 12 + 1
+    d2 = (bs - gs) % 12 + 1
+    bhakoot_bad = {d1, d2} in ({2, 12}, {5, 9}, {6, 8})
+    kootas.append(Koota("bhakoot", 0.0 if bhakoot_bad else 7.0, 7, {"distance": [d1, d2]}))
+
+    nadi_same = NADI_BY_NAKSHATRA[gn] == NADI_BY_NAKSHATRA[bn]
+    kootas.append(Koota("nadi", 0.0 if nadi_same else 8.0, 8, {"groom": NADI_BY_NAKSHATRA[gn], "bride": NADI_BY_NAKSHATRA[bn]}))
+
+    return MilanResult(
+        total=sum(k.score for k in kootas),
+        max_total=36.0,
+        kootas=kootas,
+        nadi_dosha=nadi_same,
+        bhakoot_dosha=bhakoot_bad,
+        convention=CONVENTION,
+        unverified=list(UNVERIFIED),
+        note="Cancellations of Nadi and Bhakoot dosha vary between traditions and are not applied to the score.",
+    )
