@@ -1,4 +1,5 @@
 import type { Verse } from '@/domain/types';
+import libraryJson from './verses.generated.json';
 
 /**
  * Sample entries in the library format (plan Phase 4). These are PLACEHOLDERS:
@@ -133,6 +134,13 @@ export const SAMPLE_VERSES: Verse[] = [
   },
 ];
 
+/**
+ * The launch library: 50 checked verses exported from the engine
+ * (engine/scripts/export_app_verses.py; the engine's data/verses.json is the
+ * source of truth). Each passed 3 Sanskrit editions and 3 translations.
+ */
+export const LIBRARY_VERSES = libraryJson as unknown as Verse[];
+
 export function findVerse(id: string): Verse | undefined {
-  return SAMPLE_VERSES.find((v) => v.id === id);
+  return LIBRARY_VERSES.find((v) => v.id === id) ?? SAMPLE_VERSES.find((v) => v.id === id);
 }

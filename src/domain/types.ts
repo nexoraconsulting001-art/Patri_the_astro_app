@@ -79,10 +79,13 @@ export interface Rashifal {
   rashi: number;
   day: string;
   text: { en: string; hi: string };
-  luckyColour: { en: string; hi: string };
-  luckyNumber: number;
+  /** Sample data only: the engine has no classical basis for these and leaves them out. */
+  luckyColour?: { en: string; hi: string };
+  luckyNumber?: number;
   mood: { en: string; hi: string };
   why: { en: string; hi: string };
+  /** From the engine: supportive, mixed or needs_care */
+  tone?: string;
   isSample: boolean;
 }
 
@@ -182,6 +185,8 @@ export interface DailyGuidance {
   krishna: Verse;
   aajKaMarg: { en: string; hi: string };
   why: { en: string; hi: string };
+  /** From the engine: the day's resolution line */
+  sankalp?: { en: string; hi: string };
   isSample: boolean;
 }
 

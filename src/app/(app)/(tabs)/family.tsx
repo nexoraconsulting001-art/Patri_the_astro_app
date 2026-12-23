@@ -3,7 +3,10 @@ import React from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { Avatar, Body, SampleMark, Screen, Title } from '@/components/ui';
 import { GRAHA_HI, RASHI } from '@/domain/astro';
+import type { Profile } from '@/domain/types';
 import { services } from '@/services';
+import { useEngineChart } from '@/hooks/useEngine';
+import { engineEnabled } from '@/services/engine';
 import { useStore } from '@/state/AppStore';
 import { colors, fonts, radius, shadow } from '@/theme';
 
@@ -13,11 +16,10 @@ export default function Family() {
   const router = useRouter();
   return (
     <Screen testID="screen-family">
-      <SampleMark />
+      <SampleMark show={!engineEnabled()} />
       <Title>{t('family.title')}</Title>
       <Body muted style={{ marginBottom: 12 }}>{t('family.sub')}</Body>
       {state.profiles.map((p, i) => {
-        const chart = services.calculation.chart(p);
         const active = p.id === state.activeProfileId;
         return (
           <Pressable
@@ -33,9 +35,7 @@ export default function Family() {
               <Text style={{ fontFamily: fonts.heading, fontSize: 16, color: colors.ink }}>
                 {p.name} <Text style={{ color: colors.maroon }}>· {p.relation === 'self' ? t('family.you') : t(`relation.${p.relation}`)}</Text>
               </Text>
-              <Text style={{ fontFamily: fonts.body, fontSize: 13, color: colors.muted, marginTop: 2 }}>
-                {hi ? RASHI[chart.rashi].hi : RASHI[chart.rashi].en} {t('kundli.rashi').toLowerCase()} · {hi ? GRAHA_HI[chart.current.maha] : chart.current.maha}–{hi ? GRAHA_HI[chart.current.antar] : chart.current.antar}
-              </Text>
+              <ChartLine p={p} hi={hi} />
               {active ? <Text style={{ fontFamily: fonts.bodyBold, color: colors.maroon, fontSize: 12, marginTop: 2 }} testID="family-active-mark">{t('family.active')}</Text> : null}
             </View>
             <Text style={{ fontSize: 22, color: colors.inkSoft }} accessibilityElementsHidden>›</Text>
@@ -52,5 +52,16 @@ export default function Family() {
       </Pressable>
       <Body muted style={{ fontSize: 13, marginTop: 10, textAlign: 'center' }}>{t('family.note')}</Body>
     </Screen>
+  );
+}
+
+/** Moon sign and running dasha for one family member: the engine's chart when available. */
+function ChartLine({ p, hi }: { p: Profile; hi: boolean }) {
+  const { t } = useStore();
+  const chart = useEngineChart(p) ?? services.calculation.chart(p);
+  return (
+    <Text style={{ fontFamily: fonts.body, fontSize: 13, color: colors.muted, marginTop: 2 }}>
+      {hi ? RASHI[chart.rashi].hi : RASHI[chart.rashi].en} {t('kundli.rashi').toLowerCase()} · {hi ? GRAHA_HI[chart.current.maha] : chart.current.maha}–{hi ? GRAHA_HI[chart.current.antar] : chart.current.antar}
+    </Text>
   );
 }

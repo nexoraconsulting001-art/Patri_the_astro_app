@@ -4,6 +4,7 @@ import { Text, View } from 'react-native';
 import { Avatar, Body, Button, Card, Chip, Row, SampleMark, Screen, Title } from '@/components/ui';
 import { NAKSHATRA } from '@/domain/astro';
 import { services } from '@/services';
+import { useEngineChart, useEngineMilan } from '@/hooks/useEngine';
 import { useStore } from '@/state/AppStore';
 import { activeProfile } from '@/state/model';
 import { colors, fonts, radius, shadow } from '@/theme';
@@ -15,12 +16,17 @@ export default function Milan() {
   const others = state.profiles.filter((p) => p.id !== a?.id);
   const [bId, setBId] = useState<string | null>(others[0]?.id ?? null);
   const b = others.find((p) => p.id === bId) ?? null;
+  const liveResult = useEngineMilan(a, b);
+  const liveA = useEngineChart(a);
+  const liveB = useEngineChart(b);
   if (!a) return null;
-  const result = b ? services.calculation.milan(a, b) : null;
+  const result = liveResult ?? (b ? services.calculation.milan(a, b) : null);
+  const nakA = (liveA ?? services.calculation.chart(a)).nakshatra;
+  const nakB = b ? (liveB ?? services.calculation.chart(b)).nakshatra : 0;
 
   return (
     <Screen testID="screen-milan">
-      <SampleMark />
+      <SampleMark show={result?.isSample ?? true} />
       <Title>{t('milan.title')}</Title>
       <Body style={{ fontFamily: fonts.bodyBold }}>{a.name}</Body>
       {others.length === 0 ? (
@@ -39,7 +45,7 @@ export default function Milan() {
         <>
           <View testID="milan-result" style={{ backgroundColor: colors.maroon, borderRadius: radius.card, padding: 18, marginBottom: 14, boxShadow: shadow.raised }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-              <Person name={a.name} sub={NAKSHATRA[services.calculation.chart(a).nakshatra]} light />
+              <Person name={a.name} sub={NAKSHATRA[nakA]} light />
               <View style={{ alignItems: 'center' }}>
                 <Text style={{ fontFamily: fonts.display, fontSize: 44, color: '#fff' }} testID="milan-total">
                   {result.total}
@@ -47,7 +53,7 @@ export default function Milan() {
                 </Text>
                 <Text style={{ fontFamily: fonts.body, fontSize: 13, color: colors.goldSoft }}>{t('milan.gunas')}</Text>
               </View>
-              <Person name={b.name} sub={NAKSHATRA[services.calculation.chart(b).nakshatra]} />
+              <Person name={b.name} sub={NAKSHATRA[nakB]} />
             </View>
             <Text style={{ fontFamily: fonts.body, fontSize: 14, lineHeight: 20, color: '#fff', textAlign: 'center', marginTop: 12 }}>{result.note}</Text>
           </View>

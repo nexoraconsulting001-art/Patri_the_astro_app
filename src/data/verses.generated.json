@@ -1,0 +1,3050 @@
+[
+ {
+  "id": "gita.2.14",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 2,
+   "chapter": null,
+   "verse": 14,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः।\nआगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥",
+  "meaning": {
+   "en": "When the senses meet their objects, they bring heat and cold, comfort and pain. Such feelings arrive and pass and are never permanent, so endure them patiently.",
+   "hi": "जब इन्द्रियाँ अपने विषयों से मिलती हैं, तो सर्दी-गर्मी और सुख-दुःख देती हैं। ये भाव आते-जाते रहते हैं, टिकते नहीं, इसलिए इन्हें धैर्य से सहो।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "impatient",
+    "loss"
+   ],
+   "triggers": [
+    "sade-sati",
+    "saturn-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.2.38",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 2,
+   "chapter": null,
+   "verse": 38,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ।\nततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥",
+  "meaning": {
+   "en": "Treat comfort and hardship, profit and loss, winning and losing alike, then turn to your task. Done in this spirit, it brings you no fault.",
+   "hi": "आराम और कठिनाई, लाभ और हानि, जीत और हार को एक समान मानकर अपना कर्तव्य करो। इस भाव से किया गया कर्म तुम्हें दोषी नहीं बनाता।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "career",
+    "peace",
+    "money",
+    "property"
+   ],
+   "situations": [
+    "anxious",
+    "confused"
+   ],
+   "triggers": [
+    "moon-8th-transit",
+    "tenth-house-strong",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.2.40",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 2,
+   "chapter": null,
+   "verse": 40,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते।\nस्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात् ॥",
+  "meaning": {
+   "en": "On this path no effort is ever lost and no harm comes of it. Even a little of this practice protects one from great fear.",
+   "hi": "इस मार्ग पर कोई प्रयास व्यर्थ नहीं जाता और इससे कोई हानि नहीं होती। इसका थोड़ा-सा पालन भी बड़े भय से बचा लेता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace"
+   ],
+   "situations": [
+    "low",
+    "stuck"
+   ],
+   "triggers": [
+    "tenth-house-strong",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.2.47",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 2,
+   "chapter": null,
+   "verse": 47,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदा चन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥",
+  "meaning": {
+   "en": "Your right is to your work alone, never to its results. Do not make the results your motive, and do not slip into doing nothing.",
+   "hi": "तुम्हारा अधिकार केवल कर्म पर है, उसके फल पर कभी नहीं। फल को अपने कर्म का कारण मत बनाओ, और कर्म छोड़ बैठने की ओर भी मत झुको।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "career",
+    "education"
+   ],
+   "situations": [
+    "confused",
+    "stuck"
+   ],
+   "triggers": [
+    "tenth-house-strong",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.2.48",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 2,
+   "chapter": null,
+   "verse": 48,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनंजय।\nसिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥",
+  "meaning": {
+   "en": "Do your work steady in yoga, letting go of attachment and staying even in success and failure. This evenness is what is called yoga.",
+   "hi": "योग में स्थिर रहकर, आसक्ति छोड़कर और सफलता-असफलता में एक जैसे रहकर कर्म करो। यही समभाव योग कहलाता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "career",
+    "peace"
+   ],
+   "situations": [
+    "anxious",
+    "stuck"
+   ],
+   "triggers": [
+    "moon-8th-transit",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.2.50",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 2,
+   "chapter": null,
+   "verse": 50,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते।\nतस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम् ॥",
+  "meaning": {
+   "en": "A person whose understanding is clear sets aside good and bad deeds alike, here in this life. Commit to yoga, then: yoga means acting with skill.",
+   "hi": "जिसकी बुद्धि स्पष्ट है, वह इसी जीवन में अच्छे और बुरे कर्मों के बंधन से ऊपर उठ जाता है। इसलिए योग में लगो; कर्म को कुशलता से करना ही योग है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "career",
+    "education"
+   ],
+   "situations": [
+    "stuck"
+   ],
+   "triggers": [
+    "tenth-house-strong",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.2.56",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 2,
+   "chapter": null,
+   "verse": 56,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः।\nवीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ॥",
+  "meaning": {
+   "en": "Someone unshaken by sorrow, with no hunger for pleasures, beyond attachment, fear and anger: such a person is called a sage whose wisdom is steady.",
+   "hi": "जो दुःख में विचलित नहीं होता, सुखों की लालसा नहीं रखता, और आसक्ति, भय व क्रोध से परे है, वही स्थिर बुद्धि वाला मुनि कहलाता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "anxious",
+    "tempted"
+   ],
+   "triggers": [
+    "mars-dasha",
+    "moon-8th-transit",
+    "rahu-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.2.62",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 2,
+   "chapter": null,
+   "verse": 62,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते।\nसङ्गात्संजायते कामः कामात्क्रोधोऽभिजायते ॥",
+  "meaning": {
+   "en": "When a person keeps dwelling on the objects of the senses, attachment to them grows. From attachment comes desire, and from desire comes anger.",
+   "hi": "जब मनुष्य बार-बार विषयों का चिंतन करता है, तो उनमें आसक्ति बढ़ती है। आसक्ति से कामना जन्म लेती है, और कामना से क्रोध।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health",
+    "family",
+    "marriage"
+   ],
+   "situations": [
+    "conflict",
+    "tempted"
+   ],
+   "triggers": [
+    "seventh-house-afflicted",
+    "mars-dasha",
+    "rahu-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.2.63",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 2,
+   "chapter": null,
+   "verse": 63,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "क्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः।\nस्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥",
+  "meaning": {
+   "en": "From anger comes confusion, from confusion a wandering memory, from a lost memory the loss of judgement, and once judgement is lost a person is lost.",
+   "hi": "क्रोध से भ्रम होता है, भ्रम से स्मृति डगमगाती है, स्मृति खोने से विवेक चला जाता है, और विवेक खोकर मनुष्य अपना मार्ग खो देता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health",
+    "family",
+    "marriage"
+   ],
+   "situations": [
+    "conflict",
+    "tempted"
+   ],
+   "triggers": [
+    "seventh-house-afflicted",
+    "mars-dasha",
+    "rahu-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.2.70",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 2,
+   "chapter": null,
+   "verse": 70,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "आपूर्यमाणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत्।\nतद्वत्कामा यं प्रविशन्ति सर्वे स शान्तिमाप्नोति न कामकामी ॥",
+  "meaning": {
+   "en": "As rivers keep flowing into the ocean, which stays full and unmoved, so one into whom all desires flow without stirring them finds peace, not one who chases desires.",
+   "hi": "जैसे नदियाँ भरे हुए, अचल सागर में मिलती रहती हैं और वह शांत रहता है, वैसे ही जिसमें सब इच्छाएँ आकर भी उसे विचलित न करें, वही शांति पाता है; इच्छाओं के पीछे भागने वाला नहीं।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "anxious"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.2.71",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 2,
+   "chapter": null,
+   "verse": 71,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः।\nनिर्ममो निरहंकारः स शान्तिमधिगच्छति ॥",
+  "meaning": {
+   "en": "Whoever drops every craving and moves through life free of longing, free of 'mine' and free of ego, comes to peace.",
+   "hi": "जो सारी लालसाएँ छोड़कर, बिना चाह के, 'मेरा' और अहंकार के भाव से मुक्त होकर जीता है, वह शांति पाता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "anxious"
+   ],
+   "triggers": [
+    "rahu-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.3.8",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 3,
+   "chapter": null,
+   "verse": 8,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः।\nशरीरयात्रापि च ते न प्रसिध्येदकर्मणः ॥",
+  "meaning": {
+   "en": "Do the work that is yours to do; action is better than inaction. Without action, even the upkeep of your body would not be possible.",
+   "hi": "जो कर्म तुम्हारा है, उसे करो; कर्म न करने से कर्म करना श्रेष्ठ है। बिना कर्म के तो शरीर का निर्वाह भी संभव नहीं।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "career",
+    "peace"
+   ],
+   "situations": [
+    "confused",
+    "stuck"
+   ],
+   "triggers": [
+    "tenth-house-strong",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.3.19",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 3,
+   "chapter": null,
+   "verse": 19,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "तस्मादसक्तः सततं कार्यं कर्म समाचर।\nअसक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः ॥",
+  "meaning": {
+   "en": "So, without attachment, keep doing the work that needs to be done. By acting without attachment, a person reaches the highest.",
+   "hi": "इसलिए आसक्ति छोड़कर, जो कर्म करना चाहिए उसे करते रहो। आसक्ति के बिना कर्म करने वाला मनुष्य परम लक्ष्य को पाता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "career",
+    "peace"
+   ],
+   "situations": [
+    "anxious",
+    "stuck"
+   ],
+   "triggers": [
+    "rahu-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.3.21",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 3,
+   "chapter": null,
+   "verse": 21,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः।\nस यत्प्रमाणं कुरुते लोकस्तदनुवर्तते ॥",
+  "meaning": {
+   "en": "Whatever a leading person does, others follow. Whatever standard they set, the world goes by it.",
+   "hi": "श्रेष्ठ व्यक्ति जैसा आचरण करता है, दूसरे भी वैसा ही करते हैं। वह जो मानक बनाता है, संसार उसी पर चलता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "career",
+    "family"
+   ],
+   "situations": [
+    "confused"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.4.38",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 4,
+   "chapter": null,
+   "verse": 38,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "न हि ज्ञानेन सदृशं पवित्रमिह विद्यते।\nतत्स्वयं योगसंसिद्धः कालेनात्मनि विन्दति ॥",
+  "meaning": {
+   "en": "Nothing in this world purifies like knowledge. One made perfect in yoga finds it within oneself, in the course of time.",
+   "hi": "पवित्र करने में ज्ञान की बराबरी इस संसार में कोई नहीं कर सकता। जो योग में सिद्ध हो जाता है, वह समय आने पर इसे अपने भीतर ही पा लेता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "education",
+    "peace"
+   ],
+   "situations": [
+    "confused",
+    "impatient"
+   ],
+   "triggers": [
+    "jupiter-dasha",
+    "sade-sati",
+    "saturn-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.5.10",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 5,
+   "chapter": null,
+   "verse": 10,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः।\nलिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥",
+  "meaning": {
+   "en": "Someone who works by dedicating every deed to Brahman and setting attachment aside stays untouched by wrong, as water slides off a lotus leaf.",
+   "hi": "जो हर कर्म ब्रह्म को अर्पित करके और आसक्ति छोड़कर करता है, उसे दोष नहीं छूता, जैसे कमल के पत्ते पर पानी नहीं ठहरता।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "career"
+   ],
+   "situations": [
+    "anxious",
+    "stuck"
+   ],
+   "triggers": [
+    "rahu-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.6.5",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 6,
+   "chapter": null,
+   "verse": 5,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥",
+  "meaning": {
+   "en": "Lift yourself up by your own effort and do not let yourself sink. You alone are your own friend, and you alone can be your own enemy.",
+   "hi": "अपने प्रयास से स्वयं को ऊपर उठाओ, स्वयं को गिरने मत दो। तुम ही अपने मित्र हो और तुम ही अपने शत्रु भी बन सकते हो।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "low",
+    "stuck"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.6.6",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 6,
+   "chapter": null,
+   "verse": 6,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना जितः।\nअनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत् ॥",
+  "meaning": {
+   "en": "For one who has mastered oneself, the self is a friend; for one who has not, that same self behaves like an enemy.",
+   "hi": "जिसने स्वयं को जीत लिया, उसके लिए उसका मन मित्र है; और जिसने नहीं जीता, उसके लिए वही मन शत्रु जैसा व्यवहार करता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "stuck",
+    "tempted"
+   ],
+   "triggers": [
+    "rahu-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.6.16",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 6,
+   "chapter": null,
+   "verse": 16,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः।\nन चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन ॥",
+  "meaning": {
+   "en": "Yoga does not come to one who overeats or one who starves, Arjuna, nor to one who oversleeps or one who barely sleeps.",
+   "hi": "हे अर्जुन, योग उसके लिए नहीं जो बहुत अधिक खाता है या बिल्कुल नहीं खाता, न उसके लिए जो बहुत सोता है या बहुत कम सोता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "tempted"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.6.17",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 6,
+   "chapter": null,
+   "verse": 17,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु।\nयुक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥",
+  "meaning": {
+   "en": "For one who is balanced in food and rest, balanced in effort at work, and balanced in sleep and waking, yoga takes sorrow away.",
+   "hi": "जो भोजन और विश्राम में संतुलित है, काम में प्रयास संतुलित रखता है, और सोने-जागने में संतुलित है, उसके लिए योग दुःख दूर करता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health",
+    "career"
+   ],
+   "situations": [
+    "tempted"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.6.35",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 6,
+   "chapter": null,
+   "verse": 35,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "असंशयं महाबाहो मनो दुर्निग्रहं चलम्।\nअभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥",
+  "meaning": {
+   "en": "No doubt the mind is restless and hard to hold, mighty-armed one. Yet it is brought under control through steady practice and detachment.",
+   "hi": "हे महाबाहो, निस्संदेह मन चंचल है और इसे पकड़ना कठिन है। फिर भी निरंतर अभ्यास और वैराग्य से यह वश में आता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "education",
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "stuck",
+    "tempted"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.9.22",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 9,
+   "chapter": null,
+   "verse": 22,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ॥",
+  "meaning": {
+   "en": "Krishna says: those who worship me with undivided minds, always devoted, I provide what they lack and protect what they have.",
+   "hi": "श्रीकृष्ण कहते हैं: जो अनन्य भाव से, सदा जुड़े रहकर मेरी उपासना करते हैं, उनकी जो कमी है वह मैं पूरी करता हूँ और जो उनके पास है उसकी रक्षा करता हूँ।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace"
+   ],
+   "situations": [
+    "conflict",
+    "low"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.12.15",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 12,
+   "chapter": null,
+   "verse": 15,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः।\nहर्षामर्षभयोद्वेगैर्मुक्तो यः स च मे प्रियः ॥",
+  "meaning": {
+   "en": "Someone who troubles no one and whom no one can trouble, beyond elation, resentment, fear and worry, is dear to me.",
+   "hi": "जिससे संसार को कष्ट नहीं पहुँचता और जो संसार से विचलित नहीं होता, जो अति-हर्ष, असहनशीलता, डर और बेचैनी से परे रहता है, ऐसा व्यक्ति मुझे प्यारा है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "family",
+    "marriage",
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "anxious",
+    "conflict"
+   ],
+   "triggers": [
+    "seventh-house-afflicted",
+    "mars-dasha",
+    "moon-8th-transit",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.18.47",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 18,
+   "chapter": null,
+   "verse": 47,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्।\nस्वभावनियतं कर्म कुर्वन्नाप्नोति किल्बिषम् ॥",
+  "meaning": {
+   "en": "Better one's own duty done imperfectly than another's duty done well. Doing the work that suits one's own nature, one takes on no fault.",
+   "hi": "दूसरे का कर्तव्य अच्छी तरह करने से अपना कर्तव्य अधूरा करना भी बेहतर है। अपने स्वभाव के अनुसार कर्म करने वाला दोष का भागी नहीं होता।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "career",
+    "peace"
+   ],
+   "situations": [
+    "confused"
+   ],
+   "triggers": [
+    "tenth-house-strong",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "gita.18.66",
+  "source": "gita",
+  "citation": {
+   "work": "Bhagavad Gita",
+   "book": 18,
+   "chapter": null,
+   "verse": 66,
+   "edition": "Bhandarkar (BORI) critical edition",
+   "speaker": "Shri Krishna",
+   "addressee": "Arjuna",
+   "context": {
+    "en": "Shri Krishna to Arjuna",
+    "hi": "अर्जुन से श्रीकृष्ण"
+   }
+  },
+  "sanskrit": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।\nअहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥",
+  "meaning": {
+   "en": "Set aside every other duty and take shelter in me alone. I will release you from every wrong; do not grieve.",
+   "hi": "अन्य सभी कर्तव्यों का सहारा छोड़कर एकमात्र मेरी शरण लो। मैं तुम्हें हर दोष से छुड़ा लूँगा; दुखी मत हो।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL"
+   ],
+   "translations": [
+    "Dr. S. Sankaranarayan",
+    "Shri Purohit Swami",
+    "Swami Adidevananda",
+    "Swami Gambirananda",
+    "Swami Sivananda",
+    "Swami Ramsukhdas",
+    "Swami Tejomayananda"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace"
+   ],
+   "situations": [
+    "conflict",
+    "low"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.2.18.33",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 2,
+   "chapter": 18,
+   "verse": 33,
+   "edition": "Baroda critical edition; vulgate 2.21.40",
+   "speaker": "Shri Ram",
+   "addressee": "Lakshman",
+   "context": {
+    "en": "Shri Ram to Lakshman",
+    "hi": "लक्ष्मण से श्रीराम"
+   }
+  },
+  "sanskrit": "धर्मो हि परमो लोके धर्मे सत्यं प्रतिष्ठितम्।\nधर्मसंश्रितमेतच्च पितुर्वचनमुत्तमम् ॥",
+  "meaning": {
+   "en": "In this world nothing is higher than dharma, and truth itself is founded on dharma. Our father's command rests on dharma, and it is the highest.",
+   "hi": "इस संसार में धर्म से ऊँचा कुछ नहीं, और सत्य भी धर्म पर ही टिका है। पिता जी की यह आज्ञा धर्म पर आधारित है, और यही सर्वोत्तम है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "family",
+    "peace"
+   ],
+   "situations": [
+    "confused",
+    "tempted"
+   ],
+   "triggers": [
+    "jupiter-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.2.57.4",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 2,
+   "chapter": 57,
+   "verse": 4,
+   "edition": "Baroda critical edition; vulgate 2.63.6",
+   "speaker": "King Dasharatha",
+   "addressee": "Kausalya",
+   "context": {
+    "en": "King Dasharatha to Kausalya",
+    "hi": "कौसल्या से राजा दशरथ"
+   }
+  },
+  "sanskrit": "यदाचरति कल्याणि शुभं वा यदि वाशुभम्।\nतदेव लभते भद्रे कर्ता कर्मजमात्मनः ॥",
+  "meaning": {
+   "en": "Whatever a person does, gracious lady, good or bad, the doer receives the very fruit that grows from their own action.",
+   "hi": "हे कल्याणी, मनुष्य जो भी करता है, अच्छा या बुरा, कर्ता को अपने ही कर्म से उपजा वही फल मिलता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace"
+   ],
+   "situations": [
+    "confused",
+    "stuck"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.1.1.16",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 1,
+   "chapter": 1,
+   "verse": 16,
+   "edition": "Baroda critical edition; vulgate 1.1.17",
+   "speaker": "Narada",
+   "addressee": null,
+   "context": {
+    "en": "Narada",
+    "hi": "नारद"
+   }
+  },
+  "sanskrit": "स च सर्वगुणोपेतः कौसल्यानन्दवर्धनः।\nसमुद्र इव गाम्भीर्ये धैर्येण हिमवानिव ॥",
+  "meaning": {
+   "en": "Endowed with every good quality and the delight of his mother Kausalya, he has the depth of the ocean and the steadiness of the Himalaya.",
+   "hi": "सब गुणों से सम्पन्न और माता कौसल्या के आनंद को बढ़ाने वाले श्रीराम गंभीरता में सागर जैसे और धैर्य में हिमालय जैसे हैं।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace"
+   ],
+   "situations": [
+    "anxious",
+    "confused"
+   ],
+   "triggers": [
+    "sade-sati",
+    "saturn-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.1.57.18",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 1,
+   "chapter": 57,
+   "verse": 18,
+   "edition": "Baroda critical edition; vulgate 1.58.19",
+   "speaker": "Trishanku",
+   "addressee": "Vishvamitra",
+   "context": {
+    "en": "Trishanku to Vishvamitra",
+    "hi": "विश्वामित्र से त्रिशंकु"
+   }
+  },
+  "sanskrit": "अनृतं नोक्तपूर्वं मे न च वक्ष्ये कदाचन।\nकृच्छ्रेष्वपि गतः सौम्य क्षत्रधर्मेण ते शपे ॥",
+  "meaning": {
+   "en": "I have never spoken a lie, and I never will, even in hard times, gentle one. I give you my word on my duty as a kshatriya.",
+   "hi": "मैंने पहले कभी झूठ नहीं बोला और कठिन समय में भी कभी नहीं बोलूँगा, हे सौम्य। यह मैं अपने क्षत्रिय धर्म की शपथ लेकर कहता हूँ।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "career"
+   ],
+   "situations": [
+    "tempted"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.1.1.2",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 1,
+   "chapter": 1,
+   "verse": 2,
+   "edition": "Baroda critical edition",
+   "speaker": "Valmiki",
+   "addressee": "Narada",
+   "context": {
+    "en": "Valmiki to Narada",
+    "hi": "नारद से वाल्मीकि"
+   }
+  },
+  "sanskrit": "को न्वस्मिन्साम्प्रतं लोके गुणवान्कश्च वीर्यवान्।\nधर्मज्ञश्च कृतज्ञश्च सत्यवाक्यो दृढव्रतः ॥",
+  "meaning": {
+   "en": "Who in this world today is truly virtuous and strong, knows dharma, is grateful, truthful in speech and firm in his vows?",
+   "hi": "इस संसार में आज कौन ऐसा है जो गुणवान और पराक्रमी हो, धर्म को जानता हो, कृतज्ञ हो, सत्य बोलता हो और अपने व्रत पर दृढ़ हो?"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace"
+   ],
+   "situations": [
+    "confused"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.2.101.12",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 2,
+   "chapter": 101,
+   "verse": 12,
+   "edition": "Baroda critical edition; vulgate 2.109.12",
+   "speaker": "Shri Ram",
+   "addressee": "Jabali",
+   "context": {
+    "en": "Shri Ram to Jabali",
+    "hi": "जाबालि से श्रीराम"
+   }
+  },
+  "sanskrit": "उद्विजन्ते यथा सर्पान्नरादनृतवादिनः।\nधर्मः सत्यं परो लोके मूलं स्वर्गस्य चोच्यते ॥",
+  "meaning": {
+   "en": "People shrink from one who tells lies as they would from a snake. Truth is the highest dharma in the world and is called the root of heaven.",
+   "hi": "झूठ बोलने वाले से लोग वैसे ही डरते हैं जैसे साँप से। सत्य ही संसार में सबसे बड़ा धर्म है और स्वर्ग की जड़ कहलाता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "family",
+    "marriage",
+    "peace"
+   ],
+   "situations": [
+    "tempted"
+   ],
+   "triggers": [
+    "seventh-house-afflicted",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.4.7.10",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 4,
+   "chapter": 7,
+   "verse": 10,
+   "edition": "Baroda critical edition",
+   "speaker": "Sugriva",
+   "addressee": "Shri Ram",
+   "context": {
+    "en": "Sugriva to Shri Ram",
+    "hi": "श्रीराम से सुग्रीव"
+   }
+  },
+  "sanskrit": "बालिशस्तु नरो नित्यं वैक्लव्यं योऽनुवर्तते।\nस मज्जत्यवशः शोके भाराक्रान्तेव नौर्जले ॥",
+  "meaning": {
+   "en": "A foolish person who keeps giving in to despair sinks helplessly in grief, like an overloaded boat in water.",
+   "hi": "जो नासमझ व्यक्ति हमेशा निराशा में डूबा रहता है, वह शोक में वैसे ही असहाय डूब जाता है जैसे अधिक भार से लदी नाव पानी में।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "loss",
+    "low"
+   ],
+   "triggers": [
+    "sade-sati",
+    "saturn-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.2.101.14",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 2,
+   "chapter": 101,
+   "verse": 14,
+   "edition": "Baroda critical edition; vulgate 2.109.14",
+   "speaker": "Shri Ram",
+   "addressee": "Jabali",
+   "context": {
+    "en": "Shri Ram to Jabali",
+    "hi": "जाबालि से श्रीराम"
+   }
+  },
+  "sanskrit": "दत्तमिष्टं हुतं चैव तप्तानि च तपांसि च।\nवेदाः सत्यप्रतिष्ठानास्तस्मात्सत्यपरो भवेत् ॥",
+  "meaning": {
+   "en": "Gifts, sacrifices, offerings into the fire, austerities practised, and the Vedas themselves all rest on truth. So one should hold to truth.",
+   "hi": "दान, यज्ञ, हवन, तपस्या और स्वयं वेद भी सत्य पर ही टिके हैं। इसलिए मनुष्य को सत्य का पालन करना चाहिए।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace"
+   ],
+   "situations": [
+    "tempted"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.2.101.11",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 2,
+   "chapter": 101,
+   "verse": 11,
+   "edition": "Baroda critical edition; vulgate 2.109.11",
+   "speaker": "Shri Ram",
+   "addressee": "Jabali",
+   "context": {
+    "en": "Shri Ram to Jabali",
+    "hi": "जाबालि से श्रीराम"
+   }
+  },
+  "sanskrit": "ऋषयश्चैव देवाश्च सत्यमेव हि मेनिरे।\nसत्यवादी हि लोकेऽस्मिन् परमं गच्छति क्षयम् ॥",
+  "meaning": {
+   "en": "The sages and the gods have held truth alone to be supreme. A truthful person in this world reaches the highest state.",
+   "hi": "ऋषियों और देवताओं ने सत्य को ही सबसे ऊपर माना है। सत्य बोलने वाला इस संसार में सर्वोच्च स्थान पाता है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace"
+   ],
+   "situations": [
+    "confused",
+    "tempted"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.2.101.28",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 2,
+   "chapter": 101,
+   "verse": 28,
+   "edition": "Baroda critical edition; vulgate 2.109.28",
+   "speaker": "Shri Ram",
+   "addressee": "Jabali",
+   "context": {
+    "en": "Shri Ram to Jabali",
+    "hi": "जाबालि से श्रीराम"
+   }
+  },
+  "sanskrit": "कर्मभूमिमिमां प्राप्य कर्तव्यं कर्म यच्छुभम्।\nअग्निर्वायुश्च सोमश्च कर्मणां फलभागिनः ॥",
+  "meaning": {
+   "en": "Having come to this land of action, one should do the work that is good. Agni, Vayu and Soma too share in the fruits of their deeds.",
+   "hi": "इस कर्मभूमि में आकर जो शुभ कर्म है वही करना चाहिए। अग्नि, वायु और सोम भी अपने कर्मों के फल के भागी हैं।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "career",
+    "peace"
+   ],
+   "situations": [
+    "stuck"
+   ],
+   "triggers": [
+    "tenth-house-strong",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.4.7.5",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 4,
+   "chapter": 7,
+   "verse": 5,
+   "edition": "Baroda critical edition",
+   "speaker": "Sugriva",
+   "addressee": "Shri Ram",
+   "context": {
+    "en": "Sugriva to Shri Ram",
+    "hi": "श्रीराम से सुग्रीव"
+   }
+  },
+  "sanskrit": "अलं वैक्लव्यमालम्ब्य धैर्यमात्मगतं स्मर।\nत्वद्विधानां न सदृशमीदृशं बुद्धिलाघवम् ॥",
+  "meaning": {
+   "en": "Enough of giving in to despair; remember the courage that is your own. Such lightness of mind does not suit someone like you.",
+   "hi": "निराशा में डूबना बहुत हुआ; अपने भीतर के धैर्य को याद करो। ऐसी मन की कमज़ोरी आप जैसे व्यक्ति को शोभा नहीं देती।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "low"
+   ],
+   "triggers": [
+    "sade-sati",
+    "saturn-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.4.7.8",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 4,
+   "chapter": 7,
+   "verse": 8,
+   "edition": "Baroda critical edition",
+   "speaker": "Sugriva",
+   "addressee": "Shri Ram",
+   "context": {
+    "en": "Sugriva to Shri Ram",
+    "hi": "श्रीराम से सुग्रीव"
+   }
+  },
+  "sanskrit": "बाष्पमापतितं धैर्यान्निग्रहीतुं त्वमर्हसि।\nमर्यादां सत्त्वयुक्तानां धृतिं नोत्स्रष्टुमर्हसि ॥",
+  "meaning": {
+   "en": "With courage, hold back the tears that have come. You should not give up the steadiness that marks people of strength.",
+   "hi": "जो आँसू आ गए हैं, उन्हें धैर्य से रोको। बलवान लोगों की पहचान, उस धीरज को मत छोड़ो।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "anxious",
+    "low"
+   ],
+   "triggers": [
+    "sade-sati",
+    "saturn-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.4.7.9",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 4,
+   "chapter": 7,
+   "verse": 9,
+   "edition": "Baroda critical edition",
+   "speaker": "Sugriva",
+   "addressee": "Shri Ram",
+   "context": {
+    "en": "Sugriva to Shri Ram",
+    "hi": "श्रीराम से सुग्रीव"
+   }
+  },
+  "sanskrit": "व्यसने वार्थकृच्छ्रे वा भये वा जीवितान्तगे।\nविमृशन्वै स्वया बुद्ध्या धृतिमान्नावसीदति ॥",
+  "meaning": {
+   "en": "In misfortune, in money troubles, in fear, or even when life itself is at stake, a steady person who reflects with their own understanding does not lose heart.",
+   "hi": "विपत्ति में, धन के संकट में, भय में, या जब प्राण भी दाँव पर हों, धीर व्यक्ति अपनी बुद्धि से विचार करता है और हिम्मत नहीं हारता।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health",
+    "money",
+    "property"
+   ],
+   "situations": [
+    "anxious",
+    "low"
+   ],
+   "triggers": [
+    "sade-sati",
+    "saturn-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.4.7.12",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 4,
+   "chapter": 7,
+   "verse": 12,
+   "edition": "Baroda critical edition",
+   "speaker": "Sugriva",
+   "addressee": "Shri Ram",
+   "context": {
+    "en": "Sugriva to Shri Ram",
+    "hi": "श्रीराम से सुग्रीव"
+   }
+  },
+  "sanskrit": "ये शोकमनुवर्तन्ते न तेषां विद्यते सुखम्।\nतेजश्च क्षीयते तेषां न त्वं शोचितुमर्हसि ॥",
+  "meaning": {
+   "en": "Those who keep following their grief find no happiness, and their vigour fades. You should not grieve.",
+   "hi": "जो शोक के पीछे चलते रहते हैं, उन्हें सुख नहीं मिलता और उनका तेज घटता जाता है। आपको शोक नहीं करना चाहिए।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "loss",
+    "low"
+   ],
+   "triggers": [
+    "sade-sati",
+    "saturn-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.2.18.34",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 2,
+   "chapter": 18,
+   "verse": 34,
+   "edition": "Baroda critical edition; vulgate 2.21.41",
+   "speaker": "Shri Ram",
+   "addressee": "Lakshman",
+   "context": {
+    "en": "Shri Ram to Lakshman",
+    "hi": "लक्ष्मण से श्रीराम"
+   }
+  },
+  "sanskrit": "संश्रुत्य च पितुर्वाक्यं मातुर्वा ब्राह्मणस्य वा।\nन कर्तव्यं वृथा वीर धर्ममाश्रित्य तिष्ठता ॥",
+  "meaning": {
+   "en": "Having promised to carry out the word of a father, a mother or a brahmin, one who stands by dharma should not let that promise go to waste, hero.",
+   "hi": "हे वीर, पिता, माता या ब्राह्मण की बात मानने का वचन देकर, धर्म पर टिके व्यक्ति को उस वचन को व्यर्थ नहीं जाने देना चाहिए।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "family",
+    "peace"
+   ],
+   "situations": [
+    "conflict"
+   ],
+   "triggers": [
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.2.18.31",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 2,
+   "chapter": 18,
+   "verse": 31,
+   "edition": "Baroda critical edition; vulgate 2.21.36",
+   "speaker": "Shri Ram",
+   "addressee": "Kausalya",
+   "context": {
+    "en": "Shri Ram to Kausalya",
+    "hi": "कौसल्या से श्रीराम"
+   }
+  },
+  "sanskrit": "तदेतत्तु मया कार्यं क्रियते भुवि नान्यथा।\nपितुर्हि वचनं कुर्वन्न कश्चिन्नाम हीयते ॥",
+  "meaning": {
+   "en": "So this is what I must do; it is done this way in the world and not otherwise. No one who carries out a father's word ever falls short.",
+   "hi": "इसलिए मुझे यही करना है; संसार में यही रीति है, कोई दूसरी नहीं। पिता की आज्ञा का पालन करने वाला कभी छोटा नहीं पड़ता।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "family"
+   ],
+   "situations": [
+    "conflict",
+    "confused"
+   ],
+   "triggers": [
+    "tenth-house-strong",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.4.18.13",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 4,
+   "chapter": 18,
+   "verse": 13,
+   "edition": "Baroda critical edition",
+   "speaker": "Shri Ram",
+   "addressee": "Vali",
+   "context": {
+    "en": "Shri Ram to Vali",
+    "hi": "वाली से श्रीराम"
+   }
+  },
+  "sanskrit": "ज्येष्ठो भ्राता पिता चैव यश्च विद्यां प्रयच्छति।\nत्रयस्ते पितरो ज्ञेया धर्मे च पथि वर्तिनः ॥",
+  "meaning": {
+   "en": "An elder brother, a father, and the one who gives you learning: those who walk the path of dharma should regard all three as fathers.",
+   "hi": "बड़ा भाई, पिता और विद्या देने वाला गुरु: धर्म के मार्ग पर चलने वालों को इन तीनों को पिता के समान मानना चाहिए।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "family",
+    "education"
+   ],
+   "situations": [
+    "conflict",
+    "confused"
+   ],
+   "triggers": [
+    "tenth-house-strong",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.4.18.14",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 4,
+   "chapter": 18,
+   "verse": 14,
+   "edition": "Baroda critical edition",
+   "speaker": "Shri Ram",
+   "addressee": "Vali",
+   "context": {
+    "en": "Shri Ram to Vali",
+    "hi": "वाली से श्रीराम"
+   }
+  },
+  "sanskrit": "यवीयानात्मनः पुत्रः शिष्यश्चापि गुणोदितः।\nपुत्रवत्ते त्रयश्चिन्त्या धर्मश्चेदत्र कारणम् ॥",
+  "meaning": {
+   "en": "A younger brother, one's own son, and a student of good qualities should all three be cared for like sons, if dharma is what guides you.",
+   "hi": "छोटा भाई, अपना पुत्र और गुणवान शिष्य: यदि धर्म आपका मार्गदर्शक है, तो इन तीनों को पुत्र के समान स्नेह देना चाहिए।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "family",
+    "education"
+   ],
+   "situations": [
+    "conflict",
+    "confused"
+   ],
+   "triggers": [
+    "tenth-house-strong",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.3.8.26",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 3,
+   "chapter": 8,
+   "verse": 26,
+   "edition": "Baroda critical edition; vulgate 3.9.31",
+   "speaker": "Sita",
+   "addressee": "Shri Ram",
+   "context": {
+    "en": "Sita to Shri Ram",
+    "hi": "श्रीराम से सीता"
+   }
+  },
+  "sanskrit": "धर्मादर्थः प्रभवति धर्मात्प्रभवते सुखम्।\nधर्मेण लभते सर्वं धर्मसारमिदं जगत् ॥",
+  "meaning": {
+   "en": "Wealth arises from dharma, and so does happiness. Through dharma a person gains everything; dharma is the essence of this world.",
+   "hi": "धर्म से धन उत्पन्न होता है, धर्म से ही सुख मिलता है। धर्म से मनुष्य सब कुछ पाता है; धर्म ही इस संसार का सार है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "money",
+    "property",
+    "peace"
+   ],
+   "situations": [
+    "confused"
+   ],
+   "triggers": [
+    "jupiter-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.2.1.17",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 2,
+   "chapter": 1,
+   "verse": 17,
+   "edition": "Baroda critical edition; vulgate 2.1.12",
+   "speaker": "Valmiki (narrator)",
+   "addressee": null,
+   "context": {
+    "en": "Valmiki (narrator)",
+    "hi": "वाल्मीकि (कथावाचक)"
+   }
+  },
+  "sanskrit": "शीलवृद्धैर्ज्ञानवृद्धैर्वयोवृद्धैश्च सज्जनैः।\nकथयन्नास्त वै नित्यमस्त्रयोग्यान्तरेष्वपि ॥",
+  "meaning": {
+   "en": "Even in the breaks from weapons practice, he would always sit and talk with good people who were advanced in character, in knowledge and in years.",
+   "hi": "अस्त्र-अभ्यास के बीच के समय में भी श्रीराम सदा ऐसे सज्जनों के साथ बैठकर बात करते थे, जो चरित्र, ज्ञान और आयु में बड़े थे।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "education",
+    "peace"
+   ],
+   "situations": [
+    "confused"
+   ],
+   "triggers": [
+    "jupiter-dasha",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.2.1.15",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 2,
+   "chapter": 1,
+   "verse": 15,
+   "edition": "Baroda critical edition; vulgate 2.1.10",
+   "speaker": "Valmiki (narrator)",
+   "addressee": null,
+   "context": {
+    "en": "Valmiki (narrator)",
+    "hi": "वाल्मीकि (कथावाचक)"
+   }
+  },
+  "sanskrit": "स हि नित्यं प्रशान्तात्मा मृदुपूर्वं च भाषते।\nउच्यमानोऽपि परुषं नोत्तरं प्रतिपद्यते ॥",
+  "meaning": {
+   "en": "He was ever calm within and spoke gently first. Even when someone spoke to him harshly, he did not answer back.",
+   "hi": "श्रीराम का मन सदा शांत रहता था और वे पहले कोमल वचन बोलते थे। कोई कठोर बात कहे, तब भी वे पलटकर उत्तर नहीं देते थे।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "family",
+    "marriage",
+    "peace",
+    "health"
+   ],
+   "situations": [
+    "anxious",
+    "conflict"
+   ],
+   "triggers": [
+    "seventh-house-afflicted",
+    "mars-dasha",
+    "moon-8th-transit",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.4.8.8",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 4,
+   "chapter": 8,
+   "verse": 8,
+   "edition": "Baroda critical edition",
+   "speaker": "Sugriva",
+   "addressee": "Shri Ram",
+   "context": {
+    "en": "Sugriva to Shri Ram",
+    "hi": "श्रीराम से सुग्रीव"
+   }
+  },
+  "sanskrit": "आढ्यो वापि दरिद्रो वा दुःखितः सुखितोऽपि वा।\nनिर्दोषो वा सदोषो वा वयस्यः परमा गतिः ॥",
+  "meaning": {
+   "en": "In wealth or in want, in sorrow or in joy, with faults or without them, a friend is the highest refuge.",
+   "hi": "धन में हो या अभाव में, दुःख में हो या सुख में, दोष हों या न हों, मित्र ही सबसे बड़ा सहारा है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "family",
+    "marriage"
+   ],
+   "situations": [
+    "conflict"
+   ],
+   "triggers": [
+    "seventh-house-afflicted",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.4.8.9",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 4,
+   "chapter": 8,
+   "verse": 9,
+   "edition": "Baroda critical edition",
+   "speaker": "Sugriva",
+   "addressee": "Shri Ram",
+   "context": {
+    "en": "Sugriva to Shri Ram",
+    "hi": "श्रीराम से सुग्रीव"
+   }
+  },
+  "sanskrit": "धनत्यागः सुखत्यागो देहत्यागोऽपि वा पुनः।\nवयस्यार्थे प्रवर्तन्ते स्नेहं दृष्ट्वा तथाविधम् ॥",
+  "meaning": {
+   "en": "When people see affection of that kind, they will give up riches, ease, and even life itself for a friend's sake.",
+   "hi": "ऐसा स्नेह देखकर लोग मित्र के लिए धन, सुख और अपने प्राण तक त्याग देते हैं।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "family",
+    "marriage",
+    "money",
+    "property"
+   ],
+   "situations": [
+    "conflict"
+   ],
+   "triggers": [
+    "seventh-house-afflicted",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.6.12.3",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 6,
+   "chapter": 12,
+   "verse": 3,
+   "edition": "Baroda critical edition; vulgate 6.18.3",
+   "speaker": "Shri Ram",
+   "addressee": "Sugriva",
+   "context": {
+    "en": "Shri Ram to Sugriva",
+    "hi": "सुग्रीव से श्रीराम"
+   }
+  },
+  "sanskrit": "मित्रभावेन सम्प्राप्तं न त्यजेयं कथञ्चन।\nदोषो यद्यपि तस्य स्यात्सतामेतदगर्हितम् ॥",
+  "meaning": {
+   "en": "I will never turn away someone who has come to me in friendship, even if he has faults. Good people do not find this blameworthy.",
+   "hi": "जो मित्र भाव से मेरे पास आया है, उसे मैं किसी भी हाल में नहीं त्यागूँगा, चाहे उसमें दोष ही क्यों न हों। सज्जन इसे निंदनीय नहीं मानते।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "family",
+    "marriage"
+   ],
+   "situations": [
+    "conflict"
+   ],
+   "triggers": [
+    "seventh-house-afflicted",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ },
+ {
+  "id": "valmiki.2.19.20",
+  "source": "ramayana",
+  "citation": {
+   "work": "Valmiki Ramayana",
+   "book": 2,
+   "chapter": 19,
+   "verse": 20,
+   "edition": "Baroda critical edition; vulgate 2.22.22",
+   "speaker": "Shri Ram",
+   "addressee": "Lakshman",
+   "context": {
+    "en": "Shri Ram to Lakshman",
+    "hi": "लक्ष्मण से श्रीराम"
+   }
+  },
+  "sanskrit": "सुखदुःखे भयक्रोधौ लाभालाभौ भवाभवौ।\nयस्य किञ्चित्तथाभूतं ननु दैवस्य कर्म तत् ॥",
+  "meaning": {
+   "en": "Joy and sorrow, fear and anger, gain and loss, rising and falling: whatever comes about in this way is surely the work of destiny.",
+   "hi": "सुख-दुःख, भय-क्रोध, लाभ-हानि, उन्नति-अवनति: जो कुछ भी इस तरह घटता है, वह निश्चय ही भाग्य का काम है।"
+  },
+  "translation": {
+   "kind": "own",
+   "name": "Patri team"
+  },
+  "sources": {
+   "editions": [
+    "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)"
+   ],
+   "translations": [
+    "IIT Kanpur",
+    "M. N. Dutt (1891-94)",
+    "R. T. H. Griffith (1870-74)"
+   ]
+  },
+  "tags": {
+   "lifeAreas": [
+    "peace",
+    "health",
+    "money",
+    "property"
+   ],
+   "situations": [
+    "anxious",
+    "loss"
+   ],
+   "triggers": [
+    "moon-8th-transit",
+    "general"
+   ]
+  },
+  "check": {
+   "status": "passed",
+   "checkedAt": "2026-12-23",
+   "issues": []
+  },
+  "clipUrl": null,
+  "audioUrl": null
+ }
+]

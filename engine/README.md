@@ -134,6 +134,24 @@ returns the daily reading at sunrise of the local date:
 
 Rule meanings are English only for now; Hindi for the rules comes later.
 
+## Step 10: API for the app
+
+`patri_engine/api.py` (FastAPI, extra `server`) answers in the app's own shapes:
+
+- `GET /api/health`
+- `POST /api/chart {profile}`: Chart (an unknown birth time uses local noon and
+  shows no lagna; houses are then counted from the Moon)
+- `POST /api/today {profile, day, recentVerseIds}`: chart, rashifal, panchang,
+  guidance (verse ids) and the rule lines behind them
+- `POST /api/milan {a, b}`: Ashtakoota (groom/bride from gender, else first = groom)
+
+The app's verse library (`src/data/verses.generated.json`) is exported from
+`data/verses.json` by `scripts/export_app_verses.py`; a test fails if it is
+stale. In Docker the engine runs as the `engine` service behind nginx at
+`/api/`, and the web build uses it when `EXPO_PUBLIC_ENGINE_URL` is set
+(docker-compose sets `/api`). Without it the app keeps its sample data.
+Samvad answers and the free calculators still use sample data.
+
 ## Run the tests
 
 ```bash

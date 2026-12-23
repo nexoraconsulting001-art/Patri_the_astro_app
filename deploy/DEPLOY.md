@@ -56,3 +56,12 @@ Protect the `personal-vm` environment in GitHub (Settings → Environments) with
 - `deploy.sh` keeps the previous image as `patri-web:rollback`. Roll back with
   `docker tag patri-web:rollback patri-web:latest && docker compose -p patri up -d`.
 - A deploy means a short restart of this app only; other apps are not touched.
+
+## Engine service
+
+Since engine 0.9.0 the compose project has two services: `web` (nginx + the
+app) and `engine` (the calculation API, no published port; nginx proxies
+`/api/` to it). The engine image downloads NASA JPL `de440s.bsp` (~32 MB)
+while building. `deploy.sh` keeps both images as `:rollback` and checks
+`/health` and `/api/health`. Secrets (e.g. `ANTHROPIC_API_KEY`) go in the
+server's `.env`.

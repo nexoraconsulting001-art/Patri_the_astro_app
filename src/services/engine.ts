@@ -1,0 +1,75 @@
+/**
+ * Client for the calculation engine's API (engine/patri_engine/api.py).
+ * Responses already use the app's shapes. Every call returns null when the
+ * engine is switched off (no EXPO_PUBLIC_ENGINE_URL), unreachable or slow, and
+ * the screens then keep the placeholder sample data under the sample mark.
+ */
+import { ENGINE_URL } from '@/config/features';
+import { findVerse } from '@/data/verses';
+import type { Chart, DailyGuidance, MilanResult, Panchang, Profile, Rashifal } from '@/domain/types';
+
+export interface EngineToday {
+  chart: Chart;
+  rashifal: Rashifal;
+  panchang: Panchang;
+  guidance: DailyGuidance;
+  highlights: { ruleId: string; areas: string[]; polarity: string; text: string; guidance: string; factIds: string[] }[];
+}
+
+type RawToday = Omit<EngineToday, 'guidance'> & {
+  guidance: Omit<DailyGuidance, 'ram' | 'krishna'> & { ramId: string | null; krishnaId: string | null };
+};
+
+const TIMEOUT_MS = 15_000;
+
+export function engineEnabled(base: string = ENGINE_URL): boolean {
+  return base.length > 0;
+}
+
+/** Only profiles with coordinates and a time zone can be calculated. */
+export function canCalculate(p: Profile | null | undefined): p is Profile {
+  return !!p && p.birth.lat !== null && p.birth.lon !== null && !!p.birth.timeZone && !!p.birth.date;
+}
+
+async function post<T>(path: string, body: unknown, base: string, fetcher: typeof fetch): Promise<T | null> {
+  if (!engineEnabled(base)) return null;
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
+  try {
+    const res = await fetcher(`${base}${path}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+      signal: ctrl.signal,
+    });
+    if (!res.ok) return null;
+    return (await res.json()) as T;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+export async function fetchToday(
+  profile: Profile, day: string, recentVerseIds: string[], base: string = ENGINE_URL, fetcher: typeof fetch = fetch,
+): Promise<EngineToday | null> {
+  if (!canCalculate(profile)) return null;
+  const raw = await post<RawToday>('/today', { profile, day, recentVerseIds }, base, fetcher);
+  if (!raw) return null;
+  const ram = raw.guidance.ramId ? findVerse(raw.guidance.ramId) : undefined;
+  const krishna = raw.guidance.krishnaId ? findVerse(raw.guidance.krishnaId) : undefined;
+  if (!ram || !krishna) return null; // never show a verse the app's library does not hold
+  const { ramId: _r, krishnaId: _k, ...rest } = raw.guidance;
+  return { ...raw, guidance: { ...rest, ram, krishna } };
+}
+
+export async function fetchChart(profile: Profile, base: string = ENGINE_URL, fetcher: typeof fetch = fetch): Promise<Chart | null> {
+  if (!canCalculate(profile)) return null;
+  return post<Chart>('/chart', { profile }, base, fetcher);
+}
+
+export async function fetchMilan(a: Profile, b: Profile, base: string = ENGINE_URL, fetcher: typeof fetch = fetch): Promise<MilanResult | null> {
+  if (!canCalculate(a) || !canCalculate(b)) return null;
+  return post<MilanResult>('/milan', { a, b }, base, fetcher);
+}

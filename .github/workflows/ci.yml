@@ -105,6 +105,14 @@ jobs:
           done
           curl -fsS http://127.0.0.1:8160/health
           curl -fsS http://127.0.0.1:8160/today | grep -q '<div id="root">'
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8160/api/health; then break; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:8160/api/health | grep -q '"ok":true'
+          curl -fsS -X POST http://127.0.0.1:8160/api/today -H 'Content-Type: application/json' \
+            -d '{"profile":{"id":"ci","birth":{"date":"1990-05-17","time":"10:00","timeUnknown":false,"lat":28.61,"lon":77.21,"timeZone":"Asia/Kolkata","place":"New Delhi"}},"day":"2026-12-23"}' \
+            | grep -q '"isSample":false'
           docker compose -p patri ps
       - name: Stop (never down or prune)
         if: always()
