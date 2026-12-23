@@ -7,10 +7,12 @@ Vimshottari dasha.
 Step 3: panchang and transits (Sade Sati, dhaiya).
 Step 4: yogas, doshas and Ashtakoota matching.
 Step 5: facts and the rules library.
+Step 6: AI layer (Claude) with a grounding checker and template fallback.
 """
 
 from .chart import BirthInput, compute_birth_chart, compute_positions_at
 from .kundli import compute_kundli
+from .ai import ask
 from .facts import all_facts
 from .milan import ashtakoota
 from .rules import load_rules, match
@@ -26,6 +28,7 @@ __all__ = [
     "compute_panchang",
     "ashtakoota",
     "all_facts",
+    "ask",
     "load_rules",
     "match",
     "find_yogas",

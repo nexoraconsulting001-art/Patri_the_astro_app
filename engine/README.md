@@ -56,6 +56,24 @@ Step 5 adds the facts and rules layer:
   words about death, illness, accidents, guarantees, cures or gemstones.
 - Rules are data: add or edit a row in `rules.json`; no code change needed.
 
+Step 6 adds the AI layer (`ai.py`, Claude API via the `anthropic` SDK):
+
+- One request per question: a fixed system prompt (cached), then the
+  question, the chart facts and the matched rules as JSON. The reply must
+  follow a JSON schema: sentences, each with the fact/rule IDs it cites.
+- The checker rejects the whole reply if any sentence cites nothing or an
+  unknown ID, names a planet, sign, house, nakshatra, yoga or year that is
+  not in what it cites, uses banned wording, or is too long.
+- If there is no key, the API fails, the model declines, or the checker
+  rejects the reply, `ask()` returns a template answer built from the
+  matched rules, with the reason recorded.
+- Server settings in `.env`: `ANTHROPIC_API_KEY` (required for AI answers),
+  `PATRI_LLM_MODEL` (default `claude-opus-5-6`, which requires 30-day data
+  retention on the Anthropic account), `PATRI_LLM_EFFORT` (default `medium`).
+  Refused requests use Anthropic's server-side fallback (`fallbacks: "default"`).
+- Tests use fake responses; real-model testing needs the key. English only
+  for now; the checker's name lists are English and Sanskrit transliterations.
+
 Rahu and Ketu get no dignity or friendship, because traditions disagree.
 
 Every result carries `engine_version` and `settings` so a reading can be
