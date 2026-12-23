@@ -1,14 +1,14 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import type { AppState } from './model';
+import { migrate, type AppState } from './model';
 
+// The key stays the same across versions; migrate() upgrades what is stored.
 const KEY = 'patri:state:v1';
 
 export async function loadState(): Promise<AppState | null> {
   try {
     const raw = await AsyncStorage.getItem(KEY);
     if (!raw) return null;
-    const parsed = JSON.parse(raw) as AppState;
-    return parsed && parsed.version === 1 ? parsed : null;
+    return migrate(JSON.parse(raw));
   } catch {
     return null;
   }

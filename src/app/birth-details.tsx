@@ -2,7 +2,9 @@ import { Redirect, useRouter } from 'expo-router';
 import React from 'react';
 import { BirthFormView, birthFromForm, newId } from '@/components/BirthFormView';
 import { Loading } from '@/components/Loading';
-import { Body, Card, Screen, Title } from '@/components/ui';
+import { Text, View } from 'react-native';
+import { Body, Screen } from '@/components/ui';
+import { colors, fonts } from '@/theme';
 import { useStore } from '@/state/AppStore';
 import { hasCompletedSignup } from '@/state/model';
 
@@ -16,16 +18,19 @@ export default function BirthDetails() {
 
   return (
     <Screen testID="screen-birth-details">
-      <Title>{t('birth.title')}</Title>
+      <Text accessibilityRole="header" style={{ fontFamily: fonts.heading, fontSize: 18, color: colors.ink, textAlign: 'center', marginBottom: 12 }}>{t('birth.title')}</Text>
+      <View style={{ flexDirection: 'row', gap: 6, marginBottom: 14 }} accessibilityLabel={t('birth.step')}>
+        {[0, 1, 2].map((i) => (
+          <View key={i} style={{ flex: 1, height: 4, borderRadius: 2, backgroundColor: i < 2 ? colors.maroon : colors.line }} />
+        ))}
+      </View>
       {user.email ? (
-        <Body muted testID="signed-in-as">
+        <Text style={{ fontFamily: fonts.bodyBold, fontSize: 13, color: colors.ok }} testID="signed-in-as">
           ✓ {t('birth.signedInAs')} · {user.email}
-        </Body>
+        </Text>
       ) : null}
-      <Card style={{ marginTop: 12 }}>
-        <Body style={{ fontSize: 20, marginBottom: 4 }}>{t('birth.heading')}</Body>
-        <Body muted>{t('birth.sub')}</Body>
-      </Card>
+      <Text style={{ fontFamily: fonts.display, fontSize: 26, lineHeight: 34, color: colors.ink, marginTop: 8 }}>{t('birth.heading')}</Text>
+      <Body style={{ marginBottom: 16 }}>{t('birth.sub')}</Body>
       <BirthFormView
         showMobile
         submitLabel={t('birth.submit')}

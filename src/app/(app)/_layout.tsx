@@ -12,7 +12,8 @@ export default function AppLayout() {
   return (
     <Stack
       screenOptions={{
-        headerStyle: { backgroundColor: colors.bg },
+        headerStyle: { backgroundColor: colors.dawn },
+        headerShadowVisible: false,
         headerTintColor: colors.maroon,
         headerTitleStyle: { fontFamily: fonts.heading },
         headerBackTitle: t('common.back'),
@@ -21,13 +22,13 @@ export default function AppLayout() {
     >
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
       <Stack.Screen name="menu" options={{ title: t('menu.title') }} />
-      <Stack.Screen name="milan" options={{ title: t('milan.title') }} />
       <Stack.Screen name="reports" options={{ title: t('reports.title') }} />
       <Stack.Screen name="saved-verses" options={{ title: t('saved.title') }} />
       <Stack.Screen name="settings" options={{ title: t('settings.title') }} />
       <Stack.Screen name="help" options={{ title: t('help.title') }} />
       <Stack.Screen name="family-add" options={{ title: t('family.addTitle') }} />
-      <Stack.Screen name="recite/[id]" options={{ title: '' }} />
+      <Stack.Screen name="recite/[id]" options={{ headerShown: false, presentation: 'fullScreenModal' }} />
+      <Stack.Screen name="share" options={{ headerShown: false, presentation: 'transparentModal', animation: 'slide_from_bottom', contentStyle: { backgroundColor: 'transparent' } }} />
       <Stack.Screen name="calculators/[slug]" options={{ title: t('calc.title') }} />
     </Stack>
   );

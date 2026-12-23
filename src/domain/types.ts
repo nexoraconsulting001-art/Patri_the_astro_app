@@ -99,25 +99,103 @@ export interface Panchang {
 
 export type VerseSource = 'ramayana' | 'gita';
 
+/** Life areas used by suggested questions and verse tags. */
+export const LIFE_AREAS = ['career', 'money', 'marriage', 'family', 'health', 'peace', 'education', 'property'] as const;
+export type LifeArea = (typeof LIFE_AREAS)[number];
+
+/** How the person feels or what they face: the second tag type. */
+export const SITUATIONS = ['anxious', 'impatient', 'tempted', 'confused', 'low', 'stuck', 'conflict', 'loss'] as const;
+export type Situation = (typeof SITUATIONS)[number];
+
+/** Chart findings a verse answers: the third tag type. Rule ids from the rules engine map onto these. */
+export const CHART_TRIGGERS = [
+  'saturn-dasha', 'jupiter-dasha', 'rahu-dasha', 'mars-dasha', 'sade-sati',
+  'moon-8th-transit', 'tenth-house-strong', 'seventh-house-afflicted', 'general',
+] as const;
+export type ChartTrigger = (typeof CHART_TRIGGERS)[number];
+
+/** Exact place of a verse in its text, with the edition the numbering follows. */
+export interface VerseCitation {
+  work: 'Valmiki Ramayana' | 'Bhagavad Gita';
+  /** Kanda number for the Ramayana (2 = Ayodhya), chapter for the Gita */
+  book: number;
+  /** Sarga for the Ramayana; absent for the Gita */
+  chapter: number | null;
+  verse: number;
+  /** Edition or recension whose numbering is used */
+  edition: string;
+  speaker: string;
+  addressee: string | null;
+  /** "Shri Ram to Kaikeyi", shown beside the citation */
+  context: { en: string; hi: string };
+}
+
+/** Meanings are always our own, written from the Sanskrit (decided 23 December). */
+export interface TranslationSource {
+  kind: 'own';
+  /** e.g. "Patri team" */
+  name: string;
+}
+
+/** What an entry is checked against: Sanskrit reference editions and published translations (compared, never copied). */
+export interface VerseSources {
+  editions: string[];
+  translations: string[];
+}
+
+export interface VerseTags {
+  lifeAreas: LifeArea[];
+  situations: Situation[];
+  triggers: ChartTrigger[];
+}
+
+/**
+ * Result of the automated check that replaces the scholar review: Sanskrit and
+ * citation compared word by word with the reference editions, meanings compared
+ * with published translations for errors and copied sentences.
+ */
+export interface VerseCheck {
+  status: 'pending' | 'passed' | 'flagged';
+  checkedAt: string | null;
+  issues: string[];
+}
+
 export interface Verse {
   id: string;
   source: VerseSource;
-  reference: string;
+  citation: VerseCitation;
   sanskrit: string;
   meaning: { en: string; hi: string };
-  themes: string[];
-  /** Only scholar-approved verses may be served in production (Phase 7). */
-  reviewStatus: 'pending' | 'approved' | 'rejected';
+  translation: TranslationSource;
+  sources: VerseSources;
+  tags: VerseTags;
+  /** Only entries whose check passed are served in production. Any edit returns an entry to pending (P4-16). */
+  check: VerseCheck;
   clipUrl: string | null;
   audioUrl: string | null;
 }
 
-export interface SamvadResult {
-  question: string;
+/** Aaj ka Rashifal guidance: one Ramayana and one Gita verse chosen from the day's horoscope. */
+export interface DailyGuidance {
+  day: string;
   ram: Verse;
   krishna: Verse;
   aajKaMarg: { en: string; hi: string };
   why: { en: string; hi: string };
+  isSample: boolean;
+}
+
+/** A Samvad answer: the chart reading and timing come first, then exactly one library verse and one guidance line (P6-10). */
+export interface SamvadAnswer {
+  question: string;
+  headline: string;
+  reading: string;
+  /** Short grounds: placements, dasha with its time window, advice */
+  points: string[];
+  timing: string;
+  verse: Verse;
+  verseWhy: string;
+  guidance: string;
   isSample: boolean;
 }
 
@@ -134,14 +212,21 @@ export interface SavedVerse {
   savedAt: number;
 }
 
-export interface AskEntry {
+/** One asked Samvad question with its answer, per profile. */
+export interface SamvadEntry {
   id: string;
   profileId: string;
   question: string;
-  answer: string;
-  verseRefs: string[];
+  answer: SamvadAnswer;
   askedAt: number;
   isSample: boolean;
+}
+
+/** Which verses a profile's daily guidance used on a day, so they do not repeat (P4-17). */
+export interface GuidanceLogEntry {
+  profileId: string;
+  day: string;
+  verseIds: string[];
 }
 
 export type QuestionBank = BankState;
