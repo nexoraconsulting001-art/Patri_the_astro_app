@@ -10,6 +10,7 @@ published translations for accuracy; no wording is taken from them. A verse is
 from __future__ import annotations
 
 import json
+import re
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -35,6 +36,7 @@ class Verse:
     sources: tuple[dict, ...]
     checked: bool
     notes: str
+    meaning_hi: str = ""
 
     @property
     def citation(self) -> str:
@@ -65,12 +67,17 @@ def validate(raw: list[dict]) -> list[Verse]:
             raise VerseError(f"{vid}: bad areas")
         if BANNED.search(r["meaning_en"]):
             raise VerseError(f"{vid}: banned wording in meaning")
+        hi = r.get("meaning_hi", "")
+        if r.get("checked") and not hi:
+            raise VerseError(f"{vid}: checked verse needs a Hindi meaning")
+        if re.search(r"[A-Za-z]", hi):
+            raise VerseError(f"{vid}: Hindi meaning must be in Devanagari")
         roles = [s.get("role") for s in r.get("sources", [])]
         if roles.count("primary") != 1 or roles.count("witness") < 2:
             raise VerseError(f"{vid}: needs a primary and two witness editions")
         out.append(Verse(vid, r["book"], r["ref"], r.get("ref_vulgate"), r.get("speaker"), r["devanagari"],
                          r["iast"], r["meaning_en"], tuple(r.get("themes", [])), tuple(r["areas"]),
-                         tuple(r["sources"]), bool(r.get("checked")), r.get("notes", "")))
+                         tuple(r["sources"]), bool(r.get("checked")), r.get("notes", ""), hi))
     return out
 
 

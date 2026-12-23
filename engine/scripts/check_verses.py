@@ -128,6 +128,13 @@ def longest_shared_words(ours: str, theirs: str) -> int:
     return m.size
 
 
+def longest_shared_words_hi(ours: str, theirs: str) -> int:
+    w1 = re.findall(r"[\u0900-\u0963\u0966-\u097f]+", ours)
+    w2 = re.findall(r"[\u0900-\u0963\u0966-\u097f]+", theirs)
+    m = difflib.SequenceMatcher(None, w1, w2, autojunk=False).find_longest_match(0, len(w1), 0, len(w2))
+    return m.size
+
+
 def load_sources():
     html = (CACHE / "gita_ce.htm").read_text(encoding="utf-8")
     gita_ce: dict[str, list[str]] = {}
@@ -152,10 +159,13 @@ def main() -> int:
     gita_ce, gita_w, val_ce, val_w = load_sources()
     verses = json.loads(VERSES.read_text(encoding="utf-8"))
     gita_tr: dict[str, dict[str, str]] = {}
+    gita_hi: dict[str, dict[str, str]] = {}
     gita_verse_ids = {f"{x['chapter_number']}.{x['verse_number']}": x["id"] for x in gita_w.values()}
     for t in json.loads((CACHE / "gita_translations.json").read_text(encoding="utf-8")):
         if t["lang"] == "english" and t["authorName"] in GITA_TRANSLATORS:
             gita_tr.setdefault(t["verse_id"], {})[t["authorName"]] = t["description"]
+        elif t["lang"] == "hindi":
+            gita_hi.setdefault(t["verse_id"], {})[t["authorName"]] = t["description"]
     griffith = (CACHE / "griffith.txt").read_text(encoding="utf-8").splitlines()
     report = {}
     for v in verses:
@@ -169,6 +179,7 @@ def main() -> int:
             third = norm_iast(gita_commentary_text(c, n))
             third_ref = v["ref"]
             translations = gita_tr.get(gita_verse_ids[v["ref"]], {})
+            hindi = gita_hi.get(gita_verse_ids[v["ref"]], {})
         else:
             primary = dev_to_norm(" ".join(val_ce[v["ref"]]))
             k, s, n = v["ref_vulgate"].split(".")
@@ -178,6 +189,7 @@ def main() -> int:
             sa, third_ref = wikisource_text(v["ref_vulgate"], ours)
             third = dev_to_norm(sa)
             translations = {"IIT Kanpur": witness_en}
+            hindi = {}
             for p in v.get("translation_passages", []):
                 if p["translator"].startswith("M. N. Dutt"):
                     paras = dutt_paragraphs(v["ref_vulgate"], p["file_sarga"])
@@ -195,6 +207,9 @@ def main() -> int:
             "translations_compared": sorted(k for k, t in translations.items() if t.strip()),
             "meaning_longest_shared_words_by_translation": {k: longest_shared_words(v["meaning_en"], t)
                                                             for k, t in translations.items() if t.strip()},
+            "hindi_translations_compared": sorted(hindi),
+            "meaning_hi_longest_shared_words_by_translation": {k: longest_shared_words_hi(v.get("meaning_hi", ""), t)
+                                                               for k, t in hindi.items() if t.strip()},
             "iast_matches_devanagari": v["iast"] == S.transliterate(v["devanagari"], S.DEVANAGARI, S.IAST),
             "meaning_longest_shared_words": longest_shared_words(v["meaning_en"], witness_en),
         }

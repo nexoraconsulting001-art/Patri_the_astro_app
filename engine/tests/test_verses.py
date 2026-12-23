@@ -74,3 +74,21 @@ def test_launch_set_is_50_checked_with_5_per_area():
     assert sum(v.book == "bhagavad_gita" for v in checked) == 25
     for area in LAUNCH_AREAS:
         assert sum(area in v.areas for v in checked) >= 5, area
+
+
+def test_hindi_meanings_are_own_wording():
+    for v in load_verses():
+        if v.checked:
+            assert v.meaning_hi, v.id
+        r = REPORT[v.id]
+        if v.book == "bhagavad_gita":
+            assert len(r["hindi_translations_compared"]) == 2, v.id
+        assert max(r["meaning_hi_longest_shared_words_by_translation"].values(), default=0) <= 5, v.id
+
+
+def test_checked_verse_without_hindi_is_rejected():
+    raw = json.loads(VERSES_PATH.read_text(encoding="utf-8"))[0]
+    with pytest.raises(VerseError):
+        validate([{**raw, "meaning_hi": ""}])
+    with pytest.raises(VerseError):
+        validate([{**raw, "meaning_hi": "dharma"}])

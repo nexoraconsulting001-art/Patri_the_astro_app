@@ -92,6 +92,12 @@ Step 8 adds the launch verse library (`verses.py`, `data/verses.json`):
   verses whose Dutt or Griffith passage could not be found were swapped for
   ones that have both. Unchecked verses are never served (`for_areas` returns
   checked verses only).
+- Hindi meanings (`meaning_hi`) are our own Hindi, written from the checked
+  English meaning and the Sanskrit. For the Gita they are compared with two
+  published Hindi translations (Swami Ramsukhdas, Swami Tejomayananda) for
+  agreement and for copying (at most 5 shared words in a row). No open Hindi
+  Ramayana translation was reachable, so Ramayana Hindi follows the checked
+  English meaning. Every checked verse must have one.
 - Launch spread: at least 5 checked verses in each of the 8 launch areas
   (self, career, money, family, education, wellbeing, spirituality,
   relationships).
