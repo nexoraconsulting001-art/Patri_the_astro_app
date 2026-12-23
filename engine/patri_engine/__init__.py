@@ -6,11 +6,14 @@ Step 2: kundli (houses, nakshatra, dignity, combustion, D9, D10) and
 Vimshottari dasha.
 Step 3: panchang and transits (Sade Sati, dhaiya).
 Step 4: yogas, doshas and Ashtakoota matching.
+Step 5: facts and the rules library.
 """
 
 from .chart import BirthInput, compute_birth_chart, compute_positions_at
 from .kundli import compute_kundli
+from .facts import all_facts
 from .milan import ashtakoota
+from .rules import load_rules, match
 from .panchang import compute_panchang
 from .yogas import find_yogas, kaal_sarp, manglik
 from .settings import ENGINE_VERSION, SETTINGS
@@ -22,6 +25,9 @@ __all__ = [
     "compute_kundli",
     "compute_panchang",
     "ashtakoota",
+    "all_facts",
+    "load_rules",
+    "match",
     "find_yogas",
     "manglik",
     "kaal_sarp",

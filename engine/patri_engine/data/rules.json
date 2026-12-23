@@ -1,0 +1,4009 @@
+[
+ {
+  "id": "natal.sun.house1",
+  "kind": "natal",
+  "when": [
+   "natal.sun.house=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With the Sun in your house 1 (self), the themes of confidence, authority, the father and recognition are tied to your personality, body and the way you meet the world.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.sun.house2",
+  "kind": "natal",
+  "when": [
+   "natal.sun.house=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With the Sun in your house 2 (family and savings), the themes of confidence, authority, the father and recognition are tied to family, speech, food habits and savings.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.sun.house3",
+  "kind": "natal",
+  "when": [
+   "natal.sun.house=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With the Sun in your house 3 (courage and effort), the themes of confidence, authority, the father and recognition are tied to courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.sun.house4",
+  "kind": "natal",
+  "when": [
+   "natal.sun.house=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With the Sun in your house 4 (home and peace), the themes of confidence, authority, the father and recognition are tied to home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.sun.house5",
+  "kind": "natal",
+  "when": [
+   "natal.sun.house=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With the Sun in your house 5 (learning and children), the themes of confidence, authority, the father and recognition are tied to children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.sun.house6",
+  "kind": "natal",
+  "when": [
+   "natal.sun.house=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With the Sun in your house 6 (daily work and challenges), the themes of confidence, authority, the father and recognition are tied to daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.sun.house7",
+  "kind": "natal",
+  "when": [
+   "natal.sun.house=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With the Sun in your house 7 (partnership), the themes of confidence, authority, the father and recognition are tied to marriage, partnerships and dealings with others.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.sun.house8",
+  "kind": "natal",
+  "when": [
+   "natal.sun.house=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "With the Sun in your house 8 (change and depth), the themes of confidence, authority, the father and recognition are tied to sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "This area asks for patience and awareness; calm, disciplined effort turns it into growth.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.sun.house9",
+  "kind": "natal",
+  "when": [
+   "natal.sun.house=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With the Sun in your house 9 (dharma and fortune), the themes of confidence, authority, the father and recognition are tied to dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.sun.house10",
+  "kind": "natal",
+  "when": [
+   "natal.sun.house=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With the Sun in your house 10 (career), the themes of confidence, authority, the father and recognition are tied to career, status, responsibilities and your actions in the world.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.sun.house11",
+  "kind": "natal",
+  "when": [
+   "natal.sun.house=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With the Sun in your house 11 (gains and friends), the themes of confidence, authority, the father and recognition are tied to income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.sun.house12",
+  "kind": "natal",
+  "when": [
+   "natal.sun.house=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "With the Sun in your house 12 (letting go), the themes of confidence, authority, the father and recognition are tied to expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "This area asks for patience and awareness; calm, disciplined effort turns it into growth.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.moon.house1",
+  "kind": "natal",
+  "when": [
+   "natal.moon.house=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With the Moon in your house 1 (self), the themes of the mind, emotions, the mother and inner comfort are tied to your personality, body and the way you meet the world.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.moon.house2",
+  "kind": "natal",
+  "when": [
+   "natal.moon.house=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With the Moon in your house 2 (family and savings), the themes of the mind, emotions, the mother and inner comfort are tied to family, speech, food habits and savings.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.moon.house3",
+  "kind": "natal",
+  "when": [
+   "natal.moon.house=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With the Moon in your house 3 (courage and effort), the themes of the mind, emotions, the mother and inner comfort are tied to courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.moon.house4",
+  "kind": "natal",
+  "when": [
+   "natal.moon.house=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With the Moon in your house 4 (home and peace), the themes of the mind, emotions, the mother and inner comfort are tied to home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.moon.house5",
+  "kind": "natal",
+  "when": [
+   "natal.moon.house=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With the Moon in your house 5 (learning and children), the themes of the mind, emotions, the mother and inner comfort are tied to children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.moon.house6",
+  "kind": "natal",
+  "when": [
+   "natal.moon.house=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With the Moon in your house 6 (daily work and challenges), the themes of the mind, emotions, the mother and inner comfort are tied to daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.moon.house7",
+  "kind": "natal",
+  "when": [
+   "natal.moon.house=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With the Moon in your house 7 (partnership), the themes of the mind, emotions, the mother and inner comfort are tied to marriage, partnerships and dealings with others.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.moon.house8",
+  "kind": "natal",
+  "when": [
+   "natal.moon.house=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With the Moon in your house 8 (change and depth), the themes of the mind, emotions, the mother and inner comfort are tied to sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.moon.house9",
+  "kind": "natal",
+  "when": [
+   "natal.moon.house=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With the Moon in your house 9 (dharma and fortune), the themes of the mind, emotions, the mother and inner comfort are tied to dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.moon.house10",
+  "kind": "natal",
+  "when": [
+   "natal.moon.house=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With the Moon in your house 10 (career), the themes of the mind, emotions, the mother and inner comfort are tied to career, status, responsibilities and your actions in the world.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.moon.house11",
+  "kind": "natal",
+  "when": [
+   "natal.moon.house=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With the Moon in your house 11 (gains and friends), the themes of the mind, emotions, the mother and inner comfort are tied to income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.moon.house12",
+  "kind": "natal",
+  "when": [
+   "natal.moon.house=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With the Moon in your house 12 (letting go), the themes of the mind, emotions, the mother and inner comfort are tied to expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mars.house1",
+  "kind": "natal",
+  "when": [
+   "natal.mars.house=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Mars in your house 1 (self), the themes of energy, courage, drive, property and siblings are tied to your personality, body and the way you meet the world.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mars.house2",
+  "kind": "natal",
+  "when": [
+   "natal.mars.house=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Mars in your house 2 (family and savings), the themes of energy, courage, drive, property and siblings are tied to family, speech, food habits and savings.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mars.house3",
+  "kind": "natal",
+  "when": [
+   "natal.mars.house=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Mars in your house 3 (courage and effort), the themes of energy, courage, drive, property and siblings are tied to courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mars.house4",
+  "kind": "natal",
+  "when": [
+   "natal.mars.house=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Mars in your house 4 (home and peace), the themes of energy, courage, drive, property and siblings are tied to home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mars.house5",
+  "kind": "natal",
+  "when": [
+   "natal.mars.house=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Mars in your house 5 (learning and children), the themes of energy, courage, drive, property and siblings are tied to children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mars.house6",
+  "kind": "natal",
+  "when": [
+   "natal.mars.house=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Mars in your house 6 (daily work and challenges), the themes of energy, courage, drive, property and siblings are tied to daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mars.house7",
+  "kind": "natal",
+  "when": [
+   "natal.mars.house=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Mars in your house 7 (partnership), the themes of energy, courage, drive, property and siblings are tied to marriage, partnerships and dealings with others.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mars.house8",
+  "kind": "natal",
+  "when": [
+   "natal.mars.house=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "With Mars in your house 8 (change and depth), the themes of energy, courage, drive, property and siblings are tied to sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "This area asks for patience and awareness; calm, disciplined effort turns it into growth.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mars.house9",
+  "kind": "natal",
+  "when": [
+   "natal.mars.house=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Mars in your house 9 (dharma and fortune), the themes of energy, courage, drive, property and siblings are tied to dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mars.house10",
+  "kind": "natal",
+  "when": [
+   "natal.mars.house=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Mars in your house 10 (career), the themes of energy, courage, drive, property and siblings are tied to career, status, responsibilities and your actions in the world.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mars.house11",
+  "kind": "natal",
+  "when": [
+   "natal.mars.house=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Mars in your house 11 (gains and friends), the themes of energy, courage, drive, property and siblings are tied to income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mars.house12",
+  "kind": "natal",
+  "when": [
+   "natal.mars.house=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "With Mars in your house 12 (letting go), the themes of energy, courage, drive, property and siblings are tied to expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "This area asks for patience and awareness; calm, disciplined effort turns it into growth.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mercury.house1",
+  "kind": "natal",
+  "when": [
+   "natal.mercury.house=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Mercury in your house 1 (self), the themes of intellect, speech, learning, trade and adaptability are tied to your personality, body and the way you meet the world.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mercury.house2",
+  "kind": "natal",
+  "when": [
+   "natal.mercury.house=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Mercury in your house 2 (family and savings), the themes of intellect, speech, learning, trade and adaptability are tied to family, speech, food habits and savings.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mercury.house3",
+  "kind": "natal",
+  "when": [
+   "natal.mercury.house=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Mercury in your house 3 (courage and effort), the themes of intellect, speech, learning, trade and adaptability are tied to courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mercury.house4",
+  "kind": "natal",
+  "when": [
+   "natal.mercury.house=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Mercury in your house 4 (home and peace), the themes of intellect, speech, learning, trade and adaptability are tied to home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mercury.house5",
+  "kind": "natal",
+  "when": [
+   "natal.mercury.house=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Mercury in your house 5 (learning and children), the themes of intellect, speech, learning, trade and adaptability are tied to children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mercury.house6",
+  "kind": "natal",
+  "when": [
+   "natal.mercury.house=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Mercury in your house 6 (daily work and challenges), the themes of intellect, speech, learning, trade and adaptability are tied to daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mercury.house7",
+  "kind": "natal",
+  "when": [
+   "natal.mercury.house=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Mercury in your house 7 (partnership), the themes of intellect, speech, learning, trade and adaptability are tied to marriage, partnerships and dealings with others.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mercury.house8",
+  "kind": "natal",
+  "when": [
+   "natal.mercury.house=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Mercury in your house 8 (change and depth), the themes of intellect, speech, learning, trade and adaptability are tied to sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mercury.house9",
+  "kind": "natal",
+  "when": [
+   "natal.mercury.house=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Mercury in your house 9 (dharma and fortune), the themes of intellect, speech, learning, trade and adaptability are tied to dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mercury.house10",
+  "kind": "natal",
+  "when": [
+   "natal.mercury.house=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Mercury in your house 10 (career), the themes of intellect, speech, learning, trade and adaptability are tied to career, status, responsibilities and your actions in the world.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mercury.house11",
+  "kind": "natal",
+  "when": [
+   "natal.mercury.house=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Mercury in your house 11 (gains and friends), the themes of intellect, speech, learning, trade and adaptability are tied to income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.mercury.house12",
+  "kind": "natal",
+  "when": [
+   "natal.mercury.house=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Mercury in your house 12 (letting go), the themes of intellect, speech, learning, trade and adaptability are tied to expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.jupiter.house1",
+  "kind": "natal",
+  "when": [
+   "natal.jupiter.house=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Jupiter in your house 1 (self), the themes of wisdom, teachers, faith, children and good fortune are tied to your personality, body and the way you meet the world.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.jupiter.house2",
+  "kind": "natal",
+  "when": [
+   "natal.jupiter.house=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Jupiter in your house 2 (family and savings), the themes of wisdom, teachers, faith, children and good fortune are tied to family, speech, food habits and savings.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.jupiter.house3",
+  "kind": "natal",
+  "when": [
+   "natal.jupiter.house=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Jupiter in your house 3 (courage and effort), the themes of wisdom, teachers, faith, children and good fortune are tied to courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.jupiter.house4",
+  "kind": "natal",
+  "when": [
+   "natal.jupiter.house=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Jupiter in your house 4 (home and peace), the themes of wisdom, teachers, faith, children and good fortune are tied to home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.jupiter.house5",
+  "kind": "natal",
+  "when": [
+   "natal.jupiter.house=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Jupiter in your house 5 (learning and children), the themes of wisdom, teachers, faith, children and good fortune are tied to children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.jupiter.house6",
+  "kind": "natal",
+  "when": [
+   "natal.jupiter.house=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Jupiter in your house 6 (daily work and challenges), the themes of wisdom, teachers, faith, children and good fortune are tied to daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.jupiter.house7",
+  "kind": "natal",
+  "when": [
+   "natal.jupiter.house=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Jupiter in your house 7 (partnership), the themes of wisdom, teachers, faith, children and good fortune are tied to marriage, partnerships and dealings with others.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.jupiter.house8",
+  "kind": "natal",
+  "when": [
+   "natal.jupiter.house=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Jupiter in your house 8 (change and depth), the themes of wisdom, teachers, faith, children and good fortune are tied to sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.jupiter.house9",
+  "kind": "natal",
+  "when": [
+   "natal.jupiter.house=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Jupiter in your house 9 (dharma and fortune), the themes of wisdom, teachers, faith, children and good fortune are tied to dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.jupiter.house10",
+  "kind": "natal",
+  "when": [
+   "natal.jupiter.house=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Jupiter in your house 10 (career), the themes of wisdom, teachers, faith, children and good fortune are tied to career, status, responsibilities and your actions in the world.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.jupiter.house11",
+  "kind": "natal",
+  "when": [
+   "natal.jupiter.house=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Jupiter in your house 11 (gains and friends), the themes of wisdom, teachers, faith, children and good fortune are tied to income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.jupiter.house12",
+  "kind": "natal",
+  "when": [
+   "natal.jupiter.house=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Jupiter in your house 12 (letting go), the themes of wisdom, teachers, faith, children and good fortune are tied to expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.venus.house1",
+  "kind": "natal",
+  "when": [
+   "natal.venus.house=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Venus in your house 1 (self), the themes of love, harmony, comfort, the arts and partnership are tied to your personality, body and the way you meet the world.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.venus.house2",
+  "kind": "natal",
+  "when": [
+   "natal.venus.house=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Venus in your house 2 (family and savings), the themes of love, harmony, comfort, the arts and partnership are tied to family, speech, food habits and savings.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.venus.house3",
+  "kind": "natal",
+  "when": [
+   "natal.venus.house=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Venus in your house 3 (courage and effort), the themes of love, harmony, comfort, the arts and partnership are tied to courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.venus.house4",
+  "kind": "natal",
+  "when": [
+   "natal.venus.house=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Venus in your house 4 (home and peace), the themes of love, harmony, comfort, the arts and partnership are tied to home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.venus.house5",
+  "kind": "natal",
+  "when": [
+   "natal.venus.house=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Venus in your house 5 (learning and children), the themes of love, harmony, comfort, the arts and partnership are tied to children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.venus.house6",
+  "kind": "natal",
+  "when": [
+   "natal.venus.house=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Venus in your house 6 (daily work and challenges), the themes of love, harmony, comfort, the arts and partnership are tied to daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.venus.house7",
+  "kind": "natal",
+  "when": [
+   "natal.venus.house=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Venus in your house 7 (partnership), the themes of love, harmony, comfort, the arts and partnership are tied to marriage, partnerships and dealings with others.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.venus.house8",
+  "kind": "natal",
+  "when": [
+   "natal.venus.house=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Venus in your house 8 (change and depth), the themes of love, harmony, comfort, the arts and partnership are tied to sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.venus.house9",
+  "kind": "natal",
+  "when": [
+   "natal.venus.house=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Venus in your house 9 (dharma and fortune), the themes of love, harmony, comfort, the arts and partnership are tied to dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.venus.house10",
+  "kind": "natal",
+  "when": [
+   "natal.venus.house=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Venus in your house 10 (career), the themes of love, harmony, comfort, the arts and partnership are tied to career, status, responsibilities and your actions in the world.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.venus.house11",
+  "kind": "natal",
+  "when": [
+   "natal.venus.house=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Venus in your house 11 (gains and friends), the themes of love, harmony, comfort, the arts and partnership are tied to income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.venus.house12",
+  "kind": "natal",
+  "when": [
+   "natal.venus.house=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Venus in your house 12 (letting go), the themes of love, harmony, comfort, the arts and partnership are tied to expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.saturn.house1",
+  "kind": "natal",
+  "when": [
+   "natal.saturn.house=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Saturn in your house 1 (self), the themes of discipline, patience, hard work, duty and slow steady results are tied to your personality, body and the way you meet the world.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.saturn.house2",
+  "kind": "natal",
+  "when": [
+   "natal.saturn.house=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Saturn in your house 2 (family and savings), the themes of discipline, patience, hard work, duty and slow steady results are tied to family, speech, food habits and savings.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.saturn.house3",
+  "kind": "natal",
+  "when": [
+   "natal.saturn.house=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Saturn in your house 3 (courage and effort), the themes of discipline, patience, hard work, duty and slow steady results are tied to courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.saturn.house4",
+  "kind": "natal",
+  "when": [
+   "natal.saturn.house=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Saturn in your house 4 (home and peace), the themes of discipline, patience, hard work, duty and slow steady results are tied to home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.saturn.house5",
+  "kind": "natal",
+  "when": [
+   "natal.saturn.house=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Saturn in your house 5 (learning and children), the themes of discipline, patience, hard work, duty and slow steady results are tied to children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.saturn.house6",
+  "kind": "natal",
+  "when": [
+   "natal.saturn.house=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Saturn in your house 6 (daily work and challenges), the themes of discipline, patience, hard work, duty and slow steady results are tied to daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.saturn.house7",
+  "kind": "natal",
+  "when": [
+   "natal.saturn.house=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Saturn in your house 7 (partnership), the themes of discipline, patience, hard work, duty and slow steady results are tied to marriage, partnerships and dealings with others.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.saturn.house8",
+  "kind": "natal",
+  "when": [
+   "natal.saturn.house=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "With Saturn in your house 8 (change and depth), the themes of discipline, patience, hard work, duty and slow steady results are tied to sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "This area asks for patience and awareness; calm, disciplined effort turns it into growth.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.saturn.house9",
+  "kind": "natal",
+  "when": [
+   "natal.saturn.house=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Saturn in your house 9 (dharma and fortune), the themes of discipline, patience, hard work, duty and slow steady results are tied to dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.saturn.house10",
+  "kind": "natal",
+  "when": [
+   "natal.saturn.house=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Saturn in your house 10 (career), the themes of discipline, patience, hard work, duty and slow steady results are tied to career, status, responsibilities and your actions in the world.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.saturn.house11",
+  "kind": "natal",
+  "when": [
+   "natal.saturn.house=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Saturn in your house 11 (gains and friends), the themes of discipline, patience, hard work, duty and slow steady results are tied to income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.saturn.house12",
+  "kind": "natal",
+  "when": [
+   "natal.saturn.house=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "With Saturn in your house 12 (letting go), the themes of discipline, patience, hard work, duty and slow steady results are tied to expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "This area asks for patience and awareness; calm, disciplined effort turns it into growth.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.rahu.house1",
+  "kind": "natal",
+  "when": [
+   "natal.rahu.house=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Rahu in your house 1 (self), the themes of ambition, the unconventional, foreign links and strong desires are tied to your personality, body and the way you meet the world.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.rahu.house2",
+  "kind": "natal",
+  "when": [
+   "natal.rahu.house=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Rahu in your house 2 (family and savings), the themes of ambition, the unconventional, foreign links and strong desires are tied to family, speech, food habits and savings.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.rahu.house3",
+  "kind": "natal",
+  "when": [
+   "natal.rahu.house=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Rahu in your house 3 (courage and effort), the themes of ambition, the unconventional, foreign links and strong desires are tied to courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.rahu.house4",
+  "kind": "natal",
+  "when": [
+   "natal.rahu.house=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Rahu in your house 4 (home and peace), the themes of ambition, the unconventional, foreign links and strong desires are tied to home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.rahu.house5",
+  "kind": "natal",
+  "when": [
+   "natal.rahu.house=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Rahu in your house 5 (learning and children), the themes of ambition, the unconventional, foreign links and strong desires are tied to children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.rahu.house6",
+  "kind": "natal",
+  "when": [
+   "natal.rahu.house=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Rahu in your house 6 (daily work and challenges), the themes of ambition, the unconventional, foreign links and strong desires are tied to daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.rahu.house7",
+  "kind": "natal",
+  "when": [
+   "natal.rahu.house=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Rahu in your house 7 (partnership), the themes of ambition, the unconventional, foreign links and strong desires are tied to marriage, partnerships and dealings with others.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.rahu.house8",
+  "kind": "natal",
+  "when": [
+   "natal.rahu.house=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "With Rahu in your house 8 (change and depth), the themes of ambition, the unconventional, foreign links and strong desires are tied to sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "This area asks for patience and awareness; calm, disciplined effort turns it into growth.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.rahu.house9",
+  "kind": "natal",
+  "when": [
+   "natal.rahu.house=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Rahu in your house 9 (dharma and fortune), the themes of ambition, the unconventional, foreign links and strong desires are tied to dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.rahu.house10",
+  "kind": "natal",
+  "when": [
+   "natal.rahu.house=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Rahu in your house 10 (career), the themes of ambition, the unconventional, foreign links and strong desires are tied to career, status, responsibilities and your actions in the world.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.rahu.house11",
+  "kind": "natal",
+  "when": [
+   "natal.rahu.house=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Rahu in your house 11 (gains and friends), the themes of ambition, the unconventional, foreign links and strong desires are tied to income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.rahu.house12",
+  "kind": "natal",
+  "when": [
+   "natal.rahu.house=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "With Rahu in your house 12 (letting go), the themes of ambition, the unconventional, foreign links and strong desires are tied to expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "This area asks for patience and awareness; calm, disciplined effort turns it into growth.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.ketu.house1",
+  "kind": "natal",
+  "when": [
+   "natal.ketu.house=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Ketu in your house 1 (self), the themes of detachment, inner search, spirituality and skills from the past are tied to your personality, body and the way you meet the world.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.ketu.house2",
+  "kind": "natal",
+  "when": [
+   "natal.ketu.house=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Ketu in your house 2 (family and savings), the themes of detachment, inner search, spirituality and skills from the past are tied to family, speech, food habits and savings.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.ketu.house3",
+  "kind": "natal",
+  "when": [
+   "natal.ketu.house=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Ketu in your house 3 (courage and effort), the themes of detachment, inner search, spirituality and skills from the past are tied to courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.ketu.house4",
+  "kind": "natal",
+  "when": [
+   "natal.ketu.house=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Ketu in your house 4 (home and peace), the themes of detachment, inner search, spirituality and skills from the past are tied to home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.ketu.house5",
+  "kind": "natal",
+  "when": [
+   "natal.ketu.house=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Ketu in your house 5 (learning and children), the themes of detachment, inner search, spirituality and skills from the past are tied to children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.ketu.house6",
+  "kind": "natal",
+  "when": [
+   "natal.ketu.house=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Ketu in your house 6 (daily work and challenges), the themes of detachment, inner search, spirituality and skills from the past are tied to daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.ketu.house7",
+  "kind": "natal",
+  "when": [
+   "natal.ketu.house=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Ketu in your house 7 (partnership), the themes of detachment, inner search, spirituality and skills from the past are tied to marriage, partnerships and dealings with others.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.ketu.house8",
+  "kind": "natal",
+  "when": [
+   "natal.ketu.house=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "With Ketu in your house 8 (change and depth), the themes of detachment, inner search, spirituality and skills from the past are tied to sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "This area asks for patience and awareness; calm, disciplined effort turns it into growth.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.ketu.house9",
+  "kind": "natal",
+  "when": [
+   "natal.ketu.house=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Ketu in your house 9 (dharma and fortune), the themes of detachment, inner search, spirituality and skills from the past are tied to dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.ketu.house10",
+  "kind": "natal",
+  "when": [
+   "natal.ketu.house=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "With Ketu in your house 10 (career), the themes of detachment, inner search, spirituality and skills from the past are tied to career, status, responsibilities and your actions in the world.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.ketu.house11",
+  "kind": "natal",
+  "when": [
+   "natal.ketu.house=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "With Ketu in your house 11 (gains and friends), the themes of detachment, inner search, spirituality and skills from the past are tied to income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "natal.ketu.house12",
+  "kind": "natal",
+  "when": [
+   "natal.ketu.house=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "With Ketu in your house 12 (letting go), the themes of detachment, inner search, spirituality and skills from the past are tied to expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "This area asks for patience and awareness; calm, disciplined effort turns it into growth.",
+  "source": "BPHS, planets in the houses; general principle: natural benefics strengthen kendras and trikonas, natural malefics do well in houses 3, 6 and 11",
+  "status": "draft"
+ },
+ {
+  "id": "transit.sun.moon1",
+  "kind": "transit",
+  "when": [
+   "transit.sun.house_from_moon=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Sun is moving through house 1 from your Moon, which is traditionally a testing position; this month it touches your personality, body and the way you meet the world.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.sun.moon2",
+  "kind": "transit",
+  "when": [
+   "transit.sun.house_from_moon=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Sun is moving through house 2 from your Moon, which is traditionally a testing position; this month it touches family, speech, food habits and savings.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.sun.moon3",
+  "kind": "transit",
+  "when": [
+   "transit.sun.house_from_moon=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "The Sun is moving through house 3 from your Moon, which is traditionally a favourable position; this month it touches courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.sun.moon4",
+  "kind": "transit",
+  "when": [
+   "transit.sun.house_from_moon=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Sun is moving through house 4 from your Moon, which is traditionally a testing position; this month it touches home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.sun.moon5",
+  "kind": "transit",
+  "when": [
+   "transit.sun.house_from_moon=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Sun is moving through house 5 from your Moon, which is traditionally a testing position; this month it touches children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.sun.moon6",
+  "kind": "transit",
+  "when": [
+   "transit.sun.house_from_moon=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "The Sun is moving through house 6 from your Moon, which is traditionally a favourable position; this month it touches daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.sun.moon7",
+  "kind": "transit",
+  "when": [
+   "transit.sun.house_from_moon=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Sun is moving through house 7 from your Moon, which is traditionally a testing position; this month it touches marriage, partnerships and dealings with others.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.sun.moon8",
+  "kind": "transit",
+  "when": [
+   "transit.sun.house_from_moon=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Sun is moving through house 8 from your Moon, which is traditionally a testing position; this month it touches sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.sun.moon9",
+  "kind": "transit",
+  "when": [
+   "transit.sun.house_from_moon=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Sun is moving through house 9 from your Moon, which is traditionally a testing position; this month it touches dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.sun.moon10",
+  "kind": "transit",
+  "when": [
+   "transit.sun.house_from_moon=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "The Sun is moving through house 10 from your Moon, which is traditionally a favourable position; this month it touches career, status, responsibilities and your actions in the world.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.sun.moon11",
+  "kind": "transit",
+  "when": [
+   "transit.sun.house_from_moon=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "The Sun is moving through house 11 from your Moon, which is traditionally a favourable position; this month it touches income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.sun.moon12",
+  "kind": "transit",
+  "when": [
+   "transit.sun.house_from_moon=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Sun is moving through house 12 from your Moon, which is traditionally a testing position; this month it touches expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.moon.moon1",
+  "kind": "transit",
+  "when": [
+   "transit.moon.house_from_moon=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "The Moon is moving through house 1 from your Moon, which is traditionally a favourable position; today it touches your personality, body and the way you meet the world.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.moon.moon2",
+  "kind": "transit",
+  "when": [
+   "transit.moon.house_from_moon=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Moon is moving through house 2 from your Moon, which is traditionally a testing position; today it touches family, speech, food habits and savings.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.moon.moon3",
+  "kind": "transit",
+  "when": [
+   "transit.moon.house_from_moon=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "The Moon is moving through house 3 from your Moon, which is traditionally a favourable position; today it touches courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.moon.moon4",
+  "kind": "transit",
+  "when": [
+   "transit.moon.house_from_moon=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Moon is moving through house 4 from your Moon, which is traditionally a testing position; today it touches home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.moon.moon5",
+  "kind": "transit",
+  "when": [
+   "transit.moon.house_from_moon=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Moon is moving through house 5 from your Moon, which is traditionally a testing position; today it touches children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.moon.moon6",
+  "kind": "transit",
+  "when": [
+   "transit.moon.house_from_moon=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "The Moon is moving through house 6 from your Moon, which is traditionally a favourable position; today it touches daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.moon.moon7",
+  "kind": "transit",
+  "when": [
+   "transit.moon.house_from_moon=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "The Moon is moving through house 7 from your Moon, which is traditionally a favourable position; today it touches marriage, partnerships and dealings with others.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.moon.moon8",
+  "kind": "transit",
+  "when": [
+   "transit.moon.house_from_moon=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Moon is moving through house 8 from your Moon, which is traditionally a testing position; today it touches sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.moon.moon9",
+  "kind": "transit",
+  "when": [
+   "transit.moon.house_from_moon=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Moon is moving through house 9 from your Moon, which is traditionally a testing position; today it touches dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.moon.moon10",
+  "kind": "transit",
+  "when": [
+   "transit.moon.house_from_moon=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "The Moon is moving through house 10 from your Moon, which is traditionally a favourable position; today it touches career, status, responsibilities and your actions in the world.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.moon.moon11",
+  "kind": "transit",
+  "when": [
+   "transit.moon.house_from_moon=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "The Moon is moving through house 11 from your Moon, which is traditionally a favourable position; today it touches income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.moon.moon12",
+  "kind": "transit",
+  "when": [
+   "transit.moon.house_from_moon=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "The Moon is moving through house 12 from your Moon, which is traditionally a testing position; today it touches expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mars.moon1",
+  "kind": "transit",
+  "when": [
+   "transit.mars.house_from_moon=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mars is moving through house 1 from your Moon, which is traditionally a testing position; these weeks it touches your personality, body and the way you meet the world.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mars.moon2",
+  "kind": "transit",
+  "when": [
+   "transit.mars.house_from_moon=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mars is moving through house 2 from your Moon, which is traditionally a testing position; these weeks it touches family, speech, food habits and savings.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mars.moon3",
+  "kind": "transit",
+  "when": [
+   "transit.mars.house_from_moon=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Mars is moving through house 3 from your Moon, which is traditionally a favourable position; these weeks it touches courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mars.moon4",
+  "kind": "transit",
+  "when": [
+   "transit.mars.house_from_moon=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mars is moving through house 4 from your Moon, which is traditionally a testing position; these weeks it touches home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mars.moon5",
+  "kind": "transit",
+  "when": [
+   "transit.mars.house_from_moon=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mars is moving through house 5 from your Moon, which is traditionally a testing position; these weeks it touches children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mars.moon6",
+  "kind": "transit",
+  "when": [
+   "transit.mars.house_from_moon=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Mars is moving through house 6 from your Moon, which is traditionally a favourable position; these weeks it touches daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mars.moon7",
+  "kind": "transit",
+  "when": [
+   "transit.mars.house_from_moon=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mars is moving through house 7 from your Moon, which is traditionally a testing position; these weeks it touches marriage, partnerships and dealings with others.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mars.moon8",
+  "kind": "transit",
+  "when": [
+   "transit.mars.house_from_moon=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mars is moving through house 8 from your Moon, which is traditionally a testing position; these weeks it touches sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mars.moon9",
+  "kind": "transit",
+  "when": [
+   "transit.mars.house_from_moon=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mars is moving through house 9 from your Moon, which is traditionally a testing position; these weeks it touches dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mars.moon10",
+  "kind": "transit",
+  "when": [
+   "transit.mars.house_from_moon=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mars is moving through house 10 from your Moon, which is traditionally a testing position; these weeks it touches career, status, responsibilities and your actions in the world.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mars.moon11",
+  "kind": "transit",
+  "when": [
+   "transit.mars.house_from_moon=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Mars is moving through house 11 from your Moon, which is traditionally a favourable position; these weeks it touches income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mars.moon12",
+  "kind": "transit",
+  "when": [
+   "transit.mars.house_from_moon=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mars is moving through house 12 from your Moon, which is traditionally a testing position; these weeks it touches expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mercury.moon1",
+  "kind": "transit",
+  "when": [
+   "transit.mercury.house_from_moon=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mercury is moving through house 1 from your Moon, which is traditionally a testing position; these weeks it touches your personality, body and the way you meet the world.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mercury.moon2",
+  "kind": "transit",
+  "when": [
+   "transit.mercury.house_from_moon=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Mercury is moving through house 2 from your Moon, which is traditionally a favourable position; these weeks it touches family, speech, food habits and savings.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mercury.moon3",
+  "kind": "transit",
+  "when": [
+   "transit.mercury.house_from_moon=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mercury is moving through house 3 from your Moon, which is traditionally a testing position; these weeks it touches courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mercury.moon4",
+  "kind": "transit",
+  "when": [
+   "transit.mercury.house_from_moon=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Mercury is moving through house 4 from your Moon, which is traditionally a favourable position; these weeks it touches home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mercury.moon5",
+  "kind": "transit",
+  "when": [
+   "transit.mercury.house_from_moon=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mercury is moving through house 5 from your Moon, which is traditionally a testing position; these weeks it touches children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mercury.moon6",
+  "kind": "transit",
+  "when": [
+   "transit.mercury.house_from_moon=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Mercury is moving through house 6 from your Moon, which is traditionally a favourable position; these weeks it touches daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mercury.moon7",
+  "kind": "transit",
+  "when": [
+   "transit.mercury.house_from_moon=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mercury is moving through house 7 from your Moon, which is traditionally a testing position; these weeks it touches marriage, partnerships and dealings with others.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mercury.moon8",
+  "kind": "transit",
+  "when": [
+   "transit.mercury.house_from_moon=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Mercury is moving through house 8 from your Moon, which is traditionally a favourable position; these weeks it touches sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mercury.moon9",
+  "kind": "transit",
+  "when": [
+   "transit.mercury.house_from_moon=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mercury is moving through house 9 from your Moon, which is traditionally a testing position; these weeks it touches dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mercury.moon10",
+  "kind": "transit",
+  "when": [
+   "transit.mercury.house_from_moon=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Mercury is moving through house 10 from your Moon, which is traditionally a favourable position; these weeks it touches career, status, responsibilities and your actions in the world.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mercury.moon11",
+  "kind": "transit",
+  "when": [
+   "transit.mercury.house_from_moon=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Mercury is moving through house 11 from your Moon, which is traditionally a favourable position; these weeks it touches income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.mercury.moon12",
+  "kind": "transit",
+  "when": [
+   "transit.mercury.house_from_moon=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mercury is moving through house 12 from your Moon, which is traditionally a testing position; these weeks it touches expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.jupiter.moon1",
+  "kind": "transit",
+  "when": [
+   "transit.jupiter.house_from_moon=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Jupiter is moving through house 1 from your Moon, which is traditionally a testing position; this year it touches your personality, body and the way you meet the world.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.jupiter.moon2",
+  "kind": "transit",
+  "when": [
+   "transit.jupiter.house_from_moon=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Jupiter is moving through house 2 from your Moon, which is traditionally a favourable position; this year it touches family, speech, food habits and savings.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.jupiter.moon3",
+  "kind": "transit",
+  "when": [
+   "transit.jupiter.house_from_moon=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Jupiter is moving through house 3 from your Moon, which is traditionally a testing position; this year it touches courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.jupiter.moon4",
+  "kind": "transit",
+  "when": [
+   "transit.jupiter.house_from_moon=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Jupiter is moving through house 4 from your Moon, which is traditionally a testing position; this year it touches home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.jupiter.moon5",
+  "kind": "transit",
+  "when": [
+   "transit.jupiter.house_from_moon=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Jupiter is moving through house 5 from your Moon, which is traditionally a favourable position; this year it touches children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.jupiter.moon6",
+  "kind": "transit",
+  "when": [
+   "transit.jupiter.house_from_moon=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Jupiter is moving through house 6 from your Moon, which is traditionally a testing position; this year it touches daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.jupiter.moon7",
+  "kind": "transit",
+  "when": [
+   "transit.jupiter.house_from_moon=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Jupiter is moving through house 7 from your Moon, which is traditionally a favourable position; this year it touches marriage, partnerships and dealings with others.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.jupiter.moon8",
+  "kind": "transit",
+  "when": [
+   "transit.jupiter.house_from_moon=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Jupiter is moving through house 8 from your Moon, which is traditionally a testing position; this year it touches sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.jupiter.moon9",
+  "kind": "transit",
+  "when": [
+   "transit.jupiter.house_from_moon=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Jupiter is moving through house 9 from your Moon, which is traditionally a favourable position; this year it touches dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.jupiter.moon10",
+  "kind": "transit",
+  "when": [
+   "transit.jupiter.house_from_moon=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Jupiter is moving through house 10 from your Moon, which is traditionally a testing position; this year it touches career, status, responsibilities and your actions in the world.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.jupiter.moon11",
+  "kind": "transit",
+  "when": [
+   "transit.jupiter.house_from_moon=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Jupiter is moving through house 11 from your Moon, which is traditionally a favourable position; this year it touches income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.jupiter.moon12",
+  "kind": "transit",
+  "when": [
+   "transit.jupiter.house_from_moon=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Jupiter is moving through house 12 from your Moon, which is traditionally a testing position; this year it touches expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.venus.moon1",
+  "kind": "transit",
+  "when": [
+   "transit.venus.house_from_moon=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Venus is moving through house 1 from your Moon, which is traditionally a favourable position; these weeks it touches your personality, body and the way you meet the world.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.venus.moon2",
+  "kind": "transit",
+  "when": [
+   "transit.venus.house_from_moon=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Venus is moving through house 2 from your Moon, which is traditionally a favourable position; these weeks it touches family, speech, food habits and savings.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.venus.moon3",
+  "kind": "transit",
+  "when": [
+   "transit.venus.house_from_moon=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Venus is moving through house 3 from your Moon, which is traditionally a favourable position; these weeks it touches courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.venus.moon4",
+  "kind": "transit",
+  "when": [
+   "transit.venus.house_from_moon=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Venus is moving through house 4 from your Moon, which is traditionally a favourable position; these weeks it touches home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.venus.moon5",
+  "kind": "transit",
+  "when": [
+   "transit.venus.house_from_moon=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Venus is moving through house 5 from your Moon, which is traditionally a favourable position; these weeks it touches children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.venus.moon6",
+  "kind": "transit",
+  "when": [
+   "transit.venus.house_from_moon=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Venus is moving through house 6 from your Moon, which is traditionally a testing position; these weeks it touches daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.venus.moon7",
+  "kind": "transit",
+  "when": [
+   "transit.venus.house_from_moon=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Venus is moving through house 7 from your Moon, which is traditionally a testing position; these weeks it touches marriage, partnerships and dealings with others.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.venus.moon8",
+  "kind": "transit",
+  "when": [
+   "transit.venus.house_from_moon=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Venus is moving through house 8 from your Moon, which is traditionally a favourable position; these weeks it touches sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.venus.moon9",
+  "kind": "transit",
+  "when": [
+   "transit.venus.house_from_moon=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Venus is moving through house 9 from your Moon, which is traditionally a favourable position; these weeks it touches dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.venus.moon10",
+  "kind": "transit",
+  "when": [
+   "transit.venus.house_from_moon=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Venus is moving through house 10 from your Moon, which is traditionally a testing position; these weeks it touches career, status, responsibilities and your actions in the world.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.venus.moon11",
+  "kind": "transit",
+  "when": [
+   "transit.venus.house_from_moon=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Venus is moving through house 11 from your Moon, which is traditionally a favourable position; these weeks it touches income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.venus.moon12",
+  "kind": "transit",
+  "when": [
+   "transit.venus.house_from_moon=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Venus is moving through house 12 from your Moon, which is traditionally a favourable position; these weeks it touches expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.moon1",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.house_from_moon=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Saturn is moving through house 1 from your Moon, which is traditionally a testing position; this period it touches your personality, body and the way you meet the world.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.moon2",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.house_from_moon=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Saturn is moving through house 2 from your Moon, which is traditionally a testing position; this period it touches family, speech, food habits and savings.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.moon3",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.house_from_moon=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Saturn is moving through house 3 from your Moon, which is traditionally a favourable position; this period it touches courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.moon4",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.house_from_moon=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Saturn is moving through house 4 from your Moon, which is traditionally a testing position; this period it touches home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.moon5",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.house_from_moon=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Saturn is moving through house 5 from your Moon, which is traditionally a testing position; this period it touches children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.moon6",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.house_from_moon=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Saturn is moving through house 6 from your Moon, which is traditionally a favourable position; this period it touches daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.moon7",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.house_from_moon=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Saturn is moving through house 7 from your Moon, which is traditionally a testing position; this period it touches marriage, partnerships and dealings with others.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.moon8",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.house_from_moon=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Saturn is moving through house 8 from your Moon, which is traditionally a testing position; this period it touches sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.moon9",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.house_from_moon=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Saturn is moving through house 9 from your Moon, which is traditionally a testing position; this period it touches dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.moon10",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.house_from_moon=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Saturn is moving through house 10 from your Moon, which is traditionally a testing position; this period it touches career, status, responsibilities and your actions in the world.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.moon11",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.house_from_moon=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Saturn is moving through house 11 from your Moon, which is traditionally a favourable position; this period it touches income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.moon12",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.house_from_moon=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Saturn is moving through house 12 from your Moon, which is traditionally a testing position; this period it touches expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.rahu.moon1",
+  "kind": "transit",
+  "when": [
+   "transit.rahu.house_from_moon=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Rahu is moving through house 1 from your Moon, which is traditionally a testing position; this period it touches your personality, body and the way you meet the world.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.rahu.moon2",
+  "kind": "transit",
+  "when": [
+   "transit.rahu.house_from_moon=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Rahu is moving through house 2 from your Moon, which is traditionally a testing position; this period it touches family, speech, food habits and savings.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.rahu.moon3",
+  "kind": "transit",
+  "when": [
+   "transit.rahu.house_from_moon=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Rahu is moving through house 3 from your Moon, which is traditionally a favourable position; this period it touches courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.rahu.moon4",
+  "kind": "transit",
+  "when": [
+   "transit.rahu.house_from_moon=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Rahu is moving through house 4 from your Moon, which is traditionally a testing position; this period it touches home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.rahu.moon5",
+  "kind": "transit",
+  "when": [
+   "transit.rahu.house_from_moon=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Rahu is moving through house 5 from your Moon, which is traditionally a testing position; this period it touches children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.rahu.moon6",
+  "kind": "transit",
+  "when": [
+   "transit.rahu.house_from_moon=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Rahu is moving through house 6 from your Moon, which is traditionally a favourable position; this period it touches daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.rahu.moon7",
+  "kind": "transit",
+  "when": [
+   "transit.rahu.house_from_moon=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Rahu is moving through house 7 from your Moon, which is traditionally a testing position; this period it touches marriage, partnerships and dealings with others.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.rahu.moon8",
+  "kind": "transit",
+  "when": [
+   "transit.rahu.house_from_moon=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Rahu is moving through house 8 from your Moon, which is traditionally a testing position; this period it touches sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.rahu.moon9",
+  "kind": "transit",
+  "when": [
+   "transit.rahu.house_from_moon=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Rahu is moving through house 9 from your Moon, which is traditionally a testing position; this period it touches dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.rahu.moon10",
+  "kind": "transit",
+  "when": [
+   "transit.rahu.house_from_moon=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Rahu is moving through house 10 from your Moon, which is traditionally a testing position; this period it touches career, status, responsibilities and your actions in the world.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.rahu.moon11",
+  "kind": "transit",
+  "when": [
+   "transit.rahu.house_from_moon=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Rahu is moving through house 11 from your Moon, which is traditionally a favourable position; this period it touches income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.rahu.moon12",
+  "kind": "transit",
+  "when": [
+   "transit.rahu.house_from_moon=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Rahu is moving through house 12 from your Moon, which is traditionally a testing position; this period it touches expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.ketu.moon1",
+  "kind": "transit",
+  "when": [
+   "transit.ketu.house_from_moon=1"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Ketu is moving through house 1 from your Moon, which is traditionally a testing position; this period it touches your personality, body and the way you meet the world.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.ketu.moon2",
+  "kind": "transit",
+  "when": [
+   "transit.ketu.house_from_moon=2"
+  ],
+  "areas": [
+   "family",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Ketu is moving through house 2 from your Moon, which is traditionally a testing position; this period it touches family, speech, food habits and savings.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.ketu.moon3",
+  "kind": "transit",
+  "when": [
+   "transit.ketu.house_from_moon=3"
+  ],
+  "areas": [
+   "self",
+   "family"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Ketu is moving through house 3 from your Moon, which is traditionally a favourable position; this period it touches courage, effort, communication, siblings and short journeys.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.ketu.moon4",
+  "kind": "transit",
+  "when": [
+   "transit.ketu.house_from_moon=4"
+  ],
+  "areas": [
+   "home",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Ketu is moving through house 4 from your Moon, which is traditionally a testing position; this period it touches home, mother, comforts, vehicles and peace of mind.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.ketu.moon5",
+  "kind": "transit",
+  "when": [
+   "transit.ketu.house_from_moon=5"
+  ],
+  "areas": [
+   "children",
+   "education"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Ketu is moving through house 5 from your Moon, which is traditionally a testing position; this period it touches children, learning, creativity, intelligence and past merit.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.ketu.moon6",
+  "kind": "transit",
+  "when": [
+   "transit.ketu.house_from_moon=6"
+  ],
+  "areas": [
+   "career",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Ketu is moving through house 6 from your Moon, which is traditionally a favourable position; this period it touches daily work, service, competition, debts and overcoming obstacles.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.ketu.moon7",
+  "kind": "transit",
+  "when": [
+   "transit.ketu.house_from_moon=7"
+  ],
+  "areas": [
+   "marriage",
+   "relationships"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Ketu is moving through house 7 from your Moon, which is traditionally a testing position; this period it touches marriage, partnerships and dealings with others.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.ketu.moon8",
+  "kind": "transit",
+  "when": [
+   "transit.ketu.house_from_moon=8"
+  ],
+  "areas": [
+   "spirituality",
+   "money"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Ketu is moving through house 8 from your Moon, which is traditionally a testing position; this period it touches sudden changes, research, hidden matters, joint resources and inheritance.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.ketu.moon9",
+  "kind": "transit",
+  "when": [
+   "transit.ketu.house_from_moon=9"
+  ],
+  "areas": [
+   "spirituality",
+   "family"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Ketu is moving through house 9 from your Moon, which is traditionally a testing position; this period it touches dharma, father, teachers, fortune and long journeys.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.ketu.moon10",
+  "kind": "transit",
+  "when": [
+   "transit.ketu.house_from_moon=10"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Ketu is moving through house 10 from your Moon, which is traditionally a testing position; this period it touches career, status, responsibilities and your actions in the world.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.ketu.moon11",
+  "kind": "transit",
+  "when": [
+   "transit.ketu.house_from_moon=11"
+  ],
+  "areas": [
+   "money",
+   "friends"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Ketu is moving through house 11 from your Moon, which is traditionally a favourable position; this period it touches income, gains, friends, elder siblings and fulfilment of wishes.",
+  "guidance_en": "A good time to move forward in this area with sincere effort.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "transit.ketu.moon12",
+  "kind": "transit",
+  "when": [
+   "transit.ketu.house_from_moon=12"
+  ],
+  "areas": [
+   "spirituality",
+   "travel"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Ketu is moving through house 12 from your Moon, which is traditionally a testing position; this period it touches expenses, foreign lands, rest, solitude and spiritual release.",
+  "guidance_en": "Go slowly here, avoid hasty decisions, and lean on routine and patience.",
+  "source": "Phaladeepika, gochara (transit) results counted from the natal Moon",
+  "status": "draft"
+ },
+ {
+  "id": "dasha.maha.sun",
+  "kind": "dasha",
+  "when": [
+   "dasha.maha=sun"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "You are in the Sun mahadasha, a period that brings questions of self-confidence, authority, recognition and the father to the front.",
+  "guidance_en": "How this period feels depends on where this planet sits in your chart; work with its themes rather than against them.",
+  "source": "BPHS, Vimshottari dasha results",
+  "status": "draft"
+ },
+ {
+  "id": "dasha.maha.moon",
+  "kind": "dasha",
+  "when": [
+   "dasha.maha=moon"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "You are in the Moon mahadasha, a period focused on emotions, the mother, home, care for others and public life.",
+  "guidance_en": "How this period feels depends on where this planet sits in your chart; work with its themes rather than against them.",
+  "source": "BPHS, Vimshottari dasha results",
+  "status": "draft"
+ },
+ {
+  "id": "dasha.maha.mars",
+  "kind": "dasha",
+  "when": [
+   "dasha.maha=mars"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "You are in the Mars mahadasha, a period of energy, initiative, courage, property matters and dealings with siblings.",
+  "guidance_en": "How this period feels depends on where this planet sits in your chart; work with its themes rather than against them.",
+  "source": "BPHS, Vimshottari dasha results",
+  "status": "draft"
+ },
+ {
+  "id": "dasha.maha.mercury",
+  "kind": "dasha",
+  "when": [
+   "dasha.maha=mercury"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "You are in the Mercury mahadasha, a period for learning, communication, trade, writing and practical skills.",
+  "guidance_en": "How this period feels depends on where this planet sits in your chart; work with its themes rather than against them.",
+  "source": "BPHS, Vimshottari dasha results",
+  "status": "draft"
+ },
+ {
+  "id": "dasha.maha.jupiter",
+  "kind": "dasha",
+  "when": [
+   "dasha.maha=jupiter"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "You are in the Jupiter mahadasha, a period of growth through wisdom, teachers, faith, children and wider opportunities.",
+  "guidance_en": "How this period feels depends on where this planet sits in your chart; work with its themes rather than against them.",
+  "source": "BPHS, Vimshottari dasha results",
+  "status": "draft"
+ },
+ {
+  "id": "dasha.maha.venus",
+  "kind": "dasha",
+  "when": [
+   "dasha.maha=venus"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "You are in the Venus mahadasha, a period that highlights relationships, comfort, beauty, the arts and enjoyment.",
+  "guidance_en": "How this period feels depends on where this planet sits in your chart; work with its themes rather than against them.",
+  "source": "BPHS, Vimshottari dasha results",
+  "status": "draft"
+ },
+ {
+  "id": "dasha.maha.saturn",
+  "kind": "dasha",
+  "when": [
+   "dasha.maha=saturn"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "You are in the Saturn mahadasha, a period of responsibility, steady work, patience and results that come with time.",
+  "guidance_en": "How this period feels depends on where this planet sits in your chart; work with its themes rather than against them.",
+  "source": "BPHS, Vimshottari dasha results",
+  "status": "draft"
+ },
+ {
+  "id": "dasha.maha.rahu",
+  "kind": "dasha",
+  "when": [
+   "dasha.maha=rahu"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "You are in the Rahu mahadasha, a period of strong ambition, new and unconventional paths and links with distant places.",
+  "guidance_en": "How this period feels depends on where this planet sits in your chart; work with its themes rather than against them.",
+  "source": "BPHS, Vimshottari dasha results",
+  "status": "draft"
+ },
+ {
+  "id": "dasha.maha.ketu",
+  "kind": "dasha",
+  "when": [
+   "dasha.maha=ketu"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "You are in the Ketu mahadasha, a period that turns attention inward, towards detachment, spiritual interests and simplifying life.",
+  "guidance_en": "How this period feels depends on where this planet sits in your chart; work with its themes rather than against them.",
+  "source": "BPHS, Vimshottari dasha results",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.gajakesari",
+  "kind": "yoga",
+  "when": [
+   "yoga.gajakesari"
+  ],
+  "areas": [
+   "self",
+   "money"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Gajakesari yoga, traditionally linked with good reputation, wisdom and support from others.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.budhaditya",
+  "kind": "yoga",
+  "when": [
+   "yoga.budhaditya"
+  ],
+  "areas": [
+   "education",
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Budhaditya yoga, traditionally linked with intelligence, skill in speech and learning.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.chandra_mangala",
+  "kind": "yoga",
+  "when": [
+   "yoga.chandra_mangala"
+  ],
+  "areas": [
+   "money"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "Your chart has Chandra-Mangala yoga, traditionally linked with enterprise and earning through one's own effort.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.ruchaka_mahapurusha",
+  "kind": "yoga",
+  "when": [
+   "yoga.ruchaka_mahapurusha"
+  ],
+  "areas": [
+   "self",
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Ruchaka yoga (Mars), traditionally linked with courage, leadership and physical vigour.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.bhadra_mahapurusha",
+  "kind": "yoga",
+  "when": [
+   "yoga.bhadra_mahapurusha"
+  ],
+  "areas": [
+   "education",
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Bhadra yoga (Mercury), traditionally linked with intellect, eloquence and skill in trade.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.hamsa_mahapurusha",
+  "kind": "yoga",
+  "when": [
+   "yoga.hamsa_mahapurusha"
+  ],
+  "areas": [
+   "spirituality",
+   "self"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Hamsa yoga (Jupiter), traditionally linked with goodness, learning and respect.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.malavya_mahapurusha",
+  "kind": "yoga",
+  "when": [
+   "yoga.malavya_mahapurusha"
+  ],
+  "areas": [
+   "relationships",
+   "home"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Malavya yoga (Venus), traditionally linked with comfort, refinement and artistic taste.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.shasha_mahapurusha",
+  "kind": "yoga",
+  "when": [
+   "yoga.shasha_mahapurusha"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Shasha yoga (Saturn), traditionally linked with authority earned through discipline and organisation.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.sunapha",
+  "kind": "yoga",
+  "when": [
+   "yoga.sunapha"
+  ],
+  "areas": [
+   "money",
+   "self"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Sunapha yoga, traditionally linked with self-earned wealth and a good name.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.anapha",
+  "kind": "yoga",
+  "when": [
+   "yoga.anapha"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Anapha yoga, traditionally linked with poise, good habits and contentment.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.durudhara",
+  "kind": "yoga",
+  "when": [
+   "yoga.durudhara"
+  ],
+  "areas": [
+   "money",
+   "relationships"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Durudhara yoga, traditionally linked with comforts and generosity.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.kemadruma",
+  "kind": "yoga",
+  "when": [
+   "yoga.kemadruma"
+  ],
+  "areas": [
+   "wellbeing"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Your chart has Kemadruma yoga, traditionally read as the Moon lacking support, which asks for conscious effort to build steady routines and friendships.",
+  "guidance_en": "This area asks for patience and awareness; calm, disciplined effort turns it into growth.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.vesi",
+  "kind": "yoga",
+  "when": [
+   "yoga.vesi"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Vesi yoga, traditionally linked with balance and truthfulness.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.vasi",
+  "kind": "yoga",
+  "when": [
+   "yoga.vasi"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Vasi yoga, traditionally linked with generosity and skill.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.ubhayachari",
+  "kind": "yoga",
+  "when": [
+   "yoga.ubhayachari"
+  ],
+  "areas": [
+   "self",
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Ubhayachari yoga, traditionally linked with eloquence and a respected position.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.amala",
+  "kind": "yoga",
+  "when": [
+   "yoga.amala"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Amala yoga, traditionally linked with a lasting good reputation through good conduct.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.parivartana",
+  "kind": "yoga",
+  "when": [
+   "yoga.parivartana"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "Your chart has Parivartana (exchange) yoga, linking the life areas ruled by the two planets.",
+  "guidance_en": "The results depend on how you use this energy; steady, balanced effort brings the better side.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.yogakaraka",
+  "kind": "yoga",
+  "when": [
+   "yoga.yogakaraka"
+  ],
+  "areas": [
+   "career",
+   "money"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has A yogakaraka planet, which classically gives strong results in its periods.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.raja_yoga",
+  "kind": "yoga",
+  "when": [
+   "yoga.raja_yoga"
+  ],
+  "areas": [
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has A Raja yoga between a kendra lord and a trikona lord, traditionally linked with rise and recognition, especially in their periods.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.harsha_viparita_raja",
+  "kind": "yoga",
+  "when": [
+   "yoga.harsha_viparita_raja"
+  ],
+  "areas": [
+   "wellbeing",
+   "career"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Harsha Viparita Raja yoga, traditionally linked with overcoming opponents and difficulties.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.sarala_viparita_raja",
+  "kind": "yoga",
+  "when": [
+   "yoga.sarala_viparita_raja"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Sarala Viparita Raja yoga, traditionally linked with resilience and fearlessness.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "yoga.vimala_viparita_raja",
+  "kind": "yoga",
+  "when": [
+   "yoga.vimala_viparita_raja"
+  ],
+  "areas": [
+   "money",
+   "spirituality"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Your chart has Vimala Viparita Raja yoga, traditionally linked with thrift and good conduct.",
+  "guidance_en": "Use this strength consciously; it grows when you act on it with good intent.",
+  "source": "BPHS, yogas (Phaladeepika for Budhaditya)",
+  "status": "draft"
+ },
+ {
+  "id": "dosha.manglik",
+  "kind": "dosha",
+  "when": [
+   "dosha.manglik"
+  ],
+  "areas": [
+   "marriage"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Mars is placed in a house that tradition calls Manglik, which is read as bringing extra intensity into partnership.",
+  "guidance_en": "Traditions differ and many cancellations are taught; patience and open communication in relationships matter more than the label.",
+  "source": "Traditional Manglik rule (Mars in houses 1, 2, 4, 7, 8, 12 from lagna or Moon)",
+  "status": "draft"
+ },
+ {
+  "id": "dosha.kaal_sarp",
+  "kind": "dosha",
+  "when": [
+   "dosha.kaal_sarp"
+  ],
+  "areas": [
+   "self"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "All seven planets fall on one side of the Rahu-Ketu axis, which some traditions call Kaal Sarp.",
+  "guidance_en": "This is not defined in the classical texts; read it only as a call for steady, patient effort.",
+  "source": "Later tradition; not in BPHS",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.sade_sati_rising",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.sade_sati_rising"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "You are in the first phase of Sade Sati (Saturn in the 12th from your Moon), traditionally a time of rising expenses and letting go of what no longer serves.",
+  "guidance_en": "Saturn rewards discipline, honesty and service; keep routines steady and avoid shortcuts.",
+  "source": "Traditional Sade Sati and dhaiya rules (Saturn's transit counted from the natal Moon)",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.sade_sati_peak",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.sade_sati_peak"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "You are in the middle phase of Sade Sati (Saturn over your Moon sign), traditionally the most demanding phase, asking for patience and emotional steadiness.",
+  "guidance_en": "Saturn rewards discipline, honesty and service; keep routines steady and avoid shortcuts.",
+  "source": "Traditional Sade Sati and dhaiya rules (Saturn's transit counted from the natal Moon)",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.sade_sati_setting",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.sade_sati_setting"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "You are in the last phase of Sade Sati (Saturn in the 2nd from your Moon), traditionally a time to stabilise family matters and finances.",
+  "guidance_en": "Saturn rewards discipline, honesty and service; keep routines steady and avoid shortcuts.",
+  "source": "Traditional Sade Sati and dhaiya rules (Saturn's transit counted from the natal Moon)",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.kantaka_dhaiya",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.kantaka_dhaiya"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "You are in Saturn's dhaiya in the 4th from your Moon, traditionally asking for care with home matters and peace of mind.",
+  "guidance_en": "Saturn rewards discipline, honesty and service; keep routines steady and avoid shortcuts.",
+  "source": "Traditional Sade Sati and dhaiya rules (Saturn's transit counted from the natal Moon)",
+  "status": "draft"
+ },
+ {
+  "id": "transit.saturn.ashtama_dhaiya",
+  "kind": "transit",
+  "when": [
+   "transit.saturn.ashtama_dhaiya"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "You are in Saturn's dhaiya in the 8th from your Moon, traditionally a time for caution, patience and avoiding risky ventures.",
+  "guidance_en": "Saturn rewards discipline, honesty and service; keep routines steady and avoid shortcuts.",
+  "source": "Traditional Sade Sati and dhaiya rules (Saturn's transit counted from the natal Moon)",
+  "status": "draft"
+ }
+]

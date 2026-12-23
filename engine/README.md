@@ -43,6 +43,19 @@ Step 4 adds:
   published sources, so every result lists them as `unverified` until they
   are checked against the reference app chosen for Patri.
 
+Step 5 adds the facts and rules layer:
+
+- `facts.py` turns a kundli, the running dasha and today's transits into
+  facts with stable IDs (for example `natal.jupiter.house=10`,
+  `transit.saturn.house_from_moon=12`, `yoga.gajakesari`).
+- `rules.py` + `data/rules.json`: 254 draft rules (planets in the 12 houses,
+  transits from the Moon with the classical favourable houses, mahadashas,
+  yogas, Manglik, Kaal Sarp, Sade Sati and dhaiya). Each rule has its
+  conditions, life areas, tone (supportive / mixed / needs care), meaning,
+  guidance and source. The validator refuses a rule with no source or with
+  words about death, illness, accidents, guarantees, cures or gemstones.
+- Rules are data: add or edit a row in `rules.json`; no code change needed.
+
 Rahu and Ketu get no dignity or friendship, because traditions disagree.
 
 Every result carries `engine_version` and `settings` so a reading can be
