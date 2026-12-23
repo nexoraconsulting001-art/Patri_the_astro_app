@@ -18,6 +18,17 @@ Step 2 (`kundli.py`, `compute_kundli`) adds, from Brihat Parashara Hora Shastra:
 - Vimshottari dasha: balance at birth, mahadasha, antardasha, pratyantardasha,
   with a 365.25-day dasha year (`dasha.py`)
 
+Step 3 adds:
+
+- panchang for a date and place (`panchang.py`, `compute_panchang`): sunrise,
+  sunset, vara, tithi, paksha, nakshatra, yoga and karana with start and end
+  times, Rahu kaal and Abhijit muhurat (flagged on Wednesdays)
+- transits (`transits.py`): planets counted from the natal Moon and lagna,
+  Sade Sati phases and Saturn's dhaiya, with exact sign-change dates
+- 36 panchang days (6 places, 1975-2035) checked against Swiss Ephemeris:
+  tithi, nakshatra and yoga end times within 30 seconds, sunrise and sunset
+  within 40 seconds
+
 Rahu and Ketu get no dignity or friendship, because traditions disagree.
 
 Every result carries `engine_version` and `settings` so a reading can be

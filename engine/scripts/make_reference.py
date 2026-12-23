@@ -19,6 +19,9 @@ import json
 import random
 from pathlib import Path
 
+from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
 import swisseph as swe
 
 OUT = Path(__file__).resolve().parent.parent / "tests" / "reference" / "swisseph_reference.json"
@@ -102,6 +105,79 @@ def case(label, ymdhms, place):
     }
 
 
+PANCHANG_PLACES = [
+    ("New Delhi", "Asia/Kolkata"),
+    ("Mumbai", "Asia/Kolkata"),
+    ("Chennai", "Asia/Kolkata"),
+    ("Kolkata", "Asia/Kolkata"),
+    ("London", "Europe/London"),
+    ("New York", "America/New_York"),
+]
+PANCHANG_DATES = [date(1975, 3, 21), date(1990, 8, 15), date(2005, 11, 1), date(2020, 1, 24), date(2026, 12, 23), date(2035, 6, 10)]
+
+
+def _sid(jd_ut, body):
+    return swe.calc_ut(jd_ut, body, swe.FLG_SWIEPH | swe.FLG_SIDEREAL)[0][0]
+
+
+def _elong(jd):
+    return (_sid(jd, swe.MOON) - _sid(jd, swe.SUN)) % 360
+
+
+def _moon(jd):
+    return _sid(jd, swe.MOON)
+
+
+def _yoga(jd):
+    return (_sid(jd, swe.MOON) + _sid(jd, swe.SUN)) % 360
+
+
+def _next_crossing(fn, jd, width):
+    """First time after jd when the increasing angle fn reaches the next
+    multiple of width (independent of the engine's own solver)."""
+    target = (int(fn(jd) // width) + 1) * width % 360
+
+    def gap(x):
+        return ((fn(x) - target + 180) % 360) - 180
+
+    lo = jd
+    hi = jd + 0.05
+    while gap(hi) < 0:
+        lo, hi = hi, hi + 0.05
+    for _ in range(50):
+        mid = (lo + hi) / 2
+        if gap(mid) < 0:
+            lo = mid
+        else:
+            hi = mid
+    return (lo + hi) / 2
+
+
+def panchang_case(place, tz, day):
+    lat, lon = next((p[1], p[2]) for p in PLACES if p[0] == place)
+    midnight = datetime.combine(day, datetime.min.time(), ZoneInfo(tz)).astimezone(timezone.utc)
+    jd0 = swe.utc_to_jd(midnight.year, midnight.month, midnight.day, midnight.hour, midnight.minute, 0, swe.GREG_CAL)[1]
+    geo = (lon, lat, 0.0)
+    rise = swe.rise_trans(jd0, swe.SUN, swe.CALC_RISE, geo)[1][0]
+    sset = swe.rise_trans(jd0, swe.SUN, swe.CALC_SET, geo)[1][0]
+    return {
+        "place": place,
+        "tz": tz,
+        "date": day.isoformat(),
+        "latitude": lat,
+        "longitude": lon,
+        "sunrise_jd_ut": rise,
+        "sunset_jd_ut": sset,
+        "tithi_index": int(_elong(rise) // 12),
+        "tithi_end_jd_ut": _next_crossing(_elong, rise, 12),
+        "nakshatra_index": int(_moon(rise) // (360 / 27)),
+        "nakshatra_end_jd_ut": _next_crossing(_moon, rise, 360 / 27),
+        "yoga_index": int(_yoga(rise) // (360 / 27)),
+        "yoga_end_jd_ut": _next_crossing(_yoga, rise, 360 / 27),
+        "karana_index": int(_elong(rise) // 6),
+    }
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ephe", required=True, help="folder with sepl_18.se1 and semo_18.se1")
@@ -124,12 +200,13 @@ def main():
             {
                 "generator": f"Swiss Ephemeris {swe.version} (pyswisseph), SIDM_LAHIRI, TRUE_NODE, Swiss .se1 files",
                 "cases": cases,
+                "panchang": [panchang_case(p, tz, d) for p, tz in PANCHANG_PLACES for d in PANCHANG_DATES],
             },
             indent=1,
         )
         + "\n"
     )
-    print(f"wrote {len(cases)} cases to {OUT}")
+    print(f"wrote {len(cases)} chart cases and 36 panchang days to {OUT}")
 
 
 if __name__ == "__main__":

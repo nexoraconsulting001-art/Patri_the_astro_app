@@ -1,7 +1,7 @@
 """Fixed calculation settings. Every result carries these so a reading can be
 reproduced exactly later."""
 
-ENGINE_VERSION = "0.2.0"
+ENGINE_VERSION = "0.3.0"
 
 SETTINGS = {
     "ephemeris": "NASA JPL DE440 (de440s.bsp) via Skyfield",
@@ -15,6 +15,9 @@ SETTINGS = {
     # software default; the value is recorded so readings can be reproduced.
     "dasha_year_days": 365.25,
     "combustion": "Surya Siddhanta orbs",
+    "sunrise": "upper limb on the horizon with standard refraction (-0.8333 deg)",
+    "vara": "sunrise to sunrise",
+    "sade_sati": "Saturn in 12th, 1st, 2nd from natal Moon sign; dhaiya in 4th and 8th",
 }
 
 # Lagna is not calculated inside the polar circles: there the ecliptic can lie
