@@ -4005,5 +4005,149 @@
   "guidance_en": "Saturn rewards discipline, honesty and service; keep routines steady and avoid shortcuts.",
   "source": "Traditional Sade Sati and dhaiya rules (Saturn's transit counted from the natal Moon)",
   "status": "draft"
+ },
+ {
+  "id": "daily.tara.janma",
+  "kind": "transit",
+  "when": [
+   "daily.tara=janma"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "mixed",
+  "meaning_en": "Today's nakshatra is the first tara (Janma), the same group as your birth star; tradition reads such days as sensitive, good for routine and self-care rather than big new starts.",
+  "guidance_en": "Keep the day simple and steady; finish what is already in hand.",
+  "source": "Muhurta Chintamani and common muhurta practice, tara bala: count from the birth nakshatra to the day's nakshatra, in groups of nine",
+  "status": "draft"
+ },
+ {
+  "id": "daily.tara.sampat",
+  "kind": "transit",
+  "when": [
+   "daily.tara=sampat"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Today's nakshatra is the second tara (Sampat, prosperity); tradition counts it among the favourable taras.",
+  "guidance_en": "A good day to take a sincere step on something that matters to you.",
+  "source": "Muhurta Chintamani and common muhurta practice, tara bala: count from the birth nakshatra to the day's nakshatra, in groups of nine",
+  "status": "draft"
+ },
+ {
+  "id": "daily.tara.vipat",
+  "kind": "transit",
+  "when": [
+   "daily.tara=vipat"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Today's nakshatra is the third tara (Vipat, obstacles); tradition advises care on such days.",
+  "guidance_en": "Go slowly, double-check details, and keep promises small and realistic.",
+  "source": "Muhurta Chintamani and common muhurta practice, tara bala: count from the birth nakshatra to the day's nakshatra, in groups of nine",
+  "status": "draft"
+ },
+ {
+  "id": "daily.tara.kshema",
+  "kind": "transit",
+  "when": [
+   "daily.tara=kshema"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Today's nakshatra is the fourth tara (Kshema, well-being); tradition counts it among the favourable taras.",
+  "guidance_en": "Use the calm to look after health, home and the people close to you.",
+  "source": "Muhurta Chintamani and common muhurta practice, tara bala: count from the birth nakshatra to the day's nakshatra, in groups of nine",
+  "status": "draft"
+ },
+ {
+  "id": "daily.tara.pratyak",
+  "kind": "transit",
+  "when": [
+   "daily.tara=pratyak"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Today's nakshatra is the fifth tara (Pratyak, resistance); tradition reads such days as meeting some opposition.",
+  "guidance_en": "Avoid arguments and pick your efforts carefully; patience serves you better than pushing.",
+  "source": "Muhurta Chintamani and common muhurta practice, tara bala: count from the birth nakshatra to the day's nakshatra, in groups of nine",
+  "status": "draft"
+ },
+ {
+  "id": "daily.tara.sadhana",
+  "kind": "transit",
+  "when": [
+   "daily.tara=sadhana"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Today's nakshatra is the sixth tara (Sadhana, accomplishment); tradition counts it among the favourable taras.",
+  "guidance_en": "A good day to work steadily toward a goal and complete a pending task.",
+  "source": "Muhurta Chintamani and common muhurta practice, tara bala: count from the birth nakshatra to the day's nakshatra, in groups of nine",
+  "status": "draft"
+ },
+ {
+  "id": "daily.tara.naidhana",
+  "kind": "transit",
+  "when": [
+   "daily.tara=naidhana"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "needs_care",
+  "meaning_en": "Today's nakshatra is the seventh tara (Naidhana), traditionally the most testing of the nine.",
+  "guidance_en": "Keep to essentials, avoid risky decisions, and give extra time to rest and prayer.",
+  "source": "Muhurta Chintamani and common muhurta practice, tara bala: count from the birth nakshatra to the day's nakshatra, in groups of nine",
+  "status": "draft"
+ },
+ {
+  "id": "daily.tara.mitra",
+  "kind": "transit",
+  "when": [
+   "daily.tara=mitra"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Today's nakshatra is the eighth tara (Mitra, friend); tradition counts it among the favourable taras.",
+  "guidance_en": "A good day for cooperation, meeting people and mending ties.",
+  "source": "Muhurta Chintamani and common muhurta practice, tara bala: count from the birth nakshatra to the day's nakshatra, in groups of nine",
+  "status": "draft"
+ },
+ {
+  "id": "daily.tara.parama_mitra",
+  "kind": "transit",
+  "when": [
+   "daily.tara=parama_mitra"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "polarity": "supportive",
+  "meaning_en": "Today's nakshatra is the ninth tara (Parama Mitra, great friend); tradition counts it among the most favourable taras.",
+  "guidance_en": "A good day to begin something worthwhile with a clear intention.",
+  "source": "Muhurta Chintamani and common muhurta practice, tara bala: count from the birth nakshatra to the day's nakshatra, in groups of nine",
+  "status": "draft"
  }
 ]

@@ -115,6 +115,25 @@ Rahu and Ketu get no dignity or friendship, because traditions disagree.
 Every result carries `engine_version` and `settings` so a reading can be
 reproduced later.
 
+## Step 9: Aaj ka Rashifal
+
+`aaj_ka_rashifal(kundli, day, tz, lat, lon, user_key="", recent_verse_ids=())`
+returns the daily reading at sunrise of the local date:
+
+- the panchang (tithi, nakshatra, yoga, karana, Rahu kaal);
+- highlights, each from a rule in `data/rules.json` with the fact IDs it
+  rests on: the Moon's transit from the natal Moon (the day's driver), the
+  tara counted from the birth nakshatra (9 new `daily.tara.*` rules, Muhurta
+  Chintamani), then Saturn's phase, Jupiter from the Moon and the mahadasha;
+- a tone (supportive, mixed, needs care) and the day's focus areas;
+- one checked Gita verse (Krishna) and one checked Ramayana verse (Ram) for
+  those areas, with English and Hindi meanings. The pick is fixed for the same
+  person and day and skips verses shown recently;
+- "Aaj ka marg" and the Sankalp: fixed lines in English and Hindi from
+  `data/rashifal.json` (8 areas x 2 tones), never generated text.
+
+Rule meanings are English only for now; Hindi for the rules comes later.
+
 ## Run the tests
 
 ```bash

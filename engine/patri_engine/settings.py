@@ -1,7 +1,7 @@
 """Fixed calculation settings. Every result carries these so a reading can be
 reproduced exactly later."""
 
-ENGINE_VERSION = "0.7.0"
+ENGINE_VERSION = "0.8.0"
 
 SETTINGS = {
     "ephemeris": "NASA JPL DE440 (de440s.bsp) via Skyfield",
