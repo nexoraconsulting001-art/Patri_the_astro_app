@@ -29,6 +29,20 @@ Step 3 adds:
   tithi, nakshatra and yoga end times within 30 seconds, sunrise and sunset
   within 40 seconds
 
+Step 4 adds:
+
+- yogas (`yogas.py`): Gajakesari, Budhaditya, Chandra-Mangala, the five
+  Pancha Mahapurusha yogas, Sunapha/Anapha/Durudhara/Kemadruma, Vesi/Vasi/
+  Ubhayachari, Amala, Parivartana, yogakaraka, kendra-trikona Raja yoga and
+  the three Viparita Raja yogas. Each result states its rule and source.
+- doshas: Manglik (from lagna and Moon) and Kaal Sarp, labelled "per some
+  traditions" because BPHS does not define it.
+- Ashtakoota matching (`milan.py`). Varna, tara, graha maitri, bhakoot, nadi
+  and the yoni/gana assignments are the same in every source checked. The
+  vashya table, in-between yoni scores and mixed-gana scores differ between
+  published sources, so every result lists them as `unverified` until they
+  are checked against the reference app chosen for Patri.
+
 Rahu and Ketu get no dignity or friendship, because traditions disagree.
 
 Every result carries `engine_version` and `settings` so a reading can be

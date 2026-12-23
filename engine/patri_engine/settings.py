@@ -1,7 +1,7 @@
 """Fixed calculation settings. Every result carries these so a reading can be
 reproduced exactly later."""
 
-ENGINE_VERSION = "0.3.0"
+ENGINE_VERSION = "0.4.0"
 
 SETTINGS = {
     "ephemeris": "NASA JPL DE440 (de440s.bsp) via Skyfield",
@@ -17,6 +17,8 @@ SETTINGS = {
     "combustion": "Surya Siddhanta orbs",
     "sunrise": "upper limb on the horizon with standard refraction (-0.8333 deg)",
     "vara": "sunrise to sunrise",
+    "milan": "Ashtakoota, North Indian tables (saravali.de); vashya, yoni 1-3 and mixed gana scores unverified",
+    "manglik": "Mars in 1, 2, 4, 7, 8, 12 from lagna or Moon",
     "sade_sati": "Saturn in 12th, 1st, 2nd from natal Moon sign; dhaiya in 4th and 8th",
 }
 
