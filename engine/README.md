@@ -74,6 +74,25 @@ Step 6 adds the AI layer (`ai.py`, Claude API via the `anthropic` SDK):
 - Tests use fake responses; real-model testing needs the key. English only
   for now; the checker's name lists are English and Sanskrit transliterations.
 
+Step 8 adds the launch verse library (`verses.py`, `data/verses.json`):
+
+- 25 Bhagavad Gita + 25 Valmiki Ramayana verses for daily guidance (duty,
+  equanimity, truth, courage in grief, self-discipline, family, promises).
+- Sanskrit = the critical editions (Gita: BORI text on GRETIL; Ramayana:
+  Baroda edition, Tokunaga e-text). `scripts/check_verses.py` compares each
+  verse letter by letter with a second, independent edition (gita/gita;
+  IIT Kanpur vulgate) and writes `tests/reference/verse_check.json`.
+  All 50 match the critical edition; witness differences are spelling,
+  witness typos, or two noted reading variants (Ramayana 3.35.2, 4.7.9).
+- Ramayana verses carry both numberings (critical edition and vulgate).
+- Meanings are our own English, compared with published translations;
+  the check records the longest run of shared words (at most 5).
+- Famous lines missing from the critical edition were left out (for example
+  "utsāho balavān ārya", vulgate 4.1.121, and "yaḥ samutpatitaṃ krodham",
+  vulgate 5.55.6).
+- IAST is generated from the Devanagari (indic_transliteration 2.7.4).
+  Hindi meanings and audio come later.
+
 Rahu and Ketu get no dignity or friendship, because traditions disagree.
 
 Every result carries `engine_version` and `settings` so a reading can be

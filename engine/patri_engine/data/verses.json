@@ -1,0 +1,1567 @@
+[
+ {
+  "id": "gita.2.14",
+  "book": "bhagavad_gita",
+  "ref": "2.14",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः । आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥",
+  "iast": "mātrāsparśāstu kaunteya śītoṣṇasukhaduḥkhadāḥ | āgamāpāyino'nityāstāṃstitikṣasva bhārata ||",
+  "meaning_en": "When the senses meet their objects, they bring heat and cold, comfort and pain. Such feelings arrive and pass and are never permanent, so endure them patiently.",
+  "themes": [
+   "patience",
+   "impermanence"
+  ],
+  "areas": [
+   "wellbeing",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.2.38",
+  "book": "bhagavad_gita",
+  "ref": "2.38",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ । ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥",
+  "iast": "sukhaduḥkhe same kṛtvā lābhālābhau jayājayau | tato yuddhāya yujyasva naivaṃ pāpamavāpsyasi ||",
+  "meaning_en": "Hold pleasure and pain, gain and loss, victory and defeat as equal, and then take up your task. Acting this way, you take on no wrong.",
+  "themes": [
+   "equanimity",
+   "duty"
+  ],
+  "areas": [
+   "career",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.2.40",
+  "book": "bhagavad_gita",
+  "ref": "2.40",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते । स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात् ॥",
+  "iast": "nehābhikramanāśo'sti pratyavāyo na vidyate | svalpamapyasya dharmasya trāyate mahato bhayāt ||",
+  "meaning_en": "On this path no effort is ever lost and no harm comes of it. Even a little of this practice protects one from great fear.",
+  "themes": [
+   "effort",
+   "courage"
+  ],
+  "areas": [
+   "self",
+   "spirituality"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.2.47",
+  "book": "bhagavad_gita",
+  "ref": "2.47",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "कर्मण्येवाधिकारस्ते मा फलेषु कदा चन । मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥",
+  "iast": "karmaṇyevādhikāraste mā phaleṣu kadā cana | mā karmaphalaheturbhūrmā te saṅgo'stvakarmaṇi ||",
+  "meaning_en": "Your right is to your work alone, never to its results. Do not make the results your motive, and do not slip into doing nothing.",
+  "themes": [
+   "karma",
+   "duty"
+  ],
+  "areas": [
+   "career",
+   "education"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.2.48",
+  "book": "bhagavad_gita",
+  "ref": "2.48",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनंजय । सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥",
+  "iast": "yogasthaḥ kuru karmāṇi saṅgaṃ tyaktvā dhanaṃjaya | siddhyasiddhyoḥ samo bhūtvā samatvaṃ yoga ucyate ||",
+  "meaning_en": "Do your work steady in yoga, letting go of attachment and staying even in success and failure. This evenness is what is called yoga.",
+  "themes": [
+   "equanimity",
+   "karma"
+  ],
+  "areas": [
+   "career",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.2.50",
+  "book": "bhagavad_gita",
+  "ref": "2.50",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते । तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम् ॥",
+  "iast": "buddhiyukto jahātīha ubhe sukṛtaduṣkṛte | tasmādyogāya yujyasva yogaḥ karmasu kauśalam ||",
+  "meaning_en": "One joined with clear understanding leaves behind both good and bad deeds here. So commit yourself to yoga; yoga is skill in action.",
+  "themes": [
+   "skill",
+   "focus"
+  ],
+  "areas": [
+   "career",
+   "education"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.2.56",
+  "book": "bhagavad_gita",
+  "ref": "2.56",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः । वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ॥",
+  "iast": "duḥkheṣvanudvignamanāḥ sukheṣu vigataspṛhaḥ | vītarāgabhayakrodhaḥ sthitadhīrmunirucyate ||",
+  "meaning_en": "One whose mind stays calm in sorrow, who does not crave pleasures, and who is free of attachment, fear and anger is called a sage of steady wisdom.",
+  "themes": [
+   "calm",
+   "self_control"
+  ],
+  "areas": [
+   "wellbeing",
+   "spirituality"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.2.62",
+  "book": "bhagavad_gita",
+  "ref": "2.62",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते । सङ्गात्संजायते कामः कामात्क्रोधोऽभिजायते ॥",
+  "iast": "dhyāyato viṣayānpuṃsaḥ saṅgasteṣūpajāyate | saṅgātsaṃjāyate kāmaḥ kāmātkrodho'bhijāyate ||",
+  "meaning_en": "When a person keeps dwelling on the objects of the senses, attachment to them grows. From attachment comes desire, and from desire comes anger.",
+  "themes": [
+   "self_control",
+   "anger"
+  ],
+  "areas": [
+   "wellbeing",
+   "relationships"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.2.63",
+  "book": "bhagavad_gita",
+  "ref": "2.63",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "क्रोधाद्भवति संमोहः संमोहात्स्मृतिविभ्रमः । स्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥",
+  "iast": "krodhādbhavati saṃmohaḥ saṃmohātsmṛtivibhramaḥ | smṛtibhraṃśādbuddhināśo buddhināśātpraṇaśyati ||",
+  "meaning_en": "From anger comes confusion, from confusion a wandering memory, from a lost memory the loss of judgement, and once judgement is lost a person is lost.",
+  "themes": [
+   "anger",
+   "self_control"
+  ],
+  "areas": [
+   "wellbeing",
+   "relationships"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.2.70",
+  "book": "bhagavad_gita",
+  "ref": "2.70",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "आपूर्यमाणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत् । तद्वत्कामा यं प्रविशन्ति सर्वे स शान्तिमाप्नोति न कामकामी ॥",
+  "iast": "āpūryamāṇamacalapratiṣṭhaṃ samudramāpaḥ praviśanti yadvat | tadvatkāmā yaṃ praviśanti sarve sa śāntimāpnoti na kāmakāmī ||",
+  "meaning_en": "As rivers keep flowing into the ocean, which stays full and unmoved, so one into whom all desires flow without stirring them finds peace, not one who chases desires.",
+  "themes": [
+   "peace",
+   "contentment"
+  ],
+  "areas": [
+   "wellbeing",
+   "spirituality"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.2.71",
+  "book": "bhagavad_gita",
+  "ref": "2.71",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः । निर्ममो निरहंकारः स शान्तिमधिगच्छति ॥",
+  "iast": "vihāya kāmānyaḥ sarvānpumāṃścarati niḥspṛhaḥ | nirmamo nirahaṃkāraḥ sa śāntimadhigacchati ||",
+  "meaning_en": "One who lets go of all cravings and lives without longing, without the sense of 'mine' and without ego, attains peace.",
+  "themes": [
+   "peace",
+   "detachment"
+  ],
+  "areas": [
+   "spirituality",
+   "wellbeing"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.3.8",
+  "book": "bhagavad_gita",
+  "ref": "3.8",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः । शरीरयात्रापि च ते न प्रसिध्येदकर्मणः ॥",
+  "iast": "niyataṃ kuru karma tvaṃ karma jyāyo hyakarmaṇaḥ | śarīrayātrāpi ca te na prasidhyedakarmaṇaḥ ||",
+  "meaning_en": "Do the work that is yours to do; action is better than inaction. Without action, even the upkeep of your body would not be possible.",
+  "themes": [
+   "duty",
+   "effort"
+  ],
+  "areas": [
+   "career",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": "Witness spells prasiddhyet; critical edition prasidhyet. Spelling only."
+ },
+ {
+  "id": "gita.3.19",
+  "book": "bhagavad_gita",
+  "ref": "3.19",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "तस्मादसक्तः सततं कार्यं कर्म समाचर । असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः ॥",
+  "iast": "tasmādasaktaḥ satataṃ kāryaṃ karma samācara | asakto hyācarankarma paramāpnoti pūruṣaḥ ||",
+  "meaning_en": "So, without attachment, keep doing the work that needs to be done. By acting without attachment, a person reaches the highest.",
+  "themes": [
+   "karma",
+   "detachment"
+  ],
+  "areas": [
+   "career",
+   "spirituality"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.3.21",
+  "book": "bhagavad_gita",
+  "ref": "3.21",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः । स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते ॥",
+  "iast": "yadyadācarati śreṣṭhastattadevetaro janaḥ | sa yatpramāṇaṃ kurute lokastadanuvartate ||",
+  "meaning_en": "Whatever a leading person does, others follow. Whatever standard they set, the world goes by it.",
+  "themes": [
+   "leadership",
+   "example"
+  ],
+  "areas": [
+   "career",
+   "family"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.4.38",
+  "book": "bhagavad_gita",
+  "ref": "4.38",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "न हि ज्ञानेन सदृशं पवित्रमिह विद्यते । तत्स्वयं योगसंसिद्धः कालेनात्मनि विन्दति ॥",
+  "iast": "na hi jñānena sadṛśaṃ pavitramiha vidyate | tatsvayaṃ yogasaṃsiddhaḥ kālenātmani vindati ||",
+  "meaning_en": "Nothing in this world purifies like knowledge. One made perfect in yoga finds it within oneself, in the course of time.",
+  "themes": [
+   "knowledge",
+   "patience"
+  ],
+  "areas": [
+   "education",
+   "spirituality"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.5.10",
+  "book": "bhagavad_gita",
+  "ref": "5.10",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः । लिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥",
+  "iast": "brahmaṇyādhāya karmāṇi saṅgaṃ tyaktvā karoti yaḥ | lipyate na sa pāpena padmapatramivāmbhasā ||",
+  "meaning_en": "One who acts while offering every action to Brahman and letting go of attachment is not touched by wrong, just as a lotus leaf is not wetted by water.",
+  "themes": [
+   "detachment",
+   "karma"
+  ],
+  "areas": [
+   "spirituality",
+   "career"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.6.5",
+  "book": "bhagavad_gita",
+  "ref": "6.5",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् । आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥",
+  "iast": "uddharedātmanātmānaṃ nātmānamavasādayet | ātmaiva hyātmano bandhurātmaiva ripurātmanaḥ ||",
+  "meaning_en": "Lift yourself up by your own effort and do not let yourself sink. You alone are your own friend, and you alone can be your own enemy.",
+  "themes": [
+   "self_reliance",
+   "courage"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.6.6",
+  "book": "bhagavad_gita",
+  "ref": "6.6",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना जितः । अनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत् ॥",
+  "iast": "bandhurātmātmanastasya yenātmaivātmanā jitaḥ | anātmanastu śatrutve vartetātmaiva śatruvat ||",
+  "meaning_en": "For one who has mastered oneself, the self is a friend; for one who has not, that same self behaves like an enemy.",
+  "themes": [
+   "self_control",
+   "self_reliance"
+  ],
+  "areas": [
+   "self",
+   "wellbeing"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.6.16",
+  "book": "bhagavad_gita",
+  "ref": "6.16",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः । न चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन ॥",
+  "iast": "nātyaśnatastu yogo'sti na caikāntamanaśnataḥ | na cātisvapnaśīlasya jāgrato naiva cārjuna ||",
+  "meaning_en": "Yoga is not for one who eats too much or for one who does not eat at all, nor for one who sleeps too much or too little, Arjuna.",
+  "themes": [
+   "balance",
+   "discipline"
+  ],
+  "areas": [
+   "wellbeing"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.6.17",
+  "book": "bhagavad_gita",
+  "ref": "6.17",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु । युक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥",
+  "iast": "yuktāhāravihārasya yuktaceṣṭasya karmasu | yuktasvapnāvabodhasya yogo bhavati duḥkhahā ||",
+  "meaning_en": "For one who is balanced in food and rest, balanced in effort at work, and balanced in sleep and waking, yoga takes sorrow away.",
+  "themes": [
+   "balance",
+   "discipline"
+  ],
+  "areas": [
+   "wellbeing",
+   "career"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.6.35",
+  "book": "bhagavad_gita",
+  "ref": "6.35",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "असंशयं महाबाहो मनो दुर्निग्रहं चलम् । अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥",
+  "iast": "asaṃśayaṃ mahābāho mano durnigrahaṃ calam | abhyāsena tu kaunteya vairāgyeṇa ca gṛhyate ||",
+  "meaning_en": "No doubt the mind is restless and hard to hold, mighty-armed one. Yet it is brought under control through steady practice and detachment.",
+  "themes": [
+   "discipline",
+   "focus"
+  ],
+  "areas": [
+   "education",
+   "wellbeing"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": "Witness ends the first line with anusvara (calaṃ); critical edition calam. Spelling only. Speaker label in the witness removed."
+ },
+ {
+  "id": "gita.9.22",
+  "book": "bhagavad_gita",
+  "ref": "9.22",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते । तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ॥",
+  "iast": "ananyāścintayanto māṃ ye janāḥ paryupāsate | teṣāṃ nityābhiyuktānāṃ yogakṣemaṃ vahāmyaham ||",
+  "meaning_en": "Krishna says: those who worship me with undivided minds, always devoted, I provide what they lack and protect what they have.",
+  "themes": [
+   "devotion",
+   "trust"
+  ],
+  "areas": [
+   "spirituality"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.12.15",
+  "book": "bhagavad_gita",
+  "ref": "12.15",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः । हर्षामर्षभयोद्वेगैर्मुक्तो यः स च मे प्रियः ॥",
+  "iast": "yasmānnodvijate loko lokānnodvijate ca yaḥ | harṣāmarṣabhayodvegairmukto yaḥ sa ca me priyaḥ ||",
+  "meaning_en": "One who causes the world no distress, and whom the world does not distress, who is free of excitement, resentment, fear and anxiety, is dear to me.",
+  "themes": [
+   "calm",
+   "kindness"
+  ],
+  "areas": [
+   "relationships",
+   "wellbeing"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.18.47",
+  "book": "bhagavad_gita",
+  "ref": "18.47",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् । स्वभावनियतं कर्म कुर्वन्नाप्नोति किल्बिषम् ॥",
+  "iast": "śreyānsvadharmo viguṇaḥ paradharmātsvanuṣṭhitāt | svabhāvaniyataṃ karma kurvannāpnoti kilbiṣam ||",
+  "meaning_en": "Better one's own duty done imperfectly than another's duty done well. Doing the work that suits one's own nature, one takes on no fault.",
+  "themes": [
+   "duty",
+   "self_knowledge"
+  ],
+  "areas": [
+   "career",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "gita.18.66",
+  "book": "bhagavad_gita",
+  "ref": "18.66",
+  "speaker": "Krishna to Arjuna",
+  "devanagari": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज । अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥",
+  "iast": "sarvadharmānparityajya māmekaṃ śaraṇaṃ vraja | ahaṃ tvā sarvapāpebhyo mokṣayiṣyāmi mā śucaḥ ||",
+  "meaning_en": "Setting aside all other duties, take refuge in me alone. I will free you from every wrong; do not grieve.",
+  "themes": [
+   "devotion",
+   "trust"
+  ],
+  "areas": [
+   "spirituality"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Bhagavadgita, BORI critical edition text (Tokunaga et al., rev. John Smith), GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/blob/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm"
+   },
+   {
+    "role": "witness",
+    "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "valmiki.3.35.2",
+  "book": "valmiki_ramayana",
+  "ref": "3.35.2",
+  "ref_vulgate": "3.37.2",
+  "speaker": "Maricha to Ravana",
+  "devanagari": "सुलभाः पुरुषा राजन्सततं प्रियवादिनः । अप्रियस्य च पथ्यस्य वक्ता श्रोता च दुर्लभः ॥",
+  "iast": "sulabhāḥ puruṣā rājansatataṃ priyavādinaḥ | apriyasya ca pathyasya vaktā śrotā ca durlabhaḥ ||",
+  "meaning_en": "O king, people who always say pleasant things are easy to find. But one who speaks what is unwelcome yet good for you, and one who listens to it, are rare.",
+  "themes": [
+   "honesty",
+   "counsel"
+  ],
+  "areas": [
+   "relationships",
+   "career"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": "Reading variant: the IIT Kanpur vulgate reads 'tu' where the critical edition reads 'ca'; same meaning. The same couplet with 'tu' also stands in the critical edition at 6.10.16."
+ },
+ {
+  "id": "valmiki.2.18.33",
+  "book": "valmiki_ramayana",
+  "ref": "2.18.33",
+  "ref_vulgate": "2.21.40",
+  "speaker": "Rama to Lakshmana",
+  "devanagari": "धर्मो हि परमो लोके धर्मे सत्यं प्रतिष्ठितम् । धर्मसंश्रितमेतच्च पितुर्वचनमुत्तमम् ॥",
+  "iast": "dharmo hi paramo loke dharme satyaṃ pratiṣṭhitam | dharmasaṃśritametacca piturvacanamuttamam ||",
+  "meaning_en": "In this world nothing is higher than dharma, and truth itself is founded on dharma. Our father's command rests on dharma, and it is the highest.",
+  "themes": [
+   "dharma",
+   "truth"
+  ],
+  "areas": [
+   "family",
+   "spirituality"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "valmiki.2.101.30",
+  "book": "valmiki_ramayana",
+  "ref": "2.101.30",
+  "ref_vulgate": "2.109.31",
+  "speaker": "Rama",
+  "devanagari": "सत्यं च धर्मं च पराक्रमं च भूतानुकम्पां प्रियवादितां च । द्विजातिदेवातिथिपूजनं च पन्थानमाहुस्त्रिदिवस्य सन्तः ॥",
+  "iast": "satyaṃ ca dharmaṃ ca parākramaṃ ca bhūtānukampāṃ priyavāditāṃ ca | dvijātidevātithipūjanaṃ ca panthānamāhustridivasya santaḥ ||",
+  "meaning_en": "Truth, dharma, courage, compassion for all beings, kind speech, and honouring the twice-born, the gods and guests: the good call this the path to heaven.",
+  "themes": [
+   "truth",
+   "kindness"
+  ],
+  "areas": [
+   "spirituality",
+   "relationships"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": "Witness has a typo (atidhi for atithi); critical edition followed."
+ },
+ {
+  "id": "valmiki.2.56.12",
+  "book": "valmiki_ramayana",
+  "ref": "2.56.12",
+  "ref_vulgate": "2.62.15",
+  "speaker": "Kausalya",
+  "devanagari": "शोको नाशयते धैर्यं शोको नाशयते श्रुतम् । शोको नाशयते सर्वं नास्ति शोकसमो रिपुः ॥",
+  "iast": "śoko nāśayate dhairyaṃ śoko nāśayate śrutam | śoko nāśayate sarvaṃ nāsti śokasamo ripuḥ ||",
+  "meaning_en": "Grief wears away courage, grief wears away learning, grief wears away everything. There is no enemy like grief.",
+  "themes": [
+   "grief",
+   "resilience"
+  ],
+  "areas": [
+   "wellbeing"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "valmiki.2.16.48",
+  "book": "valmiki_ramayana",
+  "ref": "2.16.48",
+  "ref_vulgate": "2.19.22",
+  "speaker": "Rama",
+  "devanagari": "न ह्यतो धर्मचरणं किञ्चिदस्ति महत्तरम् । यथा पितरि शुश्रूषा तस्य वा वचनक्रिया ॥",
+  "iast": "na hyato dharmacaraṇaṃ kiñcidasti mahattaram | yathā pitari śuśrūṣā tasya vā vacanakriyā ||",
+  "meaning_en": "There is no greater practice of dharma than serving one's father and carrying out his word.",
+  "themes": [
+   "family",
+   "duty"
+  ],
+  "areas": [
+   "family"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "valmiki.2.57.4",
+  "book": "valmiki_ramayana",
+  "ref": "2.57.4",
+  "ref_vulgate": "2.63.6",
+  "speaker": "Dasharatha",
+  "devanagari": "यदाचरति कल्याणि शुभं वा यदि वाशुभम् । तदेव लभते भद्रे कर्ता कर्मजमात्मनः ॥",
+  "iast": "yadācarati kalyāṇi śubhaṃ vā yadi vāśubham | tadeva labhate bhadre kartā karmajamātmanaḥ ||",
+  "meaning_en": "Whatever a person does, gracious lady, good or bad, the doer receives the very fruit that grows from their own action.",
+  "themes": [
+   "karma",
+   "responsibility"
+  ],
+  "areas": [
+   "self",
+   "spirituality"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "valmiki.1.1.16",
+  "book": "valmiki_ramayana",
+  "ref": "1.1.16",
+  "ref_vulgate": "1.1.17",
+  "speaker": "Narada, of Rama",
+  "devanagari": "स च सर्वगुणोपेतः कौसल्यानन्दवर्धनः । समुद्र इव गाम्भीर्ये धैर्येण हिमवानिव ॥",
+  "iast": "sa ca sarvaguṇopetaḥ kausalyānandavardhanaḥ | samudra iva gāmbhīrye dhairyeṇa himavāniva ||",
+  "meaning_en": "Endowed with every good quality and the delight of his mother Kausalya, he has the depth of the ocean and the steadiness of the Himalaya.",
+  "themes": [
+   "character",
+   "steadiness"
+  ],
+  "areas": [
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": "Witness writes a colon for visarga. Spelling only."
+ },
+ {
+  "id": "valmiki.1.57.18",
+  "book": "valmiki_ramayana",
+  "ref": "1.57.18",
+  "ref_vulgate": "1.58.19",
+  "speaker": "Trishanku to Vishvamitra",
+  "devanagari": "अनृतं नोक्तपूर्वं मे न च वक्ष्ये कदाचन । कृच्छ्रेष्वपि गतः सौम्य क्षत्रधर्मेण ते शपे ॥",
+  "iast": "anṛtaṃ noktapūrvaṃ me na ca vakṣye kadācana | kṛcchreṣvapi gataḥ saumya kṣatradharmeṇa te śape ||",
+  "meaning_en": "I have never spoken a lie, and I never will, even in hard times, gentle one. I give you my word on my duty as a kshatriya.",
+  "themes": [
+   "truth",
+   "integrity"
+  ],
+  "areas": [
+   "self",
+   "career"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": "Visarga sandhi written differently in the witness. Spelling only."
+ },
+ {
+  "id": "valmiki.1.1.2",
+  "book": "valmiki_ramayana",
+  "ref": "1.1.2",
+  "ref_vulgate": "1.1.2",
+  "speaker": "Valmiki to Narada",
+  "devanagari": "को न्वस्मिन्साम्प्रतं लोके गुणवान्कश्च वीर्यवान् । धर्मज्ञश्च कृतज्ञश्च सत्यवाक्यो दृढव्रतः ॥",
+  "iast": "ko nvasminsāmprataṃ loke guṇavānkaśca vīryavān | dharmajñaśca kṛtajñaśca satyavākyo dṛḍhavrataḥ ||",
+  "meaning_en": "Who in this world today is truly virtuous and strong, knows dharma, is grateful, truthful in speech and firm in his vows?",
+  "themes": [
+   "character",
+   "virtue"
+  ],
+  "areas": [
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": "Witness writes a colon for visarga. Spelling only."
+ },
+ {
+  "id": "valmiki.2.101.4",
+  "book": "valmiki_ramayana",
+  "ref": "2.101.4",
+  "ref_vulgate": "2.109.4",
+  "speaker": "Rama to Jabali",
+  "devanagari": "कुलीनमकुलीनं वा वीरं पुरुषमानिनम् । चारित्रमेव व्याख्याति शुचिं वा यदि वाशुचिम् ॥",
+  "iast": "kulīnamakulīnaṃ vā vīraṃ puruṣamāninam | cāritrameva vyākhyāti śuciṃ vā yadi vāśucim ||",
+  "meaning_en": "Whether one is of noble birth or not, truly brave or only proud of it, pure or impure: it is conduct alone that shows it.",
+  "themes": [
+   "character",
+   "conduct"
+  ],
+  "areas": [
+   "self",
+   "relationships"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "valmiki.2.101.12",
+  "book": "valmiki_ramayana",
+  "ref": "2.101.12",
+  "ref_vulgate": "2.109.12",
+  "speaker": "Rama to Jabali",
+  "devanagari": "उद्विजन्ते यथा सर्पान्नरादनृतवादिनः । धर्मः सत्यं परो लोके मूलं स्वर्गस्य चोच्यते ॥",
+  "iast": "udvijante yathā sarpānnarādanṛtavādinaḥ | dharmaḥ satyaṃ paro loke mūlaṃ svargasya cocyate ||",
+  "meaning_en": "People shrink from one who tells lies as they would from a snake. Truth is the highest dharma in the world and is called the root of heaven.",
+  "themes": [
+   "truth",
+   "honesty"
+  ],
+  "areas": [
+   "relationships",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": "Visarga sandhi written differently in the witness. Spelling only."
+ },
+ {
+  "id": "valmiki.4.7.10",
+  "book": "valmiki_ramayana",
+  "ref": "4.7.10",
+  "ref_vulgate": "4.7.10",
+  "speaker": "Sugriva to Rama",
+  "devanagari": "बालिशस्तु नरो नित्यं वैक्लव्यं योऽनुवर्तते । स मज्जत्यवशः शोके भाराक्रान्तेव नौर्जले ॥",
+  "iast": "bāliśastu naro nityaṃ vaiklavyaṃ yo'nuvartate | sa majjatyavaśaḥ śoke bhārākrānteva naurjale ||",
+  "meaning_en": "A foolish person who keeps giving in to despair sinks helplessly in grief, like an overloaded boat in water.",
+  "themes": [
+   "resilience",
+   "grief"
+  ],
+  "areas": [
+   "wellbeing"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": "Witness spells vaiklabya and uses sibilant sandhi; critical edition vaiklavya. Spelling only."
+ },
+ {
+  "id": "valmiki.2.16.19",
+  "book": "valmiki_ramayana",
+  "ref": "2.16.19",
+  "ref_vulgate": "2.18.30",
+  "speaker": "Rama to Kaikeyi",
+  "devanagari": "तद्ब्रूहि वचनं देवि राज्ञो यदभिकाङ्क्षितम् । करिष्ये प्रतिजाने च रामो द्विर्नाभिभाषते ॥",
+  "iast": "tadbrūhi vacanaṃ devi rājño yadabhikāṅkṣitam | kariṣye pratijāne ca rāmo dvirnābhibhāṣate ||",
+  "meaning_en": "So tell me, queen, what the king wishes. I promise I will do it; Rama does not speak twice.",
+  "themes": [
+   "promise",
+   "integrity"
+  ],
+  "areas": [
+   "family",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "valmiki.2.24.2",
+  "book": "valmiki_ramayana",
+  "ref": "2.24.2",
+  "ref_vulgate": "2.27.3",
+  "speaker": "Sita to Rama",
+  "devanagari": "आर्यपुत्र पिता माता भ्राता पुत्रस्तथा स्नुषा । स्वानि पुण्यानि भुञ्जानाः स्वं स्वं भाग्यमुपासते ॥",
+  "iast": "āryaputra pitā mātā bhrātā putrastathā snuṣā | svāni puṇyāni bhuñjānāḥ svaṃ svaṃ bhāgyamupāsate ||",
+  "meaning_en": "Noble son, a father, mother, brother, son or daughter-in-law each enjoys the fruit of their own good deeds and meets their own share of fortune.",
+  "themes": [
+   "karma",
+   "responsibility"
+  ],
+  "areas": [
+   "family",
+   "spirituality"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "valmiki.2.101.14",
+  "book": "valmiki_ramayana",
+  "ref": "2.101.14",
+  "ref_vulgate": "2.109.14",
+  "speaker": "Rama to Jabali",
+  "devanagari": "दत्तमिष्टं हुतं चैव तप्तानि च तपांसि च । वेदाः सत्यप्रतिष्ठानास्तस्मात्सत्यपरो भवेत् ॥",
+  "iast": "dattamiṣṭaṃ hutaṃ caiva taptāni ca tapāṃsi ca | vedāḥ satyapratiṣṭhānāstasmātsatyaparo bhavet ||",
+  "meaning_en": "Gifts, sacrifices, offerings into the fire, austerities practised, and the Vedas themselves all rest on truth. So one should hold to truth.",
+  "themes": [
+   "truth",
+   "integrity"
+  ],
+  "areas": [
+   "spirituality",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": "Visarga sandhi written differently in the witness. Spelling only."
+ },
+ {
+  "id": "valmiki.1.1.12",
+  "book": "valmiki_ramayana",
+  "ref": "1.1.12",
+  "ref_vulgate": "1.1.12",
+  "speaker": "Narada, of Rama",
+  "devanagari": "धर्मज्ञः सत्यसन्धश्च प्रजानां च हिते रतः । यशस्वी ज्ञानसम्पन्नः शुचिर्वश्यः समाधिमान् ॥",
+  "iast": "dharmajñaḥ satyasandhaśca prajānāṃ ca hite rataḥ | yaśasvī jñānasampannaḥ śucirvaśyaḥ samādhimān ||",
+  "meaning_en": "He knows dharma and keeps his word, devoted to the good of the people; he is renowned, full of knowledge, pure, disciplined and focused in mind.",
+  "themes": [
+   "character",
+   "leadership"
+  ],
+  "areas": [
+   "self",
+   "career"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": "Visarga sandhi written differently in the witness. Spelling only."
+ },
+ {
+  "id": "valmiki.2.101.3",
+  "book": "valmiki_ramayana",
+  "ref": "2.101.3",
+  "ref_vulgate": "2.109.3",
+  "speaker": "Rama to Jabali",
+  "devanagari": "निर्मर्यादस्तु पुरुषः पापाचारसमन्वितः । मानं न लभते सत्सु भिन्नचारित्रदर्शनः ॥",
+  "iast": "nirmaryādastu puruṣaḥ pāpācārasamanvitaḥ | mānaṃ na labhate satsu bhinnacāritradarśanaḥ ||",
+  "meaning_en": "A person who keeps no limits, given to wrong deeds and whose conduct breaks from good character, wins no respect among the good.",
+  "themes": [
+   "conduct",
+   "character"
+  ],
+  "areas": [
+   "relationships",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "valmiki.2.101.11",
+  "book": "valmiki_ramayana",
+  "ref": "2.101.11",
+  "ref_vulgate": "2.109.11",
+  "speaker": "Rama to Jabali",
+  "devanagari": "ऋषयश्चैव देवाश्च सत्यमेव हि मेनिरे । सत्यवादी हि लोकेऽस्मिन् परमं गच्छति क्षयम् ॥",
+  "iast": "ṛṣayaścaiva devāśca satyameva hi menire | satyavādī hi loke'smin paramaṃ gacchati kṣayam ||",
+  "meaning_en": "The sages and the gods have held truth alone to be supreme. A truthful person in this world reaches the highest state.",
+  "themes": [
+   "truth",
+   "spiritual_growth"
+  ],
+  "areas": [
+   "spirituality",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "valmiki.2.101.28",
+  "book": "valmiki_ramayana",
+  "ref": "2.101.28",
+  "ref_vulgate": "2.109.28",
+  "speaker": "Rama to Jabali",
+  "devanagari": "कर्मभूमिमिमां प्राप्य कर्तव्यं कर्म यच्छुभम् । अग्निर्वायुश्च सोमश्च कर्मणां फलभागिनः ॥",
+  "iast": "karmabhūmimimāṃ prāpya kartavyaṃ karma yacchubham | agnirvāyuśca somaśca karmaṇāṃ phalabhāginaḥ ||",
+  "meaning_en": "Having come to this land of action, one should do the work that is good. Agni, Vayu and Soma too share in the fruits of their deeds.",
+  "themes": [
+   "karma",
+   "effort"
+  ],
+  "areas": [
+   "career",
+   "spirituality"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": "Witness drops a syllable (karmabhūmimāṃ for karmabhūmimimāṃ); critical edition followed."
+ },
+ {
+  "id": "valmiki.4.7.5",
+  "book": "valmiki_ramayana",
+  "ref": "4.7.5",
+  "ref_vulgate": "4.7.5",
+  "speaker": "Sugriva to Rama",
+  "devanagari": "अलं वैक्लव्यमालम्ब्य धैर्यमात्मगतं स्मर । त्वद्विधानां न सदृशमीदृशं बुद्धिलाघवम् ॥",
+  "iast": "alaṃ vaiklavyamālambya dhairyamātmagataṃ smara | tvadvidhānāṃ na sadṛśamīdṛśaṃ buddhilāghavam ||",
+  "meaning_en": "Enough of giving in to despair; remember the courage that is your own. Such lightness of mind does not suit someone like you.",
+  "themes": [
+   "courage",
+   "resilience"
+  ],
+  "areas": [
+   "wellbeing",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": "Witness spells vaiklabya; critical edition vaiklavya. Spelling only."
+ },
+ {
+  "id": "valmiki.4.7.8",
+  "book": "valmiki_ramayana",
+  "ref": "4.7.8",
+  "ref_vulgate": "4.7.8",
+  "speaker": "Sugriva to Rama",
+  "devanagari": "बाष्पमापतितं धैर्यान्निग्रहीतुं त्वमर्हसि । मर्यादां सत्त्वयुक्तानां धृतिं नोत्स्रष्टुमर्हसि ॥",
+  "iast": "bāṣpamāpatitaṃ dhairyānnigrahītuṃ tvamarhasi | maryādāṃ sattvayuktānāṃ dhṛtiṃ notsraṣṭumarhasi ||",
+  "meaning_en": "With courage, hold back the tears that have come. You should not give up the steadiness that marks people of strength.",
+  "themes": [
+   "courage",
+   "steadiness"
+  ],
+  "areas": [
+   "wellbeing",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "valmiki.4.7.9",
+  "book": "valmiki_ramayana",
+  "ref": "4.7.9",
+  "ref_vulgate": "4.7.9",
+  "speaker": "Sugriva to Rama",
+  "devanagari": "व्यसने वार्थकृच्छ्रे वा भये वा जीवितान्तगे । विमृशन्वै स्वया बुद्ध्या धृतिमान्नावसीदति ॥",
+  "iast": "vyasane vārthakṛcchre vā bhaye vā jīvitāntage | vimṛśanvai svayā buddhyā dhṛtimānnāvasīdati ||",
+  "meaning_en": "In misfortune, in money troubles, in fear, or even when life itself is at stake, a steady person who reflects with their own understanding does not lose heart.",
+  "themes": [
+   "resilience",
+   "steadiness"
+  ],
+  "areas": [
+   "wellbeing",
+   "money"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": "Reading variant: the vulgate reads jīvitāntake, the critical edition jīvitāntage; same meaning."
+ },
+ {
+  "id": "valmiki.4.7.12",
+  "book": "valmiki_ramayana",
+  "ref": "4.7.12",
+  "ref_vulgate": "4.7.12",
+  "speaker": "Sugriva to Rama",
+  "devanagari": "ये शोकमनुवर्तन्ते न तेषां विद्यते सुखम् । तेजश्च क्षीयते तेषां न त्वं शोचितुमर्हसि ॥",
+  "iast": "ye śokamanuvartante na teṣāṃ vidyate sukham | tejaśca kṣīyate teṣāṃ na tvaṃ śocitumarhasi ||",
+  "meaning_en": "Those who keep following their grief find no happiness, and their vigour fades. You should not grieve.",
+  "themes": [
+   "grief",
+   "resilience"
+  ],
+  "areas": [
+   "wellbeing"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "valmiki.2.18.34",
+  "book": "valmiki_ramayana",
+  "ref": "2.18.34",
+  "ref_vulgate": "2.21.41",
+  "speaker": "Rama to Lakshmana",
+  "devanagari": "संश्रुत्य च पितुर्वाक्यं मातुर्वा ब्राह्मणस्य वा । न कर्तव्यं वृथा वीर धर्ममाश्रित्य तिष्ठता ॥",
+  "iast": "saṃśrutya ca piturvākyaṃ māturvā brāhmaṇasya vā | na kartavyaṃ vṛthā vīra dharmamāśritya tiṣṭhatā ||",
+  "meaning_en": "Having promised to carry out the word of a father, a mother or a brahmin, one who stands by dharma should not let that promise go to waste, hero.",
+  "themes": [
+   "promise",
+   "family"
+  ],
+  "areas": [
+   "family",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ },
+ {
+  "id": "valmiki.2.18.31",
+  "book": "valmiki_ramayana",
+  "ref": "2.18.31",
+  "ref_vulgate": "2.21.36",
+  "speaker": "Rama to Kausalya",
+  "devanagari": "तदेतत्तु मया कार्यं क्रियते भुवि नान्यथा । पितुर्हि वचनं कुर्वन्न कश्चिन्नाम हीयते ॥",
+  "iast": "tadetattu mayā kāryaṃ kriyate bhuvi nānyathā | piturhi vacanaṃ kurvanna kaścinnāma hīyate ||",
+  "meaning_en": "So this is what I must do; it is done this way in the world and not otherwise. No one who carries out a father's word ever falls short.",
+  "themes": [
+   "duty",
+   "family"
+  ],
+  "areas": [
+   "family"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   }
+  ],
+  "checked": true,
+  "notes": ""
+ }
+]

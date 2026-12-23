@@ -8,6 +8,7 @@ Step 3: panchang and transits (Sade Sati, dhaiya).
 Step 4: yogas, doshas and Ashtakoota matching.
 Step 5: facts and the rules library.
 Step 6: AI layer (Claude) with a grounding checker and template fallback.
+Step 8: launch verse library (50 verses).
 """
 
 from .chart import BirthInput, compute_birth_chart, compute_positions_at
@@ -16,6 +17,7 @@ from .ai import ask
 from .facts import all_facts
 from .milan import ashtakoota
 from .rules import load_rules, match
+from .verses import for_areas, load_verses
 from .panchang import compute_panchang
 from .yogas import find_yogas, kaal_sarp, manglik
 from .settings import ENGINE_VERSION, SETTINGS
@@ -31,6 +33,8 @@ __all__ = [
     "ask",
     "load_rules",
     "match",
+    "load_verses",
+    "for_areas",
     "find_yogas",
     "manglik",
     "kaal_sarp",

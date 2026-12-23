@@ -1,6 +1,6 @@
 [project]
 name = "patri-engine"
-version = "0.6.0"
+version = "0.7.0"
 description = "Patri Vedic astrology calculation engine (positions, Lahiri ayanamsa, true node, lagna)"
 requires-python = ">=3.11"
 dependencies = [
@@ -11,7 +11,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest==9.2.0", "anthropic==2.25.0"]
+dev = ["pytest==9.2.0", "anthropic==2.25.0", "indic_transliteration==2.7.4"]
 # Swiss Ephemeris is used ONLY by scripts/make_reference.py to build the
 # reference test set. It is never imported by patri_engine and never shipped
 # or served (AGPL).

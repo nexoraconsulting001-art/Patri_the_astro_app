@@ -1,0 +1,438 @@
+{
+ "gita.2.14": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "gita.2.38": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ },
+ "gita.2.40": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "gita.2.47": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 1
+ },
+ "gita.2.48": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 4
+ },
+ "gita.2.50": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 4
+ },
+ "gita.2.56": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ },
+ "gita.2.62": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "gita.2.63": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "gita.2.70": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "gita.2.71": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "gita.3.8": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "",
+    "d"
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 4
+ },
+ "gita.3.19": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "gita.3.21": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 1
+ },
+ "gita.4.38": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ },
+ "gita.5.10": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ },
+ "gita.6.5": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 1
+ },
+ "gita.6.6": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ },
+ "gita.6.16": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 4
+ },
+ "gita.6.17": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "gita.6.35": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "m",
+    "M"
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ },
+ "gita.9.22": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "gita.12.15": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "gita.18.47": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 1
+ },
+ "gita.18.66": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "valmiki.3.35.2": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "ca",
+    "tu"
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ },
+ "valmiki.2.18.33": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ },
+ "valmiki.2.101.30": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "t",
+    "d"
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 4
+ },
+ "valmiki.2.56.12": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 5
+ },
+ "valmiki.2.16.48": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 4
+ },
+ "valmiki.2.57.4": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "valmiki.1.1.16": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "ḥ",
+    ""
+   ],
+   [
+    "ḥ",
+    ""
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "valmiki.1.57.18": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "ḥ",
+    "s"
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ },
+ "valmiki.1.1.2": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "ḥ",
+    ""
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 4
+ },
+ "valmiki.2.101.4": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 5
+ },
+ "valmiki.2.101.12": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "ḥ",
+    "s"
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "valmiki.4.7.10": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "v",
+    "b"
+   ],
+   [
+    "ḥ",
+    "ś"
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ },
+ "valmiki.2.16.19": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ },
+ "valmiki.2.24.2": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 5
+ },
+ "valmiki.2.101.14": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "ḥ",
+    "s"
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ },
+ "valmiki.1.1.12": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "ḥ",
+    "s"
+   ],
+   [
+    "ḥ",
+    "ś"
+   ],
+   [
+    "ḥ",
+    "s"
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "valmiki.2.101.3": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "valmiki.2.101.11": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ },
+ "valmiki.2.101.28": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "mi",
+    ""
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 4
+ },
+ "valmiki.4.7.5": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "v",
+    "b"
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "valmiki.4.7.8": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 1
+ },
+ "valmiki.4.7.9": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [
+   [
+    "g",
+    "k"
+   ]
+  ],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "valmiki.4.7.12": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 2
+ },
+ "valmiki.2.18.34": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 4
+ },
+ "valmiki.2.18.31": {
+  "matches_critical_edition": true,
+  "critical_edition_diffs": [],
+  "witness_diffs": [],
+  "iast_matches_devanagari": true,
+  "meaning_longest_shared_words": 3
+ }
+}

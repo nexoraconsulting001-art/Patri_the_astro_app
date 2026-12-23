@@ -1,0 +1,86 @@
+"""The launch verse library: 25 Bhagavad Gita + 25 Valmiki Ramayana verses.
+
+Sanskrit is the critical-edition text, compared letter by letter with a second,
+independent edition by scripts/check_verses.py (report in tests/reference/).
+Meanings are our own English, written from the Sanskrit and compared with
+published translations for accuracy; no wording is taken from them.
+"""
+
+from __future__ import annotations
+
+import json
+from dataclasses import dataclass
+from functools import lru_cache
+from pathlib import Path
+
+from .rules import BANNED, LIFE_AREAS
+
+VERSES_PATH = Path(__file__).resolve().parent / "data" / "verses.json"
+BOOKS = {"bhagavad_gita", "valmiki_ramayana"}
+
+
+@dataclass(frozen=True)
+class Verse:
+    id: str
+    book: str
+    ref: str
+    ref_vulgate: str | None
+    speaker: str | None
+    devanagari: str
+    iast: str
+    meaning_en: str
+    themes: tuple[str, ...]
+    areas: tuple[str, ...]
+    sources: tuple[dict, ...]
+    checked: bool
+    notes: str
+
+    @property
+    def citation(self) -> str:
+        if self.book == "bhagavad_gita":
+            return f"Bhagavad Gita {self.ref}"
+        alt = f" (vulgate {self.ref_vulgate})" if self.ref_vulgate and self.ref_vulgate != self.ref else ""
+        return f"Valmiki Ramayana {self.ref}{alt}"
+
+
+class VerseError(ValueError):
+    pass
+
+
+def validate(raw: list[dict]) -> list[Verse]:
+    seen: set[str] = set()
+    out = []
+    for r in raw:
+        vid = r.get("id", "?")
+        if vid in seen:
+            raise VerseError(f"duplicate id {vid}")
+        seen.add(vid)
+        if r.get("book") not in BOOKS:
+            raise VerseError(f"{vid}: unknown book")
+        for f in ("ref", "devanagari", "iast", "meaning_en"):
+            if not r.get(f):
+                raise VerseError(f"{vid}: missing {f}")
+        if not set(r.get("areas", [])) <= LIFE_AREAS or not r.get("areas"):
+            raise VerseError(f"{vid}: bad areas")
+        if BANNED.search(r["meaning_en"]):
+            raise VerseError(f"{vid}: banned wording in meaning")
+        if not any(s.get("role") == "primary" for s in r.get("sources", [])) or \
+           not any(s.get("role") == "witness" for s in r.get("sources", [])):
+            raise VerseError(f"{vid}: needs a primary and a witness source")
+        out.append(Verse(vid, r["book"], r["ref"], r.get("ref_vulgate"), r.get("speaker"), r["devanagari"],
+                         r["iast"], r["meaning_en"], tuple(r.get("themes", [])), tuple(r["areas"]),
+                         tuple(r["sources"]), bool(r.get("checked")), r.get("notes", "")))
+    return out
+
+
+@lru_cache(maxsize=1)
+def load_verses() -> tuple[Verse, ...]:
+    return tuple(validate(json.loads(VERSES_PATH.read_text(encoding="utf-8"))))
+
+
+def for_areas(areas, book: str | None = None, checked_only: bool = True) -> list[Verse]:
+    """Verses touching any of the given life areas, most matching areas first."""
+    want = set(areas)
+    hits = [v for v in load_verses() if (not checked_only or v.checked) and (book is None or v.book == book)
+            and want & set(v.areas)]
+    return sorted(hits, key=lambda v: (-len(want & set(v.areas)), v.id))
