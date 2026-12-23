@@ -17,20 +17,29 @@ def test_fifty_verses_split_evenly():
     assert sum(v.book == "valmiki_ramayana" for v in vs) == 25
 
 
-def test_every_checked_verse_matches_the_critical_edition():
+def test_checked_means_three_editions_and_three_translations():
     for v in load_verses():
         r = REPORT[v.id]
-        assert v.checked
         assert r["matches_critical_edition"], v.id
         assert r["iast_matches_devanagari"], v.id
-        # Any difference from the second edition must be explained in the notes.
-        if r["witness_diffs"]:
+        enough = r["editions_compared"] >= 3 and len(r["translations_compared"]) >= 3
+        assert v.checked == enough, v.id
+        # Any difference from another edition must be explained in the notes.
+        if r["witness_diffs"] or r["third_edition_diffs"]:
             assert v.notes, v.id
+        if not v.checked:
+            assert "NOT CHECKED" in v.notes
+
+
+def test_unchecked_verses_are_never_served():
+    assert all(v.checked for v in for_areas(["self", "career", "family", "wellbeing", "spirituality",
+                                              "relationships", "money", "education"]))
 
 
 def test_meanings_are_our_own_words():
     # Longest run of words shared with the reference translation stays short.
-    assert max(r["meaning_longest_shared_words"] for r in REPORT.values()) <= 5
+    for r in REPORT.values():
+        assert max([r["meaning_longest_shared_words"], *r["meaning_longest_shared_words_by_translation"].values()]) <= 5
 
 
 def test_iast_is_generated_from_devanagari():
@@ -44,7 +53,7 @@ def test_validator_refuses_unsafe_or_unsourced():
     with pytest.raises(VerseError):
         validate([{**raw, "meaning_en": "This will definitely bring wealth."}])
     with pytest.raises(VerseError):
-        validate([{**raw, "sources": raw["sources"][:1]}])
+        validate([{**raw, "sources": raw["sources"][:2]}])
     with pytest.raises(VerseError):
         validate([raw, raw])
 

@@ -3,6 +3,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.14",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 2,
+   "Swami Gambirananda": 2,
+   "Swami Sivananda": 3,
+   "Dr. S. Sankaranarayan": 2,
+   "Shri Purohit Swami": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -10,13 +28,49 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.38",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 2,
+   "Swami Gambirananda": 2,
+   "Swami Sivananda": 2,
+   "Dr. S. Sankaranarayan": 2,
+   "Shri Purohit Swami": 1
+  },
   "iast_matches_devanagari": true,
-  "meaning_longest_shared_words": 3
+  "meaning_longest_shared_words": 2
  },
  "gita.2.40": {
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.40",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 5,
+   "Swami Gambirananda": 5,
+   "Swami Sivananda": 5,
+   "Dr. S. Sankaranarayan": 5,
+   "Shri Purohit Swami": 4
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -24,6 +78,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.47",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 2,
+   "Swami Gambirananda": 3,
+   "Swami Sivananda": 5,
+   "Dr. S. Sankaranarayan": 1,
+   "Shri Purohit Swami": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 1
  },
@@ -31,6 +103,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.48",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 3,
+   "Swami Gambirananda": 4,
+   "Swami Sivananda": 4,
+   "Dr. S. Sankaranarayan": 4,
+   "Shri Purohit Swami": 3
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 4
  },
@@ -38,6 +128,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.50",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 2,
+   "Swami Gambirananda": 1,
+   "Swami Sivananda": 3,
+   "Dr. S. Sankaranarayan": 3,
+   "Shri Purohit Swami": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 4
  },
@@ -45,13 +153,49 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.56",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 4,
+   "Swami Gambirananda": 5,
+   "Swami Sivananda": 4,
+   "Dr. S. Sankaranarayan": 2,
+   "Shri Purohit Swami": 2
+  },
   "iast_matches_devanagari": true,
-  "meaning_longest_shared_words": 3
+  "meaning_longest_shared_words": 2
  },
  "gita.2.62": {
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.62",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 4,
+   "Swami Gambirananda": 3,
+   "Swami Sivananda": 3,
+   "Dr. S. Sankaranarayan": 3,
+   "Shri Purohit Swami": 4
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -59,6 +203,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.63",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 4,
+   "Swami Gambirananda": 4,
+   "Swami Sivananda": 2,
+   "Dr. S. Sankaranarayan": 4,
+   "Shri Purohit Swami": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -66,6 +228,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.70",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 4,
+   "Swami Gambirananda": 4,
+   "Swami Sivananda": 4,
+   "Dr. S. Sankaranarayan": 4,
+   "Shri Purohit Swami": 4
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -73,8 +253,26 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.71",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 1,
+   "Swami Gambirananda": 2,
+   "Swami Sivananda": 1,
+   "Dr. S. Sankaranarayan": 1,
+   "Shri Purohit Swami": 2
+  },
   "iast_matches_devanagari": true,
-  "meaning_longest_shared_words": 2
+  "meaning_longest_shared_words": 1
  },
  "gita.3.8": {
   "matches_critical_edition": true,
@@ -85,6 +283,24 @@
     "d"
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "3.8",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 2,
+   "Swami Gambirananda": 3,
+   "Swami Sivananda": 5,
+   "Dr. S. Sankaranarayan": 3,
+   "Shri Purohit Swami": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 4
  },
@@ -92,6 +308,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "3.19",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 3,
+   "Swami Gambirananda": 4,
+   "Swami Sivananda": 2,
+   "Dr. S. Sankaranarayan": 2,
+   "Shri Purohit Swami": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -99,6 +333,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "3.21",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 2,
+   "Swami Gambirananda": 2,
+   "Swami Sivananda": 2,
+   "Dr. S. Sankaranarayan": 2,
+   "Shri Purohit Swami": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 1
  },
@@ -106,6 +358,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "4.38",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 2,
+   "Swami Gambirananda": 2,
+   "Swami Sivananda": 5,
+   "Dr. S. Sankaranarayan": 4,
+   "Shri Purohit Swami": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 3
  },
@@ -113,6 +383,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "5.10",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 3,
+   "Swami Gambirananda": 3,
+   "Swami Sivananda": 3,
+   "Dr. S. Sankaranarayan": 3,
+   "Shri Purohit Swami": 1
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 3
  },
@@ -120,6 +408,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "6.5",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 1,
+   "Swami Gambirananda": 2,
+   "Swami Sivananda": 3,
+   "Dr. S. Sankaranarayan": 1,
+   "Shri Purohit Swami": 1
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 1
  },
@@ -127,6 +433,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "6.6",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 3,
+   "Swami Gambirananda": 5,
+   "Swami Sivananda": 3,
+   "Dr. S. Sankaranarayan": 3,
+   "Shri Purohit Swami": 5
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 3
  },
@@ -134,13 +458,49 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "6.16",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 2,
+   "Swami Gambirananda": 2,
+   "Swami Sivananda": 2,
+   "Dr. S. Sankaranarayan": 1,
+   "Shri Purohit Swami": 1
+  },
   "iast_matches_devanagari": true,
-  "meaning_longest_shared_words": 4
+  "meaning_longest_shared_words": 2
  },
  "gita.6.17": {
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "6.17",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 3,
+   "Swami Gambirananda": 2,
+   "Swami Sivananda": 3,
+   "Dr. S. Sankaranarayan": 3,
+   "Shri Purohit Swami": 4
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -153,6 +513,33 @@
     "M"
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "6.35",
+  "third_edition_diffs": [
+   [
+    "",
+    "śrībhagavānuvāca"
+   ],
+   [
+    "n",
+    "ṇ"
+   ]
+  ],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 4,
+   "Swami Gambirananda": 4,
+   "Swami Sivananda": 3,
+   "Dr. S. Sankaranarayan": 5,
+   "Shri Purohit Swami": 3
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 3
  },
@@ -160,6 +547,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "9.22",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 2,
+   "Swami Gambirananda": 4,
+   "Swami Sivananda": 3,
+   "Dr. S. Sankaranarayan": 2,
+   "Shri Purohit Swami": 1
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -167,6 +572,24 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "12.15",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 4,
+   "Swami Gambirananda": 4,
+   "Swami Sivananda": 4,
+   "Dr. S. Sankaranarayan": 4,
+   "Shri Purohit Swami": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -174,6 +597,29 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "18.47",
+  "third_edition_diffs": [
+   [
+    "ā",
+    "o"
+   ]
+  ],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 3,
+   "Swami Gambirananda": 4,
+   "Swami Sivananda": 3,
+   "Dr. S. Sankaranarayan": 3,
+   "Shri Purohit Swami": 3
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 1
  },
@@ -181,6 +627,29 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "18.66",
+  "third_edition_diffs": [
+   [
+    "",
+    "y"
+   ]
+  ],
+  "editions_compared": 3,
+  "translations_compared": [
+   "Dr. S. Sankaranarayan",
+   "Shri Purohit Swami",
+   "Swami Adidevananda",
+   "Swami Gambirananda",
+   "Swami Sivananda"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "Swami Adidevananda": 5,
+   "Swami Gambirananda": 5,
+   "Swami Sivananda": 5,
+   "Dr. S. Sankaranarayan": 2,
+   "Shri Purohit Swami": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -193,6 +662,16 @@
     "tu"
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "3.37.2",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 3
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 3
  },
@@ -200,6 +679,29 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.21.41",
+  "third_edition_diffs": [
+   [
+    "",
+    "apy"
+   ],
+   [
+    "cca",
+    "t"
+   ]
+  ],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 3,
+   "M. N. Dutt (1891-94)": 3,
+   "R. T. H. Griffith (1870-74)": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 3
  },
@@ -212,6 +714,23 @@
     "d"
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "2.109.31",
+  "third_edition_diffs": [
+   [
+    "ḥ",
+    ""
+   ]
+  ],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 4,
+   "M. N. Dutt (1891-94)": 3
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 4
  },
@@ -219,6 +738,31 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.62.15",
+  "third_edition_diffs": [
+   [
+    "M",
+    "m"
+   ],
+   [
+    "ā",
+    "aa"
+   ],
+   [
+    "o",
+    "aḥ"
+   ]
+  ],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 5,
+   "M. N. Dutt (1891-94)": 5
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 5
  },
@@ -226,6 +770,18 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.19.22",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 4,
+   "M. N. Dutt (1891-94)": 5
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 4
  },
@@ -233,6 +789,29 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.63.6",
+  "third_edition_diffs": [
+   [
+    "",
+    "a"
+   ],
+   [
+    "d",
+    "t"
+   ]
+  ],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 2,
+   "M. N. Dutt (1891-94)": 2,
+   "R. T. H. Griffith (1870-74)": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -249,6 +828,20 @@
     ""
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "1.1.17",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 2,
+   "M. N. Dutt (1891-94)": 2,
+   "R. T. H. Griffith (1870-74)": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -261,6 +854,18 @@
     "s"
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "1.58.19cd-20ab",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 3,
+   "M. N. Dutt (1891-94)": 3
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 3
  },
@@ -273,6 +878,20 @@
     ""
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "1.1.2",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 4,
+   "M. N. Dutt (1891-94)": 3,
+   "R. T. H. Griffith (1870-74)": 4
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 4
  },
@@ -280,6 +899,18 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.109.4",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 5,
+   "M. N. Dutt (1891-94)": 3
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 5
  },
@@ -292,6 +923,33 @@
     "s"
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "2.109.12",
+  "third_edition_diffs": [
+   [
+    "",
+    "p"
+   ],
+   [
+    "ḥ",
+    ""
+   ],
+   [
+    "ḥ",
+    ""
+   ]
+  ],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 2,
+   "M. N. Dutt (1891-94)": 3,
+   "R. T. H. Griffith (1870-74)": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -308,6 +966,20 @@
     "ś"
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "4.7.10",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 3,
+   "M. N. Dutt (1891-94)": 2,
+   "R. T. H. Griffith (1870-74)": 1
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 3
  },
@@ -315,6 +987,18 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.18.30",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 3,
+   "R. T. H. Griffith (1870-74)": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 3
  },
@@ -322,6 +1006,18 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.27.4",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 5,
+   "R. T. H. Griffith (1870-74)": 1
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 5
  },
@@ -334,6 +1030,25 @@
     "s"
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "2.109.14",
+  "third_edition_diffs": [
+   [
+    "ḥ",
+    ""
+   ]
+  ],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 3,
+   "M. N. Dutt (1891-94)": 2,
+   "R. T. H. Griffith (1870-74)": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 3
  },
@@ -354,6 +1069,18 @@
     "s"
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "1.1.12",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 2,
+   "M. N. Dutt (1891-94)": 3
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -361,6 +1088,29 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.109.3",
+  "third_edition_diffs": [
+   [
+    "ḥ",
+    ""
+   ],
+   [
+    "ḥ",
+    ""
+   ],
+   [
+    "ḥ",
+    ""
+   ]
+  ],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -368,6 +1118,20 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.109.11",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 3,
+   "M. N. Dutt (1891-94)": 3,
+   "R. T. H. Griffith (1870-74)": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 3
  },
@@ -380,6 +1144,29 @@
     ""
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "2.109.28",
+  "third_edition_diffs": [
+   [
+    "",
+    "t"
+   ],
+   [
+    "ḥ",
+    ""
+   ]
+  ],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 4,
+   "M. N. Dutt (1891-94)": 5,
+   "R. T. H. Griffith (1870-74)": 1
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 4
  },
@@ -392,6 +1179,20 @@
     "b"
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "4.7.5",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 2,
+   "M. N. Dutt (1891-94)": 3,
+   "R. T. H. Griffith (1870-74)": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -399,6 +1200,20 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "4.7.8",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 1,
+   "M. N. Dutt (1891-94)": 1,
+   "R. T. H. Griffith (1870-74)": 1
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 1
  },
@@ -411,6 +1226,29 @@
     "k"
    ]
   ],
+  "third_edition_found": true,
+  "third_edition_ref": "4.7.9",
+  "third_edition_diffs": [
+   [
+    "v",
+    "śc"
+   ],
+   [
+    "i",
+    ""
+   ]
+  ],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 2,
+   "M. N. Dutt (1891-94)": 2,
+   "R. T. H. Griffith (1870-74)": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -418,6 +1256,20 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "4.7.12",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 2,
+   "M. N. Dutt (1891-94)": 4,
+   "R. T. H. Griffith (1870-74)": 1
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 2
  },
@@ -425,6 +1277,18 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.21.42",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "R. T. H. Griffith (1870-74)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 4,
+   "R. T. H. Griffith (1870-74)": 1
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 4
  },
@@ -432,6 +1296,18 @@
   "matches_critical_edition": true,
   "critical_edition_diffs": [],
   "witness_diffs": [],
+  "third_edition_found": true,
+  "third_edition_ref": "2.21.37",
+  "third_edition_diffs": [],
+  "editions_compared": 3,
+  "translations_compared": [
+   "IIT Kanpur",
+   "M. N. Dutt (1891-94)"
+  ],
+  "meaning_longest_shared_words_by_translation": {
+   "IIT Kanpur": 3,
+   "M. N. Dutt (1891-94)": 2
+  },
   "iast_matches_devanagari": true,
   "meaning_longest_shared_words": 3
  }

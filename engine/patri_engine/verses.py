@@ -1,9 +1,10 @@
 """The launch verse library: 25 Bhagavad Gita + 25 Valmiki Ramayana verses.
 
-Sanskrit is the critical-edition text, compared letter by letter with a second,
-independent edition by scripts/check_verses.py (report in tests/reference/).
+Sanskrit is the critical-edition text, compared letter by letter with two more,
+independent editions by scripts/check_verses.py (report in tests/reference/).
 Meanings are our own English, written from the Sanskrit and compared with
-published translations for accuracy; no wording is taken from them.
+published translations for accuracy; no wording is taken from them. A verse is
+`checked` only with 3 editions and 3 translations compared; others are never served.
 """
 
 from __future__ import annotations
@@ -64,9 +65,9 @@ def validate(raw: list[dict]) -> list[Verse]:
             raise VerseError(f"{vid}: bad areas")
         if BANNED.search(r["meaning_en"]):
             raise VerseError(f"{vid}: banned wording in meaning")
-        if not any(s.get("role") == "primary" for s in r.get("sources", [])) or \
-           not any(s.get("role") == "witness" for s in r.get("sources", [])):
-            raise VerseError(f"{vid}: needs a primary and a witness source")
+        roles = [s.get("role") for s in r.get("sources", [])]
+        if roles.count("primary") != 1 or roles.count("witness") < 2:
+            raise VerseError(f"{vid}: needs a primary and two witness editions")
         out.append(Verse(vid, r["book"], r["ref"], r.get("ref_vulgate"), r.get("speaker"), r["devanagari"],
                          r["iast"], r["meaning_en"], tuple(r.get("themes", [])), tuple(r["areas"]),
                          tuple(r["sources"]), bool(r.get("checked")), r.get("notes", "")))

@@ -80,13 +80,20 @@ Step 8 adds the launch verse library (`verses.py`, `data/verses.json`):
   equanimity, truth, courage in grief, self-discipline, family, promises).
 - Sanskrit = the critical editions (Gita: BORI text on GRETIL; Ramayana:
   Baroda edition, Tokunaga e-text). `scripts/check_verses.py` compares each
-  verse letter by letter with a second, independent edition (gita/gita;
-  IIT Kanpur vulgate) and writes `tests/reference/verse_check.json`.
-  All 50 match the critical edition; witness differences are spelling,
-  witness typos, or two noted reading variants (Ramayana 3.35.2, 4.7.9).
+  verse letter by letter with two more editions (Gita: gita/gita and the
+  GRETIL commentary edition; Ramayana: IIT Kanpur vulgate and Sanskrit
+  Wikisource) and writes `tests/reference/verse_check.json`. All 50 match the
+  critical edition; other differences are spelling, typos, couplet division
+  or noted reading variants.
+- Meanings are compared with published translations: 5 for each Gita verse
+  (Sivananda, Gambirananda, Adidevananda, Sankaranarayan, Purohit); IIT Kanpur,
+  M. N. Dutt (1891-94) and R. T. H. Griffith (1870-74) for the Ramayana.
+- `checked` = 3 editions and 3 translations compared. 38 verses pass; 12
+  Ramayana verses where a Dutt or Griffith passage could not be located stay
+  unchecked and are never served (`for_areas` returns checked verses only).
 - Ramayana verses carry both numberings (critical edition and vulgate).
-- Meanings are our own English, compared with published translations;
-  the check records the longest run of shared words (at most 5).
+- Meanings are our own English; the check records the longest run of words
+  shared with any translation (at most 5).
 - Famous lines missing from the critical edition were left out (for example
   "utsāho balavān ārya", vulgate 4.1.121, and "yaḥ samutpatitaṃ krodham",
   vulgate 5.55.6).

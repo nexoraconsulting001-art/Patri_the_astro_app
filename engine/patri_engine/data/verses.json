@@ -25,6 +25,16 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
@@ -37,7 +47,7 @@
   "speaker": "Krishna to Arjuna",
   "devanagari": "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ । ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥",
   "iast": "sukhaduḥkhe same kṛtvā lābhālābhau jayājayau | tato yuddhāya yujyasva naivaṃ pāpamavāpsyasi ||",
-  "meaning_en": "Hold pleasure and pain, gain and loss, victory and defeat as equal, and then take up your task. Acting this way, you take on no wrong.",
+  "meaning_en": "Treat comfort and hardship, profit and loss, winning and losing alike, then turn to your task. Done in this spirit, it brings you no fault.",
   "themes": [
    "equanimity",
    "duty"
@@ -55,6 +65,16 @@
    {
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
     "url": "https://github.com/gita/gita"
    }
   ],
@@ -87,6 +107,16 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
@@ -117,6 +147,16 @@
    {
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
     "url": "https://github.com/gita/gita"
    }
   ],
@@ -149,6 +189,16 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
@@ -161,7 +211,7 @@
   "speaker": "Krishna to Arjuna",
   "devanagari": "बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते । तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम् ॥",
   "iast": "buddhiyukto jahātīha ubhe sukṛtaduṣkṛte | tasmādyogāya yujyasva yogaḥ karmasu kauśalam ||",
-  "meaning_en": "One joined with clear understanding leaves behind both good and bad deeds here. So commit yourself to yoga; yoga is skill in action.",
+  "meaning_en": "A person whose understanding is clear sets aside good and bad deeds alike, here in this life. Commit to yoga, then: yoga means acting with skill.",
   "themes": [
    "skill",
    "focus"
@@ -180,6 +230,16 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
@@ -192,7 +252,7 @@
   "speaker": "Krishna to Arjuna",
   "devanagari": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः । वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ॥",
   "iast": "duḥkheṣvanudvignamanāḥ sukheṣu vigataspṛhaḥ | vītarāgabhayakrodhaḥ sthitadhīrmunirucyate ||",
-  "meaning_en": "One whose mind stays calm in sorrow, who does not crave pleasures, and who is free of attachment, fear and anger is called a sage of steady wisdom.",
+  "meaning_en": "Someone unshaken by sorrow, with no hunger for pleasures, beyond attachment, fear and anger: such a person is called a sage whose wisdom is steady.",
   "themes": [
    "calm",
    "self_control"
@@ -210,6 +270,16 @@
    {
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
     "url": "https://github.com/gita/gita"
    }
   ],
@@ -242,6 +312,16 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
@@ -272,6 +352,16 @@
    {
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
     "url": "https://github.com/gita/gita"
    }
   ],
@@ -304,6 +394,16 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
@@ -316,7 +416,7 @@
   "speaker": "Krishna to Arjuna",
   "devanagari": "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः । निर्ममो निरहंकारः स शान्तिमधिगच्छति ॥",
   "iast": "vihāya kāmānyaḥ sarvānpumāṃścarati niḥspṛhaḥ | nirmamo nirahaṃkāraḥ sa śāntimadhigacchati ||",
-  "meaning_en": "One who lets go of all cravings and lives without longing, without the sense of 'mine' and without ego, attains peace.",
+  "meaning_en": "Whoever drops every craving and moves through life free of longing, free of 'mine' and free of ego, comes to peace.",
   "themes": [
    "peace",
    "detachment"
@@ -334,6 +434,16 @@
    {
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
     "url": "https://github.com/gita/gita"
    }
   ],
@@ -366,6 +476,16 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
@@ -396,6 +516,16 @@
    {
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
     "url": "https://github.com/gita/gita"
    }
   ],
@@ -428,6 +558,16 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
@@ -459,6 +599,16 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
@@ -471,7 +621,7 @@
   "speaker": "Krishna to Arjuna",
   "devanagari": "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः । लिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥",
   "iast": "brahmaṇyādhāya karmāṇi saṅgaṃ tyaktvā karoti yaḥ | lipyate na sa pāpena padmapatramivāmbhasā ||",
-  "meaning_en": "One who acts while offering every action to Brahman and letting go of attachment is not touched by wrong, just as a lotus leaf is not wetted by water.",
+  "meaning_en": "Someone who works by dedicating every deed to Brahman and setting attachment aside stays untouched by wrong, as water slides off a lotus leaf.",
   "themes": [
    "detachment",
    "karma"
@@ -489,6 +639,16 @@
    {
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
     "url": "https://github.com/gita/gita"
    }
   ],
@@ -521,6 +681,16 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
@@ -552,6 +722,16 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
@@ -564,7 +744,7 @@
   "speaker": "Krishna to Arjuna",
   "devanagari": "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः । न चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन ॥",
   "iast": "nātyaśnatastu yogo'sti na caikāntamanaśnataḥ | na cātisvapnaśīlasya jāgrato naiva cārjuna ||",
-  "meaning_en": "Yoga is not for one who eats too much or for one who does not eat at all, nor for one who sleeps too much or too little, Arjuna.",
+  "meaning_en": "Yoga does not come to one who overeats or one who starves, Arjuna, nor to one who oversleeps or one who barely sleeps.",
   "themes": [
    "balance",
    "discipline"
@@ -581,6 +761,16 @@
    {
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
     "url": "https://github.com/gita/gita"
    }
   ],
@@ -613,6 +803,16 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
@@ -644,10 +844,20 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
-  "notes": "Witness ends the first line with anusvara (calaṃ); critical edition calam. Spelling only. Speaker label in the witness removed."
+  "notes": "Witness ends the first line with anusvara (calaṃ); critical edition calam. Spelling only. Speaker label in the witness removed. The commentary edition also carries the speaker label and spells one nasal differently. Spelling only."
  },
  {
   "id": "gita.9.22",
@@ -674,6 +884,16 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
@@ -686,7 +906,7 @@
   "speaker": "Krishna to Arjuna",
   "devanagari": "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः । हर्षामर्षभयोद्वेगैर्मुक्तो यः स च मे प्रियः ॥",
   "iast": "yasmānnodvijate loko lokānnodvijate ca yaḥ | harṣāmarṣabhayodvegairmukto yaḥ sa ca me priyaḥ ||",
-  "meaning_en": "One who causes the world no distress, and whom the world does not distress, who is free of excitement, resentment, fear and anxiety, is dear to me.",
+  "meaning_en": "Someone who troubles no one and whom no one can trouble, beyond elation, resentment, fear and worry, is dear to me.",
   "themes": [
    "calm",
    "kindness"
@@ -704,6 +924,16 @@
    {
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
+    "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
     "url": "https://github.com/gita/gita"
    }
   ],
@@ -736,10 +966,20 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
-  "notes": ""
+  "notes": "Commentary edition shows a small spelling difference. Spelling only."
  },
  {
   "id": "gita.18.66",
@@ -748,7 +988,7 @@
   "speaker": "Krishna to Arjuna",
   "devanagari": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज । अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥",
   "iast": "sarvadharmānparityajya māmekaṃ śaraṇaṃ vraja | ahaṃ tvā sarvapāpebhyo mokṣayiṣyāmi mā śucaḥ ||",
-  "meaning_en": "Setting aside all other duties, take refuge in me alone. I will free you from every wrong; do not grieve.",
+  "meaning_en": "Set aside every other duty and take shelter in me alone. I will release you from every wrong; do not grieve.",
   "themes": [
    "devotion",
    "trust"
@@ -766,10 +1006,20 @@
     "role": "witness",
     "name": "gita/gita open dataset (Devanagari text; English word glosses used only to compare meaning)",
     "url": "https://github.com/gita/gita"
+   },
+   {
+    "role": "witness",
+    "name": "Bhagavadgita with the commentaries of Sridhara, Madhusudana, Visvanatha and Baladeva, GRETIL",
+    "url": "https://github.com/INDOLOGY/GRETIL-mirror/tree/main/gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext"
+   },
+   {
+    "role": "translation",
+    "name": "English translations by Swami Sivananda, Swami Gambirananda, Swami Adidevananda, Dr. S. Sankaranarayan and Shri Purohit Swami (gita/gita translation.json)",
+    "url": "https://github.com/gita/gita"
    }
   ],
   "checked": true,
-  "notes": ""
+  "notes": "Commentary edition shows a small spelling difference. Spelling only."
  },
  {
   "id": "valmiki.3.35.2",
@@ -798,10 +1048,26 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": true,
-  "notes": "Reading variant: the IIT Kanpur vulgate reads 'tu' where the critical edition reads 'ca'; same meaning. The same couplet with 'tu' also stands in the critical edition at 6.10.16."
+  "checked": false,
+  "notes": "Reading variant: the IIT Kanpur vulgate reads 'tu' where the critical edition reads 'ca'; same meaning. The same couplet with 'tu' also stands in the critical edition at 6.10.16. NOT CHECKED: meaning compared with only 1 published translation(s); a matching passage was not found in the others.",
+  "translation_passages": []
  },
  {
   "id": "valmiki.2.18.33",
@@ -830,10 +1096,39 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
   "checked": true,
-  "notes": ""
+  "notes": "Wikisource reads dharmasaṃśritam apy etat for dharmasaṃśritam etac ca; same meaning.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 21,
+    "paragraph": 7
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     13385,
+     13388
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.2.101.30",
@@ -862,10 +1157,32 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": true,
-  "notes": "Witness has a typo (atidhi for atithi); critical edition followed."
+  "checked": false,
+  "notes": "Witness has a typo (atidhi for atithi); critical edition followed. NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 109,
+    "paragraph": 6
+   }
+  ]
  },
  {
   "id": "valmiki.2.56.12",
@@ -893,10 +1210,32 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": true,
-  "notes": ""
+  "checked": false,
+  "notes": "Wikisource prints the words split (na asti śoka samaḥ). Spelling only. NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 62,
+    "paragraph": 2
+   }
+  ]
  },
  {
   "id": "valmiki.2.16.48",
@@ -924,10 +1263,32 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": true,
-  "notes": ""
+  "checked": false,
+  "notes": "NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 19,
+    "paragraph": 3
+   }
+  ]
  },
  {
   "id": "valmiki.2.57.4",
@@ -956,10 +1317,39 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
   "checked": true,
-  "notes": ""
+  "notes": "Wikisource prints the words split. Spelling only.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 63,
+    "paragraph": 0
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     19324,
+     19327
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.1.1.16",
@@ -987,10 +1377,39 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
   "checked": true,
-  "notes": "Witness writes a colon for visarga. Spelling only."
+  "notes": "Witness writes a colon for visarga. Spelling only.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 1,
+    "paragraph": 2
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     748,
+     751
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.1.57.18",
@@ -1019,10 +1438,32 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": true,
-  "notes": "Visarga sandhi written differently in the witness. Spelling only."
+  "checked": false,
+  "notes": "Visarga sandhi written differently in the witness. Spelling only. Wikisource divides the couplets differently (this couplet is its 1.58.19cd-20ab). NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 58,
+    "paragraph": 2
+   }
+  ]
  },
  {
   "id": "valmiki.1.1.2",
@@ -1050,10 +1491,39 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
   "checked": true,
-  "notes": "Witness writes a colon for visarga. Spelling only."
+  "notes": "Witness writes a colon for visarga. Spelling only.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 1,
+    "paragraph": 0
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     672,
+     675
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.2.101.4",
@@ -1082,10 +1552,32 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": true,
-  "notes": ""
+  "checked": false,
+  "notes": "NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 109,
+    "paragraph": 0
+   }
+  ]
  },
  {
   "id": "valmiki.2.101.12",
@@ -1114,10 +1606,39 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
   "checked": true,
-  "notes": "Visarga sandhi written differently in the witness. Spelling only."
+  "notes": "Visarga sandhi written differently in the witness. Spelling only. Wikisource doubles the consonant after r (sarppān). Spelling only.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 109,
+    "paragraph": 2
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     25248,
+     25251
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.4.7.10",
@@ -1145,10 +1666,39 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
   "checked": true,
-  "notes": "Witness spells vaiklabya and uses sibilant sandhi; critical edition vaiklavya. Spelling only."
+  "notes": "Witness spells vaiklabya and uses sibilant sandhi; critical edition vaiklavya. Spelling only.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 7,
+    "paragraph": 2
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     38632,
+     38635
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.2.16.19",
@@ -1177,10 +1727,34 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": true,
-  "notes": ""
+  "checked": false,
+  "notes": "NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
+  "translation_passages": [
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     12798,
+     12801
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.2.24.2",
@@ -1209,10 +1783,34 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": true,
-  "notes": ""
+  "checked": false,
+  "notes": "NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
+  "translation_passages": [
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     14306,
+     14309
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.2.101.14",
@@ -1241,10 +1839,39 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
   "checked": true,
-  "notes": "Visarga sandhi written differently in the witness. Spelling only."
+  "notes": "Visarga sandhi written differently in the witness. Spelling only.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 109,
+    "paragraph": 2
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     25256,
+     25259
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.1.1.12",
@@ -1273,10 +1900,32 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": true,
-  "notes": "Visarga sandhi written differently in the witness. Spelling only."
+  "checked": false,
+  "notes": "Visarga sandhi written differently in the witness. Spelling only. NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 1,
+    "paragraph": 1
+   }
+  ]
  },
  {
   "id": "valmiki.2.101.3",
@@ -1305,10 +1954,26 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": true,
-  "notes": ""
+  "checked": false,
+  "notes": "NOT CHECKED: meaning compared with only 1 published translation(s); a matching passage was not found in the others.",
+  "translation_passages": []
  },
  {
   "id": "valmiki.2.101.11",
@@ -1337,10 +2002,39 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
   "checked": true,
-  "notes": ""
+  "notes": "",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 109,
+    "paragraph": 2
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     25244,
+     25247
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.2.101.28",
@@ -1369,10 +2063,39 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
   "checked": true,
-  "notes": "Witness drops a syllable (karmabhūmimāṃ for karmabhūmimimāṃ); critical edition followed."
+  "notes": "Witness drops a syllable (karmabhūmimāṃ for karmabhūmimimāṃ); critical edition followed. Wikisource doubles the consonant after r (karttavyam). Spelling only.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 109,
+    "paragraph": 5
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     25312,
+     25313
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.4.7.5",
@@ -1401,10 +2124,39 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
   "checked": true,
-  "notes": "Witness spells vaiklabya; critical edition vaiklavya. Spelling only."
+  "notes": "Witness spells vaiklabya; critical edition vaiklavya. Spelling only.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 7,
+    "paragraph": 0
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     38615,
+     38617
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.4.7.8",
@@ -1433,10 +2185,39 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
   "checked": true,
-  "notes": ""
+  "notes": "",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 7,
+    "paragraph": 1
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     38623,
+     38627
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.4.7.9",
@@ -1465,10 +2246,39 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
   "checked": true,
-  "notes": "Reading variant: the vulgate reads jīvitāntake, the critical edition jīvitāntage; same meaning."
+  "notes": "Reading variant: the vulgate reads jīvitāntake, the critical edition jīvitāntage; same meaning. Wikisource reads vimṛśaṃś ca (like the vulgate's particle difference: vai/ca); same meaning.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 7,
+    "paragraph": 1
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     38627,
+     38631
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.4.7.12",
@@ -1496,10 +2306,39 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
   "checked": true,
-  "notes": ""
+  "notes": "",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 7,
+    "paragraph": 2
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     38640,
+     38643
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.2.18.34",
@@ -1528,10 +2367,34 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": true,
-  "notes": ""
+  "checked": false,
+  "notes": "NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
+  "translation_passages": [
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     13389,
+     13392
+    ]
+   }
+  ]
  },
  {
   "id": "valmiki.2.18.31",
@@ -1559,9 +2422,31 @@
     "role": "witness",
     "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
     "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": true,
-  "notes": ""
+  "checked": false,
+  "notes": "NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 21,
+    "paragraph": 6
+   }
+  ]
  }
 ]
