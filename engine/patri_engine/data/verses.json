@@ -54,7 +54,8 @@
   ],
   "areas": [
    "career",
-   "self"
+   "self",
+   "money"
   ],
   "sources": [
    {
@@ -1022,54 +1023,6 @@
   "notes": "Commentary edition shows a small spelling difference. Spelling only."
  },
  {
-  "id": "valmiki.3.35.2",
-  "book": "valmiki_ramayana",
-  "ref": "3.35.2",
-  "ref_vulgate": "3.37.2",
-  "speaker": "Maricha to Ravana",
-  "devanagari": "सुलभाः पुरुषा राजन्सततं प्रियवादिनः । अप्रियस्य च पथ्यस्य वक्ता श्रोता च दुर्लभः ॥",
-  "iast": "sulabhāḥ puruṣā rājansatataṃ priyavādinaḥ | apriyasya ca pathyasya vaktā śrotā ca durlabhaḥ ||",
-  "meaning_en": "O king, people who always say pleasant things are easy to find. But one who speaks what is unwelcome yet good for you, and one who listens to it, are rare.",
-  "themes": [
-   "honesty",
-   "counsel"
-  ],
-  "areas": [
-   "relationships",
-   "career"
-  ],
-  "sources": [
-   {
-    "role": "primary",
-    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
-    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
-   },
-   {
-    "role": "witness",
-    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
-    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
-   },
-   {
-    "role": "witness",
-    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
-    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
-   }
-  ],
-  "checked": false,
-  "notes": "Reading variant: the IIT Kanpur vulgate reads 'tu' where the critical edition reads 'ca'; same meaning. The same couplet with 'tu' also stands in the critical edition at 6.10.16. NOT CHECKED: meaning compared with only 1 published translation(s); a matching passage was not found in the others.",
-  "translation_passages": []
- },
- {
   "id": "valmiki.2.18.33",
   "book": "valmiki_ramayana",
   "ref": "2.18.33",
@@ -1127,166 +1080,6 @@
      13385,
      13388
     ]
-   }
-  ]
- },
- {
-  "id": "valmiki.2.101.30",
-  "book": "valmiki_ramayana",
-  "ref": "2.101.30",
-  "ref_vulgate": "2.109.31",
-  "speaker": "Rama",
-  "devanagari": "सत्यं च धर्मं च पराक्रमं च भूतानुकम्पां प्रियवादितां च । द्विजातिदेवातिथिपूजनं च पन्थानमाहुस्त्रिदिवस्य सन्तः ॥",
-  "iast": "satyaṃ ca dharmaṃ ca parākramaṃ ca bhūtānukampāṃ priyavāditāṃ ca | dvijātidevātithipūjanaṃ ca panthānamāhustridivasya santaḥ ||",
-  "meaning_en": "Truth, dharma, courage, compassion for all beings, kind speech, and honouring the twice-born, the gods and guests: the good call this the path to heaven.",
-  "themes": [
-   "truth",
-   "kindness"
-  ],
-  "areas": [
-   "spirituality",
-   "relationships"
-  ],
-  "sources": [
-   {
-    "role": "primary",
-    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
-    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
-   },
-   {
-    "role": "witness",
-    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
-    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
-   },
-   {
-    "role": "witness",
-    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
-    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
-   }
-  ],
-  "checked": false,
-  "notes": "Witness has a typo (atidhi for atithi); critical edition followed. NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
-  "translation_passages": [
-   {
-    "translator": "M. N. Dutt (1891-94)",
-    "file_sarga": 109,
-    "paragraph": 6
-   }
-  ]
- },
- {
-  "id": "valmiki.2.56.12",
-  "book": "valmiki_ramayana",
-  "ref": "2.56.12",
-  "ref_vulgate": "2.62.15",
-  "speaker": "Kausalya",
-  "devanagari": "शोको नाशयते धैर्यं शोको नाशयते श्रुतम् । शोको नाशयते सर्वं नास्ति शोकसमो रिपुः ॥",
-  "iast": "śoko nāśayate dhairyaṃ śoko nāśayate śrutam | śoko nāśayate sarvaṃ nāsti śokasamo ripuḥ ||",
-  "meaning_en": "Grief wears away courage, grief wears away learning, grief wears away everything. There is no enemy like grief.",
-  "themes": [
-   "grief",
-   "resilience"
-  ],
-  "areas": [
-   "wellbeing"
-  ],
-  "sources": [
-   {
-    "role": "primary",
-    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
-    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
-   },
-   {
-    "role": "witness",
-    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
-    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
-   },
-   {
-    "role": "witness",
-    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
-    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
-   }
-  ],
-  "checked": false,
-  "notes": "Wikisource prints the words split (na asti śoka samaḥ). Spelling only. NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
-  "translation_passages": [
-   {
-    "translator": "M. N. Dutt (1891-94)",
-    "file_sarga": 62,
-    "paragraph": 2
-   }
-  ]
- },
- {
-  "id": "valmiki.2.16.48",
-  "book": "valmiki_ramayana",
-  "ref": "2.16.48",
-  "ref_vulgate": "2.19.22",
-  "speaker": "Rama",
-  "devanagari": "न ह्यतो धर्मचरणं किञ्चिदस्ति महत्तरम् । यथा पितरि शुश्रूषा तस्य वा वचनक्रिया ॥",
-  "iast": "na hyato dharmacaraṇaṃ kiñcidasti mahattaram | yathā pitari śuśrūṣā tasya vā vacanakriyā ||",
-  "meaning_en": "There is no greater practice of dharma than serving one's father and carrying out his word.",
-  "themes": [
-   "family",
-   "duty"
-  ],
-  "areas": [
-   "family"
-  ],
-  "sources": [
-   {
-    "role": "primary",
-    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
-    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
-   },
-   {
-    "role": "witness",
-    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
-    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
-   },
-   {
-    "role": "witness",
-    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
-    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
-   }
-  ],
-  "checked": false,
-  "notes": "NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
-  "translation_passages": [
-   {
-    "translator": "M. N. Dutt (1891-94)",
-    "file_sarga": 19,
-    "paragraph": 3
    }
   ]
  },
@@ -1455,13 +1248,20 @@
     "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": false,
-  "notes": "Visarga sandhi written differently in the witness. Spelling only. Wikisource divides the couplets differently (this couplet is its 1.58.19cd-20ab). NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
+  "checked": true,
+  "notes": "Visarga sandhi written differently in the witness. Spelling only. Wikisource divides the couplets differently (this couplet is its 1.58.19cd-20ab).",
   "translation_passages": [
    {
     "translator": "M. N. Dutt (1891-94)",
     "file_sarga": 58,
     "paragraph": 2
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     7622,
+     7625
+    ]
    }
   ]
  },
@@ -1522,60 +1322,6 @@
      672,
      675
     ]
-   }
-  ]
- },
- {
-  "id": "valmiki.2.101.4",
-  "book": "valmiki_ramayana",
-  "ref": "2.101.4",
-  "ref_vulgate": "2.109.4",
-  "speaker": "Rama to Jabali",
-  "devanagari": "कुलीनमकुलीनं वा वीरं पुरुषमानिनम् । चारित्रमेव व्याख्याति शुचिं वा यदि वाशुचिम् ॥",
-  "iast": "kulīnamakulīnaṃ vā vīraṃ puruṣamāninam | cāritrameva vyākhyāti śuciṃ vā yadi vāśucim ||",
-  "meaning_en": "Whether one is of noble birth or not, truly brave or only proud of it, pure or impure: it is conduct alone that shows it.",
-  "themes": [
-   "character",
-   "conduct"
-  ],
-  "areas": [
-   "self",
-   "relationships"
-  ],
-  "sources": [
-   {
-    "role": "primary",
-    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
-    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
-   },
-   {
-    "role": "witness",
-    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
-    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
-   },
-   {
-    "role": "witness",
-    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
-    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
-   }
-  ],
-  "checked": false,
-  "notes": "NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
-  "translation_passages": [
-   {
-    "translator": "M. N. Dutt (1891-94)",
-    "file_sarga": 109,
-    "paragraph": 0
    }
   ]
  },
@@ -1701,118 +1447,6 @@
   ]
  },
  {
-  "id": "valmiki.2.16.19",
-  "book": "valmiki_ramayana",
-  "ref": "2.16.19",
-  "ref_vulgate": "2.18.30",
-  "speaker": "Rama to Kaikeyi",
-  "devanagari": "तद्ब्रूहि वचनं देवि राज्ञो यदभिकाङ्क्षितम् । करिष्ये प्रतिजाने च रामो द्विर्नाभिभाषते ॥",
-  "iast": "tadbrūhi vacanaṃ devi rājño yadabhikāṅkṣitam | kariṣye pratijāne ca rāmo dvirnābhibhāṣate ||",
-  "meaning_en": "So tell me, queen, what the king wishes. I promise I will do it; Rama does not speak twice.",
-  "themes": [
-   "promise",
-   "integrity"
-  ],
-  "areas": [
-   "family",
-   "self"
-  ],
-  "sources": [
-   {
-    "role": "primary",
-    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
-    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
-   },
-   {
-    "role": "witness",
-    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
-    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
-   },
-   {
-    "role": "witness",
-    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
-    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
-   }
-  ],
-  "checked": false,
-  "notes": "NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
-  "translation_passages": [
-   {
-    "translator": "R. T. H. Griffith (1870-74)",
-    "lines": [
-     12798,
-     12801
-    ]
-   }
-  ]
- },
- {
-  "id": "valmiki.2.24.2",
-  "book": "valmiki_ramayana",
-  "ref": "2.24.2",
-  "ref_vulgate": "2.27.3",
-  "speaker": "Sita to Rama",
-  "devanagari": "आर्यपुत्र पिता माता भ्राता पुत्रस्तथा स्नुषा । स्वानि पुण्यानि भुञ्जानाः स्वं स्वं भाग्यमुपासते ॥",
-  "iast": "āryaputra pitā mātā bhrātā putrastathā snuṣā | svāni puṇyāni bhuñjānāḥ svaṃ svaṃ bhāgyamupāsate ||",
-  "meaning_en": "Noble son, a father, mother, brother, son or daughter-in-law each enjoys the fruit of their own good deeds and meets their own share of fortune.",
-  "themes": [
-   "karma",
-   "responsibility"
-  ],
-  "areas": [
-   "family",
-   "spirituality"
-  ],
-  "sources": [
-   {
-    "role": "primary",
-    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
-    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
-   },
-   {
-    "role": "witness",
-    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
-    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
-   },
-   {
-    "role": "witness",
-    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
-    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
-   }
-  ],
-  "checked": false,
-  "notes": "NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
-  "translation_passages": [
-   {
-    "translator": "R. T. H. Griffith (1870-74)",
-    "lines": [
-     14306,
-     14309
-    ]
-   }
-  ]
- },
- {
   "id": "valmiki.2.101.14",
   "book": "valmiki_ramayana",
   "ref": "2.101.14",
@@ -1872,108 +1506,6 @@
     ]
    }
   ]
- },
- {
-  "id": "valmiki.1.1.12",
-  "book": "valmiki_ramayana",
-  "ref": "1.1.12",
-  "ref_vulgate": "1.1.12",
-  "speaker": "Narada, of Rama",
-  "devanagari": "धर्मज्ञः सत्यसन्धश्च प्रजानां च हिते रतः । यशस्वी ज्ञानसम्पन्नः शुचिर्वश्यः समाधिमान् ॥",
-  "iast": "dharmajñaḥ satyasandhaśca prajānāṃ ca hite rataḥ | yaśasvī jñānasampannaḥ śucirvaśyaḥ samādhimān ||",
-  "meaning_en": "He knows dharma and keeps his word, devoted to the good of the people; he is renowned, full of knowledge, pure, disciplined and focused in mind.",
-  "themes": [
-   "character",
-   "leadership"
-  ],
-  "areas": [
-   "self",
-   "career"
-  ],
-  "sources": [
-   {
-    "role": "primary",
-    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
-    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
-   },
-   {
-    "role": "witness",
-    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
-    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
-   },
-   {
-    "role": "witness",
-    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
-    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
-   }
-  ],
-  "checked": false,
-  "notes": "Visarga sandhi written differently in the witness. Spelling only. NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
-  "translation_passages": [
-   {
-    "translator": "M. N. Dutt (1891-94)",
-    "file_sarga": 1,
-    "paragraph": 1
-   }
-  ]
- },
- {
-  "id": "valmiki.2.101.3",
-  "book": "valmiki_ramayana",
-  "ref": "2.101.3",
-  "ref_vulgate": "2.109.3",
-  "speaker": "Rama to Jabali",
-  "devanagari": "निर्मर्यादस्तु पुरुषः पापाचारसमन्वितः । मानं न लभते सत्सु भिन्नचारित्रदर्शनः ॥",
-  "iast": "nirmaryādastu puruṣaḥ pāpācārasamanvitaḥ | mānaṃ na labhate satsu bhinnacāritradarśanaḥ ||",
-  "meaning_en": "A person who keeps no limits, given to wrong deeds and whose conduct breaks from good character, wins no respect among the good.",
-  "themes": [
-   "conduct",
-   "character"
-  ],
-  "areas": [
-   "relationships",
-   "self"
-  ],
-  "sources": [
-   {
-    "role": "primary",
-    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
-    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
-   },
-   {
-    "role": "witness",
-    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
-    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
-   },
-   {
-    "role": "witness",
-    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
-    "url": "https://github.com/csy20/valmiki-ramayana"
-   },
-   {
-    "role": "translation",
-    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
-    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
-   }
-  ],
-  "checked": false,
-  "notes": "NOT CHECKED: meaning compared with only 1 published translation(s); a matching passage was not found in the others.",
-  "translation_passages": []
  },
  {
   "id": "valmiki.2.101.11",
@@ -2384,9 +1916,14 @@
     "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": false,
-  "notes": "NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
+  "checked": true,
+  "notes": "",
   "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 21,
+    "paragraph": 8
+   },
    {
     "translator": "R. T. H. Griffith (1870-74)",
     "lines": [
@@ -2439,13 +1976,567 @@
     "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
    }
   ],
-  "checked": false,
-  "notes": "NOT CHECKED: meaning compared with only 2 published translation(s); a matching passage was not found in the others.",
+  "checked": true,
+  "notes": "",
   "translation_passages": [
    {
     "translator": "M. N. Dutt (1891-94)",
     "file_sarga": 21,
     "paragraph": 6
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     13368,
+     13371
+    ]
+   }
+  ]
+ },
+ {
+  "id": "valmiki.4.18.13",
+  "book": "valmiki_ramayana",
+  "ref": "4.18.13",
+  "ref_vulgate": "4.18.13",
+  "speaker": "Rama to Vali",
+  "devanagari": "ज्येष्ठो भ्राता पिता चैव यश्च विद्यां प्रयच्छति । त्रयस्ते पितरो ज्ञेया धर्मे च पथि वर्तिनः ॥",
+  "iast": "jyeṣṭho bhrātā pitā caiva yaśca vidyāṃ prayacchati | trayaste pitaro jñeyā dharme ca pathi vartinaḥ ||",
+  "meaning_en": "An elder brother, a father, and the one who gives you learning: those who walk the path of dharma should regard all three as fathers.",
+  "themes": [
+   "family",
+   "duty"
+  ],
+  "areas": [
+   "family",
+   "education"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
+   }
+  ],
+  "checked": true,
+  "notes": "IIT Kanpur reads dharmye for dharme (same sense). Wikisource reads pitā vāpi for pitā caiva (particle only).",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 18,
+    "paragraph": 2
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     40357,
+     40360
+    ]
+   }
+  ]
+ },
+ {
+  "id": "valmiki.4.18.14",
+  "book": "valmiki_ramayana",
+  "ref": "4.18.14",
+  "ref_vulgate": "4.18.14",
+  "speaker": "Rama to Vali",
+  "devanagari": "यवीयानात्मनः पुत्रः शिष्यश्चापि गुणोदितः । पुत्रवत्ते त्रयश्चिन्त्या धर्मश्चेदत्र कारणम् ॥",
+  "iast": "yavīyānātmanaḥ putraḥ śiṣyaścāpi guṇoditaḥ | putravatte trayaścintyā dharmaścedatra kāraṇam ||",
+  "meaning_en": "A younger brother, one's own son, and a student of good qualities should all three be cared for like sons, if dharma is what guides you.",
+  "themes": [
+   "family",
+   "duty"
+  ],
+  "areas": [
+   "family",
+   "education"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
+   }
+  ],
+  "checked": true,
+  "notes": "IIT Kanpur prints a sibilant sandhi slip (putraśśiṣya). Wikisource reads dharmaś caivātra (dharma is indeed the reason) for dharmaś ced atra (if dharma is the guide); the meaning follows the critical edition.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 18,
+    "paragraph": 2
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     40361,
+     40364
+    ]
+   }
+  ]
+ },
+ {
+  "id": "valmiki.3.8.26",
+  "book": "valmiki_ramayana",
+  "ref": "3.8.26",
+  "ref_vulgate": "3.9.31",
+  "speaker": "Sita to Rama",
+  "devanagari": "धर्मादर्थः प्रभवति धर्मात्प्रभवते सुखम् । धर्मेण लभते सर्वं धर्मसारमिदं जगत् ॥",
+  "iast": "dharmādarthaḥ prabhavati dharmātprabhavate sukham | dharmeṇa labhate sarvaṃ dharmasāramidaṃ jagat ||",
+  "meaning_en": "Wealth arises from dharma, and so does happiness. Through dharma a person gains everything; dharma is the essence of this world.",
+  "themes": [
+   "dharma",
+   "virtue"
+  ],
+  "areas": [
+   "money",
+   "spirituality"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
+   }
+  ],
+  "checked": true,
+  "notes": "IIT Kanpur numbers this couplet 3.9.31 (its 3.9.31 straddles two couplets); Wikisource 3.9.30.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 9,
+    "paragraph": 5
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     27681,
+     27684
+    ]
+   }
+  ]
+ },
+ {
+  "id": "valmiki.2.1.17",
+  "book": "valmiki_ramayana",
+  "ref": "2.1.17",
+  "ref_vulgate": "2.1.12",
+  "speaker": "Narrator, of Rama",
+  "devanagari": "शीलवृद्धैर्ज्ञानवृद्धैर्वयोवृद्धैश्च सज्जनैः । कथयन्नास्त वै नित्यमस्त्रयोग्यान्तरेष्वपि ॥",
+  "iast": "śīlavṛddhairjñānavṛddhairvayovṛddhaiśca sajjanaiḥ | kathayannāsta vai nityamastrayogyāntareṣvapi ||",
+  "meaning_en": "Even in the breaks from weapons practice, he would always sit and talk with good people who were advanced in character, in knowledge and in years.",
+  "themes": [
+   "knowledge",
+   "character"
+  ],
+  "areas": [
+   "education",
+   "self"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
+   }
+  ],
+  "checked": true,
+  "notes": "",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 1,
+    "paragraph": 2
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     9802,
+     9805
+    ]
+   }
+  ]
+ },
+ {
+  "id": "valmiki.2.1.15",
+  "book": "valmiki_ramayana",
+  "ref": "2.1.15",
+  "ref_vulgate": "2.1.10",
+  "speaker": "Narrator, of Rama",
+  "devanagari": "स हि नित्यं प्रशान्तात्मा मृदुपूर्वं च भाषते । उच्यमानोऽपि परुषं नोत्तरं प्रतिपद्यते ॥",
+  "iast": "sa hi nityaṃ praśāntātmā mṛdupūrvaṃ ca bhāṣate | ucyamāno'pi paruṣaṃ nottaraṃ pratipadyate ||",
+  "meaning_en": "He was ever calm within and spoke gently first. Even when someone spoke to him harshly, he did not answer back.",
+  "themes": [
+   "calm",
+   "kindness"
+  ],
+  "areas": [
+   "relationships",
+   "wellbeing"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
+   }
+  ],
+  "checked": true,
+  "notes": "Particle differs across editions: critical edition sa hi, IIT Kanpur sa tu, Wikisource sa ca. Same meaning.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 1,
+    "paragraph": 2
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     9800,
+     9801
+    ]
+   }
+  ]
+ },
+ {
+  "id": "valmiki.4.8.8",
+  "book": "valmiki_ramayana",
+  "ref": "4.8.8",
+  "ref_vulgate": "4.8.8",
+  "speaker": "Sugriva to Rama",
+  "devanagari": "आढ्यो वापि दरिद्रो वा दुःखितः सुखितोऽपि वा । निर्दोषो वा सदोषो वा वयस्यः परमा गतिः ॥",
+  "iast": "āḍhyo vāpi daridro vā duḥkhitaḥ sukhito'pi vā | nirdoṣo vā sadoṣo vā vayasyaḥ paramā gatiḥ ||",
+  "meaning_en": "In wealth or in want, in sorrow or in joy, with faults or without them, a friend is the highest refuge.",
+  "themes": [
+   "trust",
+   "kindness"
+  ],
+  "areas": [
+   "relationships"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
+   }
+  ],
+  "checked": true,
+  "notes": "IIT Kanpur uses sibilant sandhi. Wikisource reads nirdoṣaś ca sadoṣaś ca for nirdoṣo vā sadoṣo vā (particle only).",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 8,
+    "paragraph": 1
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     38716,
+     38719
+    ]
+   }
+  ]
+ },
+ {
+  "id": "valmiki.4.8.9",
+  "book": "valmiki_ramayana",
+  "ref": "4.8.9",
+  "ref_vulgate": "4.8.9",
+  "speaker": "Sugriva to Rama",
+  "devanagari": "धनत्यागः सुखत्यागो देहत्यागोऽपि वा पुनः । वयस्यार्थे प्रवर्तन्ते स्नेहं दृष्ट्वा तथाविधम् ॥",
+  "iast": "dhanatyāgaḥ sukhatyāgo dehatyāgo'pi vā punaḥ | vayasyārthe pravartante snehaṃ dṛṣṭvā tathāvidham ||",
+  "meaning_en": "When people see affection of that kind, they will give up riches, ease, and even life itself for a friend's sake.",
+  "themes": [
+   "trust",
+   "kindness"
+  ],
+  "areas": [
+   "relationships",
+   "money"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
+   }
+  ],
+  "checked": true,
+  "notes": "Reading variant: the critical edition and IIT Kanpur read dehatyāga (giving up one's body, i.e. life); Wikisource reads deśatyāgo 'pi vānagha (giving up one's homeland, sinless one), which Dutt and Griffith also follow. The meaning follows the critical edition. IIT Kanpur also has a small spelling slip (dṛṣṭavā).",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 8,
+    "paragraph": 1
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     38720,
+     38721
+    ]
+   }
+  ]
+ },
+ {
+  "id": "valmiki.6.12.3",
+  "book": "valmiki_ramayana",
+  "ref": "6.12.3",
+  "ref_vulgate": "6.18.3",
+  "speaker": "Rama to Sugriva",
+  "devanagari": "मित्रभावेन सम्प्राप्तं न त्यजेयं कथञ्चन । दोषो यद्यपि तस्य स्यात्सतामेतदगर्हितम् ॥",
+  "iast": "mitrabhāvena samprāptaṃ na tyajeyaṃ kathañcana | doṣo yadyapi tasya syātsatāmetadagarhitam ||",
+  "meaning_en": "I will never turn away someone who has come to me in friendship, even if he has faults. Good people do not find this blameworthy.",
+  "themes": [
+   "trust",
+   "kindness"
+  ],
+  "areas": [
+   "relationships"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
+   }
+  ],
+  "checked": true,
+  "notes": "",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 18,
+    "paragraph": 0
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     50398,
+     50402
+    ]
+   }
+  ]
+ },
+ {
+  "id": "valmiki.2.19.20",
+  "book": "valmiki_ramayana",
+  "ref": "2.19.20",
+  "ref_vulgate": "2.22.22",
+  "speaker": "Rama to Lakshmana",
+  "devanagari": "सुखदुःखे भयक्रोधौ लाभालाभौ भवाभवौ । यस्य किञ्चित्तथाभूतं ननु दैवस्य कर्म तत् ॥",
+  "iast": "sukhaduḥkhe bhayakrodhau lābhālābhau bhavābhavau | yasya kiñcittathābhūtaṃ nanu daivasya karma tat ||",
+  "meaning_en": "Joy and sorrow, fear and anger, gain and loss, rising and falling: whatever comes about in this way is surely the work of destiny.",
+  "themes": [
+   "equanimity",
+   "impermanence"
+  ],
+  "areas": [
+   "wellbeing",
+   "money"
+  ],
+  "sources": [
+   {
+    "role": "primary",
+    "name": "Valmiki Ramayana, Baroda critical edition (Muneo Tokunaga e-text)",
+    "url": "https://github.com/stotrasamhita/ValmikiRamayanam-MuneoTokunaga"
+   },
+   {
+    "role": "witness",
+    "name": "IIT Kanpur Valmiki Ramayana text and English translation (via Valmiki_Ramayan_Dataset), vulgate numbering",
+    "url": "https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset"
+   },
+   {
+    "role": "witness",
+    "name": "Sanskrit Wikisource text (via csy20/valmiki-ramayana, CC BY-SA 4.0 transcription)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "M. N. Dutt, The Ramayana (1891-94), public domain (OCR via csy20/valmiki-ramayana)",
+    "url": "https://github.com/csy20/valmiki-ramayana"
+   },
+   {
+    "role": "translation",
+    "name": "R. T. H. Griffith, The Ramayan of Valmiki (1870-74), public domain (Project Gutenberg 24869)",
+    "url": "https://github.com/GITenberg/The-R-m-yan-of-V-lm-ki-translated-into-English-verse_24869"
+   }
+  ],
+  "checked": true,
+  "notes": "IIT Kanpur reads yac ca kiṃcit for yasya kiṃcit (whatever of this kind); same sense.",
+  "translation_passages": [
+   {
+    "translator": "M. N. Dutt (1891-94)",
+    "file_sarga": 22,
+    "paragraph": 4
+   },
+   {
+    "translator": "R. T. H. Griffith (1870-74)",
+    "lines": [
+     13569,
+     13572
+    ]
    }
   ]
  }

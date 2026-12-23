@@ -88,9 +88,13 @@ Step 8 adds the launch verse library (`verses.py`, `data/verses.json`):
 - Meanings are compared with published translations: 5 for each Gita verse
   (Sivananda, Gambirananda, Adidevananda, Sankaranarayan, Purohit); IIT Kanpur,
   M. N. Dutt (1891-94) and R. T. H. Griffith (1870-74) for the Ramayana.
-- `checked` = 3 editions and 3 translations compared. 38 verses pass; 12
-  Ramayana verses where a Dutt or Griffith passage could not be located stay
-  unchecked and are never served (`for_areas` returns checked verses only).
+- `checked` = 3 editions and 3 translations compared. All 50 pass. Ramayana
+  verses whose Dutt or Griffith passage could not be found were swapped for
+  ones that have both. Unchecked verses are never served (`for_areas` returns
+  checked verses only).
+- Launch spread: at least 5 checked verses in each of the 8 launch areas
+  (self, career, money, family, education, wellbeing, spirituality,
+  relationships).
 - Ramayana verses carry both numberings (critical edition and vulgate).
 - Meanings are our own English; the check records the longest run of words
   shared with any translation (at most 5).

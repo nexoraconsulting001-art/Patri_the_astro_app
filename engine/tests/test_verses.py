@@ -63,3 +63,14 @@ def test_area_lookup_and_citation():
     assert any(v.id == "gita.2.47" for v in career)
     v = next(v for v in load_verses() if v.id == "valmiki.2.18.33")
     assert v.citation == "Valmiki Ramayana 2.18.33 (vulgate 2.21.40)"
+
+
+LAUNCH_AREAS = ["self", "career", "money", "family", "education", "wellbeing", "spirituality", "relationships"]
+
+
+def test_launch_set_is_50_checked_with_5_per_area():
+    checked = [v for v in load_verses() if v.checked]
+    assert len(checked) == 50
+    assert sum(v.book == "bhagavad_gita" for v in checked) == 25
+    for area in LAUNCH_AREAS:
+        assert sum(area in v.areas for v in checked) >= 5, area
