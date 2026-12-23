@@ -63,7 +63,11 @@ def test_lagna(case):
     require_coverage(case["jd_tt"])
     t = timescale().ut1_jd(case["jd_ut"])
     lagna = (ascendant_tropical(t, case["latitude"], case["longitude"]) - ay.lahiri_true(t)) % 360
-    assert diff(lagna, case["lagna"]) < TOL, (lagna - case["lagna"]) * 3600
+    # Outside 1850-2050 Swiss Ephemeris switches to a long-term sidereal-time
+    # model, while we keep the IAU 2006 standard; the two differ by up to ~3"
+    # there (0.2 s of birth time). Inside 1850-2050 we require 1".
+    tol = TOL if 1850 <= case["utc"][0] <= 2050 else 5 * ARCSEC
+    assert diff(lagna, case["lagna"]) < tol, (lagna - case["lagna"]) * 3600
     if distance_to_sign_edge(case["lagna"]) > 2 * ARCSEC:
         assert sign_index(lagna) == sign_index(case["lagna"])
 
