@@ -212,3 +212,19 @@ served, so its AGPL licence does not apply to Patri.
 - Lagna is not calculated beyond 66 degrees latitude (polar circles).
 - Before 1956, Bombay and Calcutta used their own local times. The IANA zone
   uses IST, so the chart adds the warning `india_pre_1956_local_time`.
+
+## Accounts (`patri_engine/accounts/`)
+
+On only when `DATABASE_URL` is set (any PostgreSQL 15+); otherwise the engine
+works as before, without sign-in.
+
+| File | What |
+|---|---|
+| `migrations/*.sql` | Tables and row-level security. Applied once each, in order, when the server starts. Add a new file; never edit one that has been deployed. |
+| `db.py` | `user_tx(user_id)` for everything done for a user, `system_tx()` for sign-in and deletion. |
+| `auth.py` | Google and Apple (OpenID Connect), phone codes, sessions, `require_user`. |
+| `credits.py` | Question credits and their ledger: `charge_question`. |
+| `store.py`, `routes.py` | Saved data in the app's shapes, and `/api/auth/*`, `/api/account/*`. |
+
+Tests need a throwaway database:
+`TEST_DATABASE_URL=postgresql://... pytest tests/accounts`

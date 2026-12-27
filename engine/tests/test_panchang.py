@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from conftest import require_coverage
+from coverage_helper import require_coverage
 from patri_engine.ephemeris import timescale
 from patri_engine.panchang import (
     RAHU_KAAL_PART, _span, compute_panchang, elongation, karana_name, moon_sidereal,

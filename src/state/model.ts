@@ -1,7 +1,7 @@
 /**
  * App state and its reducer. Pure, so it is unit-tested without React.
- * Phase 1 keeps this on the device; Phase 3 moves users, profiles and the
- * question ledger to the database, and Phase 6 enforces the bank on the server.
+ * With accounts on, the server (engine/patri_engine/accounts) keeps the data and
+ * enforces the question bank; these rules then serve only builds without accounts.
  */
 import { applyWeeklyTrim, creditTodayView, newBank, spendQuestion, type BankState } from '@/domain/questionBank';
 import { istDayKey } from '@/domain/time';
@@ -46,6 +46,8 @@ export type Action =
   | { type: 'signOut' }
   | { type: 'completeSignup'; profile: Profile; name: string; mobile: string | null; now: number }
   | { type: 'addProfile'; profile: Profile }
+  | { type: 'editProfile'; profile: Profile }
+  | { type: 'deleteProfile'; id: string }
   | { type: 'switchProfile'; id: string }
   | { type: 'viewToday'; now: number }
   | { type: 'tick'; now: number }
@@ -55,7 +57,10 @@ export type Action =
   | { type: 'toggleSaveVerse'; verseId: string; now: number }
   | { type: 'setSankalp'; text: string; done: boolean; now: number }
   | { type: 'answerSankalp'; followedThrough: boolean }
-  | { type: 'reportBought'; report: Report };
+  | { type: 'reportBought'; report: Report }
+  /** The account as the server has it */
+  | { type: 'accountLoaded'; account: Partial<AppState> }
+  | { type: 'todayNotice'; notice: AppState['lastTodayNotice'] };
 
 export function reducer(state: AppState, action: Action): AppState {
   switch (action.type) {
@@ -78,6 +83,30 @@ export function reducer(state: AppState, action: Action): AppState {
     }
     case 'addProfile':
       return { ...state, profiles: [...state.profiles, action.profile] };
+    case 'editProfile': {
+      const old = state.profiles.find((p) => p.id === action.profile.id);
+      if (!old) return state;
+      const next = { ...state, profiles: state.profiles.map((p) => (p === old ? action.profile : p)) };
+      if (JSON.stringify(old.birth) === JSON.stringify(action.profile.birth)) return next;
+      // Answers and verses chosen for the old chart are not shown for the new one.
+      return {
+        ...next,
+        history: state.history.filter((h) => h.profileId !== old.id),
+        guidanceLog: state.guidanceLog.filter((g) => g.profileId !== old.id),
+      };
+    }
+    case 'deleteProfile': {
+      const gone = state.profiles.find((p) => p.id === action.id);
+      if (!gone || gone.relation === 'self') return state;
+      const profiles = state.profiles.filter((p) => p !== gone);
+      return {
+        ...state,
+        profiles,
+        activeProfileId: state.activeProfileId === gone.id ? profiles[0].id : state.activeProfileId,
+        history: state.history.filter((h) => h.profileId !== gone.id),
+        guidanceLog: state.guidanceLog.filter((g) => g.profileId !== gone.id),
+      };
+    }
     case 'switchProfile':
       return state.profiles.some((p) => p.id === action.id) ? { ...state, activeProfileId: action.id } : state;
     case 'viewToday': {
@@ -118,6 +147,23 @@ export function reducer(state: AppState, action: Action): AppState {
       return state.sankalp ? { ...state, sankalp: { ...state.sankalp, followedThrough: action.followedThrough } } : state;
     case 'reportBought':
       return { ...state, reports: [...state.reports, action.report] };
+    case 'accountLoaded': {
+      const next = { ...state, ...action.account } as AppState;
+      // Until sign-up is finished, the language picked on this device counts.
+      if (next.profiles.length === 0) next.language = state.language;
+      // Care replies are not stored on the server: keep them on screen while the app is open.
+      const care = state.history.filter((h) => h.answer.kind === 'care');
+      if (care.length && next.user?.id === state.user?.id) {
+        next.history = [...care, ...next.history].sort((a, b) => b.askedAt - a.askedAt);
+      }
+      // Unchanged parts keep their identity, so screens do not recalculate for nothing.
+      for (const k of Object.keys(action.account) as (keyof AppState)[]) {
+        if (JSON.stringify(next[k]) === JSON.stringify(state[k])) Object.assign(next, { [k]: state[k] });
+      }
+      return next;
+    }
+    case 'todayNotice':
+      return { ...state, lastTodayNotice: action.notice };
     default:
       return state;
   }

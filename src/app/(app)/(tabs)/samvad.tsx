@@ -22,8 +22,8 @@ const MAX_QUESTION = 400;
 /** Room for the floating bottom menu, whose centre button stands above it. */
 const TAB_BAR_SPACE = 108;
 
-function newEntry(profileId: string, question: string, answer: SamvadAnswer, isSample: boolean): SamvadEntry {
-  return { id: newId('q'), profileId, question, answer, askedAt: Date.now(), isSample };
+function newEntry(profileId: string, question: string, answer: SamvadAnswer, isSample: boolean, id = newId('q')): SamvadEntry {
+  return { id, profileId, question, answer, askedAt: Date.now(), isSample };
 }
 
 function Label({ children }: { children: React.ReactNode }) {
@@ -162,16 +162,21 @@ export default function Samvad() {
       setQ((typed) => typed || question); // give the question back so it can be sent again
       setMessage(text);
     };
+    const requestId = newId('q');
     try {
       let answer: SamvadAnswer;
       if (live) {
-        const r = await askSamvad({ profile, question, lang, earlier: history });
-        if (!r.ok) return failed(t(r.reason === 'limit' ? 'samvad.limit' : 'samvad.failed'));
+        const r = await askSamvad({ requestId, profile, question, lang, earlier: history });
+        if (!r.ok) {
+          // The server knows better than this screen: read the balance, or the ended session, again.
+          if (r.reason === 'empty' || r.reason === 'signedOut') dispatch({ type: 'tick', now });
+          return failed(t(r.reason === 'limit' ? 'samvad.limit' : r.reason === 'empty' ? 'samvad.empty' : 'samvad.failed'));
+        }
         answer = r.answer;
       } else {
         answer = await services.explanation.answer(question, services.rules.findings(chart, day), lang);
       }
-      const entry = newEntry(profile.id, question, answer, !live);
+      const entry = newEntry(profile.id, question, answer, !live, requestId);
       dispatch({ type: 'samvadAnswered', now: entry.askedAt, entry });
     } catch {
       failed(t('samvad.failed'));

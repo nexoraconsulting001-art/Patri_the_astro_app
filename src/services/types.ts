@@ -40,7 +40,8 @@ export interface ExplanationService {
 }
 
 export interface AuthService {
-  signIn(provider: AuthProvider): Promise<User>;
+  /** null when the app leaves for the provider's own screen and comes back signed in. */
+  signIn(provider: AuthProvider): Promise<User | null>;
   signOut(): Promise<void>;
 }
 

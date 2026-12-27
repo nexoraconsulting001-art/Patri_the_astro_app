@@ -1,11 +1,11 @@
-import { Redirect } from 'expo-router';
+import { Redirect, useLocalSearchParams } from 'expo-router';
 import React from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { Figure } from '@/components/Figure';
 import { LanguageToggle } from '@/components/LanguageToggle';
 import { Loading } from '@/components/Loading';
-import { Backdrop, Body, Button } from '@/components/ui';
-import { APP_NAME, getFeatureFlags } from '@/config/features';
+import { Backdrop, Body, Button, styles } from '@/components/ui';
+import { ACCOUNTS_ON, APP_NAME, getFeatureFlags } from '@/config/features';
 import type { AuthProvider } from '@/domain/types';
 import { services } from '@/services';
 import { useStore } from '@/state/AppStore';
@@ -15,13 +15,14 @@ import { colors, fonts, MAX_CONTENT_WIDTH, radius, shadow } from '@/theme';
 export default function SignIn() {
   const { state, dispatch, hydrated, t } = useStore();
   const flags = getFeatureFlags();
+  const { error } = useLocalSearchParams<{ error?: string }>();
   if (!hydrated) return <Loading />;
   if (hasCompletedSignup(state)) return <Redirect href="/today" />;
   if (isSignedIn(state)) return <Redirect href="/birth-details" />;
 
   const go = async (p: AuthProvider) => {
     const user = await services.auth.signIn(p);
-    dispatch({ type: 'signedIn', user });
+    if (user) dispatch({ type: 'signedIn', user });
   };
 
   return (
@@ -45,6 +46,11 @@ export default function SignIn() {
           <View style={{ width: '100%', maxWidth: MAX_CONTENT_WIDTH, alignSelf: 'center' }}>
             <Text accessibilityRole="header" style={{ fontFamily: fonts.display, fontSize: 28, lineHeight: 38, color: colors.ink, marginBottom: 10 }}>{t('app.tagline')}</Text>
             <Body style={{ marginBottom: 18 }}>{t('app.sub')}</Body>
+            {error ? (
+              <Text style={[styles.error, { marginBottom: 10 }]} testID="signin-error" accessibilityLiveRegion="polite">
+                {t(error === 'cancelled' ? 'signin.cancelled' : 'signin.failed')}
+              </Text>
+            ) : null}
             {flags.googleSignIn ? (
               <Pressable
                 testID="signin-google"
@@ -61,9 +67,11 @@ export default function SignIn() {
             <Body muted style={{ textAlign: 'center', fontSize: 12, marginTop: 6 }}>
               {t('signin.terms')}
             </Body>
-            <Body muted style={{ textAlign: 'center', fontSize: 12, marginTop: 2 }} testID="signin-standin-note">
-              {t('signin.standin')}
-            </Body>
+            {ACCOUNTS_ON ? null : (
+              <Body muted style={{ textAlign: 'center', fontSize: 12, marginTop: 2 }} testID="signin-standin-note">
+                {t('signin.standin')}
+              </Body>
+            )}
           </View>
         </View>
       </ScrollView>

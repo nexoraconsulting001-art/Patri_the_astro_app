@@ -1,9 +1,9 @@
 import { Redirect, useRouter } from 'expo-router';
-import React from 'react';
+import React, { useState } from 'react';
 import { BirthFormView, birthFromForm, newId } from '@/components/BirthFormView';
 import { Loading } from '@/components/Loading';
 import { Text, View } from 'react-native';
-import { Body, Screen } from '@/components/ui';
+import { Body, Screen, styles } from '@/components/ui';
 import { colors, fonts } from '@/theme';
 import { useStore } from '@/state/AppStore';
 import { hasCompletedSignup } from '@/state/model';
@@ -11,6 +11,7 @@ import { hasCompletedSignup } from '@/state/model';
 export default function BirthDetails() {
   const { state, dispatch, hydrated, t } = useStore();
   const router = useRouter();
+  const [failed, setFailed] = useState(false);
   if (!hydrated) return <Loading />;
   if (!state.user) return <Redirect href="/sign-in" />;
   if (hasCompletedSignup(state)) return <Redirect href="/today" />;
@@ -34,8 +35,10 @@ export default function BirthDetails() {
       <BirthFormView
         showMobile
         submitLabel={t('birth.submit')}
-        onSubmit={(f) => {
-          dispatch({
+        initialName={user.name}
+        onSubmit={async (f) => {
+          setFailed(false);
+          const saved = await dispatch({
             type: 'completeSignup',
             name: f.name.trim(),
             mobile: f.mobile.trim() || null,
@@ -49,9 +52,11 @@ export default function BirthDetails() {
               birth: birthFromForm(f),
             },
           });
-          router.replace('/today');
+          if (saved) router.replace('/today');
+          else setFailed(true);
         }}
       />
+      {failed ? <Text style={styles.error} testID="signup-error" accessibilityLiveRegion="polite">{t('account.notSaved')}</Text> : null}
       <Body muted style={{ textAlign: 'center', marginTop: 8 }}>
         {t('birth.welcome')}
       </Body>

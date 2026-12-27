@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
-import type { Gender, Relation } from '@/domain/types';
+import type { Gender, Profile, Relation } from '@/domain/types';
 import { toDateString } from '@/domain/dateFormat';
 import { hasErrors, validateBirthForm, type BirthErrors, type BirthForm } from '@/domain/validation';
 import { useStore } from '@/state/AppStore';
@@ -12,24 +12,37 @@ import { Body, Button, Chip, Field, Row, styles } from './ui';
 const RELATIONS: Relation[] = ['father', 'mother', 'partner', 'child', 'sibling', 'other'];
 
 export function BirthFormView({
-  submitLabel, onSubmit, showMobile, showRelation,
+  submitLabel, onSubmit, showMobile, showRelation, initial, initialName = '',
 }: {
   submitLabel: string;
-  onSubmit: (form: BirthForm) => void;
+  /** The button waits for this to finish, so one press saves once. */
+  onSubmit: (form: BirthForm) => void | Promise<void>;
   showMobile?: boolean;
   showRelation?: boolean;
+  /** Fills the form to edit a saved profile */
+  initial?: Profile;
+  initialName?: string;
 }) {
   const { t } = useStore();
-  const [f, setF] = useState<BirthForm>({ name: '', mobile: '', date: '', time: '', timeUnknown: false, place: '', placeId: null, lat: null, lon: null, timeZone: null, gender: '', relation: showRelation ? 'other' : 'self' });
+  const [f, setF] = useState<BirthForm>(() => initial
+    ? { ...initial.birth, name: initial.name, mobile: '', time: initial.birth.time ?? '', gender: initial.gender, relation: initial.relation }
+    : { name: initialName, mobile: '', date: '', time: '', timeUnknown: false, place: '', placeId: null, lat: null, lon: null, timeZone: null, gender: '', relation: showRelation ? 'other' : 'self' });
+  const [busy, setBusy] = useState(false);
   const [errors, setErrors] = useState<BirthErrors>({});
   const [today] = useState(() => toDateString(new Date()));
   const set = (patch: Partial<BirthForm>) => setF((x) => ({ ...x, ...patch }));
   const err = (k: keyof BirthErrors) => (errors[k] ? t(errors[k]!) : undefined);
 
-  const submit = () => {
+  const submit = async () => {
     const e = validateBirthForm(f);
     setErrors(e);
-    if (!hasErrors(e)) onSubmit(f);
+    if (hasErrors(e)) return;
+    setBusy(true);
+    try {
+      await onSubmit(f);
+    } finally {
+      setBusy(false);
+    }
   };
 
   return (
@@ -127,7 +140,7 @@ export function BirthFormView({
           </Text>
         ) : null}
       </View>
-      <Button label={submitLabel} testID="birth-submit" onPress={submit} />
+      <Button label={submitLabel} testID="birth-submit" disabled={busy} onPress={submit} />
     </View>
   );
 }
