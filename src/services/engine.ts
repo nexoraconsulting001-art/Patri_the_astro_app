@@ -73,3 +73,22 @@ export async function fetchMilan(a: Profile, b: Profile, base: string = ENGINE_U
   if (!canCalculate(a) || !canCalculate(b)) return null;
   return post<MilanResult>('/milan', { a, b }, base, fetcher);
 }
+
+type Text2 = { en: string; hi: string };
+
+/** One free calculator's answer (engine/patri_engine/calculators.py). */
+export interface CalcResult {
+  slug: string;
+  lines: { label: Text2; value: Text2 }[];
+  notes: Text2[];
+  isSample: false;
+}
+
+/** Numerology needs only the birth date; every other calculator needs the place. Milan needs a partner. */
+export async function fetchCalc(
+  slug: string, profile: Profile, partner: Profile | null = null, base: string = ENGINE_URL, fetcher: typeof fetch = fetch,
+): Promise<CalcResult | null> {
+  if (slug === 'numerology' ? !profile.birth.date : !canCalculate(profile)) return null;
+  if (slug === 'kundli-milan' && !canCalculate(partner)) return null;
+  return post<CalcResult>(`/calc/${encodeURIComponent(slug)}`, { profile, partner }, base, fetcher);
+}

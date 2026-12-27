@@ -6,11 +6,16 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
 
+import numpy as np
+from skyfield.framelib import ecliptic_frame
+from skyfield.nutationlib import iau2000a_radians, mean_obliquity
+from skyfield.precessionlib import compute_precession
+
 from . import ayanamsa as _ay
 from .chart import compute_positions_at, skyfield_time
-from .ephemeris import timescale
+from .ephemeris import ephemeris, timescale
 from .kundli import house_from
-from .positions import tropical_longitude
+from .positions import BODIES, tropical_longitude
 from .zodiac import sign_index
 
 
@@ -63,6 +68,18 @@ def _saturn_sign(t) -> int:
     return sign_index(tropical_longitude(t, "saturn") - _ay.lahiri_true(t))
 
 
+def _saturn_signs(t) -> np.ndarray:
+    """Sidereal Saturn sign for an array of times (same formulas as _saturn_sign)."""
+    eph = ephemeris()
+    _lat, lon, _d = eph["earth"].at(t).observe(eph[BODIES["saturn"]]).apparent().frame_latlon(ecliptic_frame)
+    w = np.einsum("ijn,j->in", compute_precession(t.tdb), _ay._EQUINOX_T0_IN_J2000)
+    eps = np.radians(mean_obliquity(t.tdb) / 3600.0)
+    mean = _ay.LAHIRI_AT_T0_DEG + np.degrees(np.arctan2(w[1] * np.cos(eps) + w[2] * np.sin(eps), w[0]))
+    dpsi, _ = iau2000a_radians(t)
+    sid = (lon.degrees - mean - np.degrees(dpsi)) % 360.0
+    return (sid // 30).astype(int)
+
+
 def saturn_ingresses(start: datetime, end: datetime) -> list[tuple[datetime, int]]:
     """[(time, new_sign)] whenever sidereal Saturn changes sign, including
     retrograde re-entries. Times accurate to about a minute."""
@@ -71,9 +88,14 @@ def saturn_ingresses(start: datetime, end: datetime) -> list[tuple[datetime, int
     t_end = skyfield_time(end)
     step = 2.0  # days; Saturn never crosses and recrosses a sign edge faster
     out = []
+    # Coarse scan in one vectorised ephemeris call; each change is refined below.
+    grid = np.append(np.arange(t.tt, t_end.tt, step), t_end.tt)
+    signs = _saturn_signs(ts.tt_jd(grid))
     s_prev = _saturn_sign(t)
-    while t.tt < t_end.tt:
-        nxt = ts.tt_jd(min(t.tt + step, t_end.tt))
+    for i in range(1, len(grid)):
+        if signs[i] == signs[i - 1] and signs[i] == s_prev:
+            continue
+        t, nxt = ts.tt_jd(grid[i - 1]), ts.tt_jd(grid[i])
         s = _saturn_sign(nxt)
         if s != s_prev:
             lo, hi = t, nxt
@@ -87,7 +109,6 @@ def saturn_ingresses(start: datetime, end: datetime) -> list[tuple[datetime, int
                     break
             out.append((hi.utc_datetime(), s))
             s_prev = s
-        t = nxt
     return out
 
 

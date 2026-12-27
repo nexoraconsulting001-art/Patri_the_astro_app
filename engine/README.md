@@ -150,7 +150,17 @@ The app's verse library (`src/data/verses.generated.json`) is exported from
 stale. In Docker the engine runs as the `engine` service behind nginx at
 `/api/`, and the web build uses it when `EXPO_PUBLIC_ENGINE_URL` is set
 (docker-compose sets `/api`). Without it the app keeps its sample data.
-Samvad answers and the free calculators still use sample data.
+Samvad answers still use sample data.
+
+## Step 11: free calculators
+
+`patri_engine/calculators.py`, `POST /api/calc/{slug} {profile, partner?}`:
+free-kundli, kundli-milan, mangal-dosha, sade-sati (next 25 years), dasha,
+nakshatra, lagna, moon-sign and numerology (mulank and bhagyank only; noted as
+outside classical Jyotish). Every answer is a list of labelled facts in English
+and Hindi plus notes where traditions differ; no predictions. The Saturn
+ingress search now scans in one vectorised ephemeris call (about 8x faster,
+same results, tested against the exact scalar sign).
 
 ## Run the tests
 

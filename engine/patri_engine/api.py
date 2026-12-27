@@ -200,6 +200,11 @@ def create_app():
     def milan(a: dict = Body(...), b: dict = Body(...)):
         return guard(milan_json, a, b)
 
+    @api.post("/api/calc/{slug}")
+    def calc(slug: str, profile: dict = Body(...), partner: dict | None = Body(default=None)):
+        from .calculators import calc_json
+        return guard(calc_json, slug, profile, partner)
+
     return api
 
 
