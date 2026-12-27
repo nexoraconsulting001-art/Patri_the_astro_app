@@ -33,7 +33,7 @@ export interface RulesService {
 }
 
 export interface ExplanationService {
-  /** Samvad: reading and timing from the findings, then one library verse and one guidance line. */
+  /** Samvad on the sample build (no engine): a sample reading, then one Gita and one Ramayana verse and one step. */
   answer(question: string, findings: Finding[], lang: Language): Promise<SamvadAnswer>;
   /** Aaj ka Rashifal guidance: one Ramayana and one Gita verse chosen by the verse selector. */
   dailyGuidance(input: { profileId: string; day: string; findings: Finding[]; recentVerseIds: string[] }): DailyGuidance;

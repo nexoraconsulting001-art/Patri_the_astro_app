@@ -1,3 +1,4 @@
+import { findVerse } from '@/data/verses';
 import type { Profile } from '@/domain/types';
 import { placeholderCalculation, placeholderExplanation, placeholderPayment, placeholderRules } from '../placeholder';
 
@@ -45,20 +46,21 @@ describe('placeholder services (P1-14: always marked as sample)', () => {
     expect(g.aajKaMarg.hi).toMatch(/[ऀ-ॿ]/);
     expect(placeholderExplanation.dailyGuidance(input)).toEqual(g);
   });
-  it('P6-10 a Samvad answer has the reading and timing first, then exactly one verse and one guidance line', async () => {
+  it('P6-10 a Samvad answer has the reading and timing first, then one Gita and one Ramayana verse and one step', async () => {
     const findings = placeholderRules.findings(placeholderCalculation.chart(a), '2026-12-16');
     const r = await placeholderExplanation.answer('Will I find a better job this year?', findings, 'en');
     expect(r.headline.length).toBeGreaterThan(0);
     expect(r.reading.length).toBeGreaterThan(0);
-    expect(r.timing).toMatch(/^Window: \d{4}-\d{2}-\d{2} to \d{4}-\d{2}-\d{2}$/);
-    expect(r.verse.tags.lifeAreas).toContain('career');
-    expect(typeof r.guidance).toBe('string');
-    // No verse text other than the one library verse appears in the answer.
-    const text = [r.headline, r.reading, r.timing, r.verseWhy, r.guidance, ...r.points].join(' ');
+    expect(r.window?.from).toMatch(/^\d{4}-/);
+    expect(findVerse(r.gita!.id)?.source).toBe('gita');
+    expect(findVerse(r.ramayana!.id)?.source).toBe('ramayana');
+    expect(findVerse(r.gita!.id)?.tags.lifeAreas).toContain('career');
+    expect(r.step.length).toBeGreaterThan(0);
+    // Verse text is never part of the answer: the screen reads it from the library in the answer.
+    const text = [r.headline, r.reading, r.gita!.why, r.ramayana!.why, r.step, ...r.points].join(' ');
     expect(text).not.toMatch(/[।॥]/);
     const hi = await placeholderExplanation.answer('मेरी शादी कब होगी?', findings, 'hi');
-    expect(hi.verse.tags.lifeAreas).toContain('marriage');
-    expect(hi.timing).toMatch(/^समय:/);
+    expect(hi.headline).toMatch(/[ऀ-ॿ]/);
   });
   it('findings carry verse-library triggers and a dasha window', () => {
     const f = placeholderRules.findings(placeholderCalculation.chart(a), '2026-12-16');

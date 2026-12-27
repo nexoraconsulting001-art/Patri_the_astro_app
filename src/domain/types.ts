@@ -190,18 +190,34 @@ export interface DailyGuidance {
   isSample: boolean;
 }
 
-/** A Samvad answer: the chart reading and timing come first, then exactly one library verse and one guidance line (P6-10). */
+/** A verse beside a Samvad answer: the text and meaning come from the library by id. */
+export interface SamvadVerse {
+  id: string;
+  /** How this verse's teaching applies to the question */
+  why: string;
+}
+
+/**
+ * One Samvad reply. An `answer` has the chart reading first, then one Gita and
+ * one Ramayana verse and one step for today. `care` (someone may be at risk)
+ * and `redirect` (not a question for Samvad) carry only `reading`.
+ */
 export interface SamvadAnswer {
-  question: string;
+  kind: 'answer' | 'care' | 'redirect';
   headline: string;
   reading: string;
-  /** Short grounds: placements, dasha with its time window, advice */
+  /** The placements and periods the reading rests on */
   points: string[];
-  timing: string;
-  verse: Verse;
-  verseWhy: string;
-  guidance: string;
-  isSample: boolean;
+  /** Dasha period that frames the answer, from the calculation */
+  window: { from: string; to: string; maha: Graha; antar: Graha | null } | null;
+  gita: SamvadVerse | null;
+  ramayana: SamvadVerse | null;
+  step: string;
+  followUps: string[];
+  /** Whether this reply costs one question */
+  charge: boolean;
+  /** template: built from the rules because Claude was not available */
+  source: 'ai' | 'template' | 'fixed' | 'sample';
 }
 
 export interface Sankalp {

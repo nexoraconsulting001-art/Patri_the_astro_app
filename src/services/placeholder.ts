@@ -8,6 +8,7 @@ import type {
   Chart, ChartTrigger, DailyGuidance, DashaPeriod, Graha, GrahaPosition, LifeArea, MilanResult, Panchang, Profile, Rashifal, SamvadAnswer, User,
 } from '@/domain/types';
 import { SERVE_PENDING_SAMPLE_VERSES } from '@/config/features';
+import { SUGGESTED_QUESTIONS } from '@/data/catalog';
 import { SAMPLE_VERSES } from '@/data/verses';
 import { lifeAreaOfQuestion, selectVerse } from '@/domain/verseLibrary';
 import type {
@@ -202,28 +203,34 @@ const SAMPLE_HEADLINES: Record<LifeArea, { en: string; hi: string }> = {
   property: { en: 'Prepare now; decide when the window opens.', hi: 'अभी तैयारी करें; समय आने पर निर्णय लें।' },
 };
 
+/** The sample dasha finding reads "Saturn–Venus dasha (sample)". */
+const chartLord = (f: Finding) => f.text.en.split('–')[0] as Graha;
+
 export const placeholderExplanation: ExplanationService = {
   async answer(question: string, findings: Finding[], lang): Promise<SamvadAnswer> {
     const area = lifeAreaOfQuestion(question);
     const triggers = findings.flatMap((f) => f.triggers);
-    const verse = selectVerse(SAMPLE_VERSES, { lifeArea: area, triggers, seed: question }, { allowPending: SERVE_PENDING_SAMPLE_VERSES });
-    if (!verse) throw new Error('No servable verse in the library');
+    const opts = { allowPending: SERVE_PENDING_SAMPLE_VERSES };
+    const gita = selectVerse(SAMPLE_VERSES, { source: 'gita', lifeArea: area, triggers, seed: question }, opts);
+    const ramayana = selectVerse(SAMPLE_VERSES, { source: 'ramayana', lifeArea: area, triggers, seed: question }, opts);
+    if (!gita || !ramayana) throw new Error('No servable verse in the library');
     const dasha = findings.find((f) => f.window);
-    const w = dasha?.window;
-    const note = noteFor(verse.id);
     const hi = lang === 'hi';
+    const why = (id: string) => (hi ? `इस उत्तर के लिए सीख: ${noteFor(id).teaching.hi}।` : `The teaching for this answer: ${noteFor(id).teaching.en}.`);
     return {
-      question,
+      kind: 'answer',
       headline: SAMPLE_HEADLINES[area][lang],
       reading: hi
-        ? 'नमूना उत्तर। असली उत्तर चरण 4 में आपकी कुंडली के नियमों से बनेगा: भाव, ग्रह और दशा।'
-        : 'Sample answer. The real reading comes from your chart rules in Phase 4: houses, planets and dasha.',
+        ? 'नमूना उत्तर। असली उत्तर आपकी कुंडली के भाव, ग्रह और दशा से बनता है।'
+        : 'Sample answer. The real reading comes from the houses, planets and dasha of your chart.',
       points: findings.map((f) => f.text[lang]),
-      timing: w ? (hi ? `समय: ${w.from} से ${w.to} तक` : `Window: ${w.from} to ${w.to}`) : '',
-      verse,
-      verseWhy: hi ? `इस उत्तर के लिए सीख: ${note.teaching.hi}।` : `The teaching for this answer: ${note.teaching.en}.`,
-      guidance: note.marg[lang],
-      isSample: true,
+      window: dasha?.window ? { ...dasha.window, maha: chartLord(dasha), antar: null } : null,
+      gita: { id: gita.id, why: why(gita.id) },
+      ramayana: { id: ramayana.id, why: why(ramayana.id) },
+      step: noteFor(gita.id).marg[lang],
+      followUps: SUGGESTED_QUESTIONS.filter((s) => s[lang] !== question).slice(0, 2).map((s) => s[lang]),
+      charge: true,
+      source: 'sample',
     };
   },
 

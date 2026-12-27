@@ -3,6 +3,7 @@
 import json
 import re
 from datetime import date, datetime, time, timezone
+from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
@@ -10,7 +11,7 @@ import pytest
 from patri_engine import BirthInput, limits
 from patri_engine.ai import Sentence
 from patri_engine.samvad import (
-    CARE_TEXT, QuestionLimit, SCHEMA, answer, build_request, canon, check_text, check_why, gather, library_prompt,
+    CARE, CARE_TEXT, QuestionLimit, SCHEMA, answer, build_request, canon, check_text, check_why, gather, library_prompt,
 )
 from patri_engine.verses import load_verses
 
@@ -161,6 +162,11 @@ def test_self_harm_gets_help_before_anything_else(q, monkeypatch):
     monkeypatch.setenv("PATRI_SAMVAD_IP_HOURLY", "0")
     r, client = ask(GOOD, q=q)
     assert r["kind"] == "care" and "14416" in r["reading"] and not r["charge"] and not client.calls
+
+
+def test_the_app_has_the_same_self_harm_check():
+    app = (Path(__file__).resolve().parents[2] / "src" / "domain" / "care.ts").read_text(encoding="utf-8")
+    assert f"String.raw`{CARE.pattern}`" in app and CARE_TEXT["en"] in app and CARE_TEXT["hi"] in app
 
 
 @pytest.mark.parametrize("q", [Q, "When will I get married?", "How do I end my loan?", "मेरा जीवन कब सुधरेगा?", "Should I live abroad?"])

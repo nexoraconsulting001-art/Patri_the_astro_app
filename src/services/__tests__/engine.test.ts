@@ -1,7 +1,7 @@
 import { LIBRARY_VERSES, findVerse } from '@/data/verses';
-import type { Profile } from '@/domain/types';
+import type { Profile, SamvadAnswer, SamvadEntry } from '@/domain/types';
 import { importLibrary, launchReadiness, validateVerse } from '@/domain/verseLibrary';
-import { canCalculate, engineEnabled, fetchCalc, fetchChart, fetchMilan, fetchToday } from '../engine';
+import { askSamvad, canCalculate, engineEnabled, fetchCalc, fetchChart, fetchMilan, fetchToday } from '../engine';
 
 const profile: Profile = {
   id: 'p1', userId: 'u1', name: 'Asha', relation: 'self', gender: 'female',
@@ -55,6 +55,38 @@ describe('engine client', () => {
     const bad = { ...today, guidance: { ...today.guidance, krishnaId: 'gita.99.99' } };
     expect(await fetchToday(profile, '2026-12-23', [], '/api', fakeFetch(bad).f)).toBeNull();
     expect(await fetchMilan(profile, profile, '/api', fakeFetch({}, false).f)).toBeNull();
+  });
+});
+
+describe('askSamvad', () => {
+  const answer: SamvadAnswer = {
+    kind: 'answer', headline: 'H', reading: 'R', points: [], window: null, gita: { id: 'gita.2.47', why: 'w' },
+    ramayana: { id: 'valmiki.4.7.9', why: 'w' }, step: 'S', followUps: [], charge: true, source: 'ai',
+  };
+  const entry = (n: number): SamvadEntry => ({ id: `q${n}`, profileId: 'p1', question: `Q${n}`, answer: { ...answer, headline: `H${n}` }, askedAt: n, isSample: false });
+  const respond = (status: number, body: unknown) => {
+    const sent: { url: string; body: Record<string, unknown> }[] = [];
+    const f = (async (url: string, init: { body: string }) => {
+      sent.push({ url, body: JSON.parse(init.body) });
+      return { ok: status === 200, status, json: async () => body } as Response;
+    }) as unknown as typeof fetch;
+    return { f, sent };
+  };
+
+  it('sends the last three turns oldest first, and no name', async () => {
+    const { f, sent } = respond(200, answer);
+    const r = await askSamvad({ profile, question: 'Next?', lang: 'hi', earlier: [entry(4), entry(3), entry(2), entry(1)] }, '/api', f);
+    expect(r).toEqual({ ok: true, answer });
+    expect(sent[0].url).toBe('/api/samvad');
+    expect(sent[0].body.history).toEqual([{ question: 'Q2', headline: 'H2' }, { question: 'Q3', headline: 'H3' }, { question: 'Q4', headline: 'H4' }]);
+    expect(JSON.stringify(sent[0].body)).not.toContain('Asha');
+  });
+
+  it('says why there is no answer, and never shows a verse the library does not hold', async () => {
+    const ask = (status: number, body: unknown) => askSamvad({ profile, question: 'Q', lang: 'en', earlier: [] }, '/api', respond(status, body).f);
+    expect(await ask(429, {})).toEqual({ ok: false, reason: 'limit' });
+    expect(await ask(500, {})).toEqual({ ok: false, reason: 'failed' });
+    expect(await ask(200, { ...answer, gita: { id: 'gita.99.1', why: '' } })).toEqual({ ok: false, reason: 'failed' });
   });
 });
 
