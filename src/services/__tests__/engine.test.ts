@@ -1,7 +1,7 @@
 import { LIBRARY_VERSES, findVerse } from '@/data/verses';
 import type { Profile } from '@/domain/types';
 import { importLibrary, launchReadiness, validateVerse } from '@/domain/verseLibrary';
-import { canCalculate, engineEnabled, fetchChart, fetchMilan, fetchToday } from '../engine';
+import { canCalculate, engineEnabled, fetchCalc, fetchChart, fetchMilan, fetchToday } from '../engine';
 
 const profile: Profile = {
   id: 'p1', userId: 'u1', name: 'Asha', relation: 'self', gender: 'female',
@@ -74,5 +74,17 @@ describe('launch library from the engine', () => {
   it('finds library and sample verses by id', () => {
     expect(findVerse('gita.2.47')?.source).toBe('gita');
     expect(findVerse('gita-2-47')?.source).toBe('gita');
+  });
+
+  it('posts calculators to /calc/<slug> and checks what each needs', async () => {
+    const calc = { slug: 'nakshatra', lines: [{ label: { en: 'Birth nakshatra', hi: 'जन्म नक्षत्र' }, value: { en: 'Rohini', hi: 'रोहिणी' } }], notes: [], isSample: false };
+    const { f, calls } = fakeFetch(calc);
+    expect(await fetchCalc('nakshatra', profile, null, '/api', f)).toEqual(calc);
+    expect(calls[0].url).toBe('/api/calc/nakshatra');
+    const noPlace = { ...profile, birth: { ...profile.birth, lat: null, lon: null, timeZone: null } };
+    expect(await fetchCalc('lagna', noPlace, null, '/api', f)).toBeNull();
+    expect(await fetchCalc('numerology', noPlace, null, '/api', f)).toEqual(calc);
+    expect(await fetchCalc('kundli-milan', profile, null, '/api', f)).toBeNull();
+    expect(calls).toHaveLength(2);
   });
 });

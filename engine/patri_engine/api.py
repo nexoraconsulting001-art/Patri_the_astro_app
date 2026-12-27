@@ -225,6 +225,11 @@ def create_app():
         except QuestionLimit as e:
             raise HTTPException(status_code=429, detail="too many questions for now") from e
 
+    @api.post("/api/calc/{slug}")
+    def calc(slug: str, profile: dict = Body(...), partner: dict | None = Body(default=None)):
+        from .calculators import calc_json
+        return guard(calc_json, slug, profile, partner)
+
     return api
 
 

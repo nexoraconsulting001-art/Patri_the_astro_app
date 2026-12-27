@@ -150,7 +150,39 @@ The app's verse library (`src/data/verses.generated.json`) is exported from
 stale. In Docker the engine runs as the `engine` service behind nginx at
 `/api/`, and the web build uses it when `EXPO_PUBLIC_ENGINE_URL` is set
 (docker-compose sets `/api`). Without it the app keeps its sample data.
-Samvad answers and the free calculators still use sample data.
+
+## Step 11: free calculators
+
+`patri_engine/calculators.py`, `POST /api/calc/{slug} {profile, partner?}`:
+free-kundli, kundli-milan, mangal-dosha, sade-sati (next 25 years), dasha,
+nakshatra, lagna, moon-sign and numerology (mulank and bhagyank only; noted as
+outside classical Jyotish). Every answer is a list of labelled facts in English
+and Hindi plus notes where traditions differ; no predictions. The Saturn
+ingress search now scans in one vectorised ephemeris call (about 8x faster,
+same results, tested against the exact scalar sign).
+
+## Step 12: Samvad answers
+
+`POST /api/samvad {profile, question, lang, history, recentVerseIds}` (`samvad.py`)
+answers one question in English or Hindi:
+
+- `headline`, `reading`, `points` (the facts it rests on) and `window` (dasha
+  dates from the calculation), one Gita and one Ramayana verse id with a note on
+  how it applies, `step` for today, `followUps`, and `charge`: whether the
+  answer costs a credit.
+- New facts for questions: the lord of each house and where it sits, and the
+  next five antardashas. With an unknown birth time there are no houses, no
+  lagna-based yogas and no dasha dates.
+- Claude picks verse ids from the checked library; the app shows the text and
+  meaning. Name, birth date, time and place are never sent to Claude.
+- The checker also covers Hindi, month-and-year dates, terms such as "aspect",
+  people who are not in the verse, and quoting. A failed draft is sent back once
+  with its problems; then the answer is built from the rules
+  (`source: "template"`, no credit).
+- Messages about self-harm get a fixed reply with Tele-MANAS (14416) and 112,
+  before any limit. Off-topic questions get a short redirect. Both are free.
+- Limits (`limits.py`, settings in `.env`): Claude calls a day in total, and
+  questions per address. They reset if the container is recreated.
 
 ## Run the tests
 

@@ -11,6 +11,7 @@ Step 6: AI layer (Claude) with a grounding checker and template fallback.
 Step 8: launch verse library (50 verses).
 Step 9: Aaj ka Rashifal (daily reading).
 Step 10: HTTP API for the app (patri_engine.api).
+Step 11: free calculators (patri_engine.calculators, POST /api/calc/{slug}).
 """
 
 from .chart import BirthInput, compute_birth_chart, compute_positions_at
