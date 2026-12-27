@@ -16,6 +16,7 @@ Settings (server environment):
 from __future__ import annotations
 
 import json
+import logging
 import os
 import re
 from dataclasses import dataclass, field
@@ -24,6 +25,8 @@ from .facts import Fact
 from .nakshatra import NAKSHATRAS
 from .rules import BANNED, Rule
 from .zodiac import SIGNS
+
+log = logging.getLogger("patri.ai")
 
 DEFAULT_MODEL = "claude-opus-5-6"
 DEFAULT_EFFORT = "medium"
@@ -197,34 +200,50 @@ def _client():
     return anthropic.Anthropic()
 
 
-def ask(question: str, facts: dict[str, Fact], rules: list[Rule], client=None) -> Answer:
-    """Claude's grounded answer, or the template answer with the reason it was used."""
+def call_model(req: dict, client=None) -> tuple[dict | None, str | None, str | None]:
+    """One request. Returns (parsed JSON, model that answered, None) or (None, None, reason)."""
     if client is None:
         if not os.environ.get("ANTHROPIC_API_KEY"):
-            return template_answer(rules, "no_api_key")
+            return None, None, "no_api_key"
         client = _client()
     import anthropic
 
-    req = build_request(question, facts, rules)
     try:
         resp = client.beta.messages.create(**req)
     except anthropic.RateLimitError:
-        return template_answer(rules, "rate_limited")
+        return None, None, "rate_limited"
     except anthropic.APIStatusError as e:
-        return template_answer(rules, f"api_error_{e.status_code}")
+        return None, None, f"api_error_{e.status_code}"
     except anthropic.APIConnectionError:
-        return template_answer(rules, "connection_error")
+        return None, None, "connection_error"
+    usage = getattr(resp, "usage", None)
+    if usage is not None:
+        log.info("claude model=%s stop=%s input=%s cache_read=%s output=%s", getattr(resp, "model", None), resp.stop_reason,
+                 usage.input_tokens, usage.cache_read_input_tokens, usage.output_tokens)
     if resp.stop_reason != "end_turn":
-        return template_answer(rules, f"stop_{resp.stop_reason}")
+        return None, None, f"stop_{resp.stop_reason}"
     texts = [b.text for b in resp.content if getattr(b, "type", None) == "text"]
     try:
         data = json.loads(texts[-1])
+    except (IndexError, ValueError):
+        return None, None, "bad_json"
+    if not isinstance(data, dict):
+        return None, None, "bad_json"
+    return data, getattr(resp, "model", req["model"]), None
+
+
+def ask(question: str, facts: dict[str, Fact], rules: list[Rule], client=None) -> Answer:
+    """Claude's grounded answer, or the template answer with the reason it was used."""
+    data, model, reason = call_model(build_request(question, facts, rules), client)
+    if data is None:
+        return template_answer(rules, reason)
+    try:
         sentences = [Sentence(str(s["text"]).strip(), tuple(s["cites"])) for s in data["sentences"]]
-    except (IndexError, KeyError, TypeError, ValueError):
+    except (KeyError, TypeError):
         return template_answer(rules, "bad_json")
     problems = check(sentences, facts, rules)
     if problems:
         ans = template_answer(rules, "checker")
         ans.problems = problems
         return ans
-    return Answer(sentences, "ai", model=getattr(resp, "model", req["model"]))
+    return Answer(sentences, "ai", model=model)
