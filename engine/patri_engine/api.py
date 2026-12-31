@@ -146,21 +146,41 @@ def today_json(profile: dict, day: date, recent_verse_ids: list[str] | None = No
     }
 
 
+CANCEL_TEXT = {
+    "same_sign_different_nakshatra": "both Moons are in the same sign but in different nakshatras",
+    "same_nakshatra_different_sign": "both Moons are in the same nakshatra but in different signs",
+    "sign_lords_same_or_friends": "the lords of the two Moon signs are the same planet or friends of each other",
+}
+
+
+def milan_note(m) -> str:
+    """One short note: which dosha is present, whether a classical rule cancels it, and why."""
+    parts = []
+    for dosha, present in (("Nadi", m.nadi_dosha), ("Bhakoot", m.bhakoot_dosha)):
+        if not present:
+            continue
+        why = [c for c in m.cancellations if c["dosha"] == dosha.lower()]
+        if why:
+            reasons = "; ".join(f"{CANCEL_TEXT[c['rule']]} ({c['source']})" for c in why)
+            parts.append(f"{dosha} dosha is present, but it is cancelled because {reasons}.")
+        else:
+            parts.append(f"{dosha} dosha is present.")
+    if not parts:
+        return "No Nadi or Bhakoot dosha."
+    return " ".join(parts) + " The score out of 36 still counts it as 0 points: cancellations are noted, not added back."
+
+
 def milan_json(a: dict, b: dict) -> dict:
     ka = compute_kundli(birth_input(a)[0])
     kb = compute_kundli(birth_input(b)[0])
     # Ashtakoota is asymmetric (groom and bride); without that, the first person counts as groom.
     groom, bride = (kb, ka) if (a.get("gender") == "female" and b.get("gender") == "male") else (ka, kb)
     m = ashtakoota(groom.graha("moon").longitude, bride.graha("moon").longitude)
-    note = m.note
-    if m.nadi_dosha:
-        note = "Nadi dosha is present. " + note
-    if m.bhakoot_dosha:
-        note = "Bhakoot dosha is present. " + note
+    note = milan_note(m)
     return {
         "aProfileId": a.get("id", ""), "bProfileId": b.get("id", ""), "total": m.total, "max": 36,
         "parts": [{"name": KOOTA_NAMES[x.name], "score": x.score, "max": x.max_score} for x in m.kootas],
-        "note": note, "isSample": False,
+        "note": note, "cancellations": m.cancellations, "isSample": False,
     }
 
 

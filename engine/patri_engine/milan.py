@@ -118,9 +118,35 @@ class MilanResult:
     convention: str
     unverified: list[str]
     note: str
+    cancellations: list[dict]
 
     def to_dict(self):
         return asdict(self)
+
+
+def _mutual_friends(a: str, b: str) -> bool:
+    return a == b or (relationship(a, b) == "friend" and relationship(b, a) == "friend")
+
+
+def dosha_cancellations(gs: int, bs: int, gn: int, bn: int, nadi_dosha: bool, bhakoot_dosha: bool) -> list[dict]:
+    """Classical rules under which a Nadi or Bhakoot dosha is said to be cancelled.
+
+    They are reported, not added to the score: like Drik Panchang, the score out of 36
+    is the plain Ashtakoota total. Only rules that the sources state the same way are used;
+    the lists of exempt nakshatras differ between texts and are left out.
+    """
+    out = []
+    gl, bl = SIGN_LORDS[gs], SIGN_LORDS[bs]
+    if nadi_dosha:
+        if gs == bs and gn != bn:
+            out.append({"dosha": "nadi", "rule": "same_sign_different_nakshatra", "source": "Jyotirnibandha"})
+        elif gn == bn and gs != bs:
+            out.append({"dosha": "nadi", "rule": "same_nakshatra_different_sign", "source": "Jyotirnibandha"})
+        if _mutual_friends(gl, bl):
+            out.append({"dosha": "nadi", "rule": "sign_lords_same_or_friends", "source": "Muhurta Ganapati"})
+    if bhakoot_dosha and _mutual_friends(gl, bl):
+        out.append({"dosha": "bhakoot", "rule": "sign_lords_same_or_friends", "source": "general rule (Muhurta texts)"})
+    return out
 
 
 def _tara_good(from_nak: int, to_nak: int) -> bool:
@@ -173,4 +199,5 @@ def ashtakoota(groom_moon_lon: float, bride_moon_lon: float) -> MilanResult:
         convention=CONVENTION,
         unverified=list(UNVERIFIED),
         note="Cancellations of Nadi and Bhakoot dosha vary between traditions and are not applied to the score.",
+        cancellations=dosha_cancellations(gs, bs, gn, bn, nadi_same, bhakoot_bad),
     )

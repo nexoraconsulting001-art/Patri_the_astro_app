@@ -179,3 +179,24 @@ def test_tables_match_drik_panchang_where_checked():
         assert YONI[an[girl]][an[boy]] == s, (boy, girl)
     for s, boy, girl in ref["gana"]:
         assert GANA[gg[girl]][gg[boy]] == s, (boy, girl)
+
+
+def test_dosha_cancellations():
+    from patri_engine.milan import dosha_cancellations
+    # Same sign (Aries), different nakshatras with the same nadi: Ashwini (0) and Krittika... use index pairs directly.
+    c = dosha_cancellations(0, 0, 0, 2, True, False)
+    assert {x["rule"] for x in c} == {"same_sign_different_nakshatra", "sign_lords_same_or_friends"}
+    # Same nakshatra (Krittika, 2) across two signs (Aries 0 / Taurus 1): Mars and Venus are not friends.
+    assert [x["rule"] for x in dosha_cancellations(0, 1, 2, 2, True, False)] == ["same_nakshatra_different_sign"]
+    # Bhakoot 6/8 Aries-Scorpio: same lord Mars -> cancelled; Aries-Virgo: Mars/Mercury not friends -> not.
+    assert dosha_cancellations(0, 7, 0, 20, False, True)[0]["dosha"] == "bhakoot"
+    assert dosha_cancellations(0, 5, 0, 12, False, True) == []
+    assert dosha_cancellations(0, 0, 0, 2, False, False) == []
+
+
+def test_milan_note_says_why():
+    from patri_engine.api import milan_note
+    r = ashtakoota(5.0, 20.0)  # both Moons in Aries: Ashwini and Bharani
+    note = milan_note(r)
+    assert ("cancelled" in note) == bool(r.cancellations)
+    assert "out of 36" in note or note == "No Nadi or Bhakoot dosha."
