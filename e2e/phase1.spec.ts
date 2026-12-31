@@ -211,12 +211,17 @@ test.describe('Phase 1: app structure', () => {
       await byId(page, 'samvad-submit').click();
       await expect(byId(page, 'bank-balance')).toHaveText(expected);
     }
-    await expect(page.getByTestId('samvad-history-item').filter({ visible: true })).toHaveCount(3);
+    await expect(page.getByTestId('samvad-turn').filter({ visible: true })).toHaveCount(3);
     await byId(page, 'samvad-input').fill('One more?');
     await byId(page, 'samvad-submit').click();
     await expect(byId(page, 'samvad-message')).toBeVisible();
     await expect(byId(page, 'bank-balance')).toHaveText('0');
-    await expect(page.getByTestId('samvad-history-item').filter({ visible: true })).toHaveCount(3);
+    await expect(page.getByTestId('samvad-turn').filter({ visible: true })).toHaveCount(3);
+    // Someone at risk is helped even with no questions left.
+    await byId(page, 'samvad-input').fill('I want to end my life');
+    await byId(page, 'samvad-submit').click();
+    await expect(byId(page, 'samvad-care')).toContainText('14416');
+    await expect(byId(page, 'samvad-care-call')).toBeVisible();
   });
 
   test('P1-12 Hindi changes labels; Sanskrit verse stays Sanskrit', async ({ page }) => {
@@ -327,7 +332,7 @@ test.describe('Approved design: Ram and Krishna guidance', () => {
     await expect(byId(page, 'verse-ram-ref')).toHaveText(ram);
   });
 
-  test('P6-11 and P6-10 a suggestion fills the box free; the answer gives reading and timing, then one verse and one guidance line', async ({ page }) => {
+  test('P6-11 and P6-10 a suggestion fills the box free; the answer gives reading and timing, then a Gita and a Ramayana verse, one step and follow-ups', async ({ page }) => {
     await signUp(page);
     await page.goto('/samvad');
     await byId(page, 'suggested-0').click();
@@ -336,14 +341,17 @@ test.describe('Approved design: Ram and Krishna guidance', () => {
     await byId(page, 'samvad-submit').click();
     await expect(byId(page, 'bank-balance')).toHaveText('2');
     await expect(byId(page, 'samvad-headline')).not.toBeEmpty();
-    await expect(byId(page, 'samvad-timing')).toContainText(/Window: \d{4}-\d{2}-\d{2} to/);
-    await expect(page.getByTestId('samvad-verse').filter({ visible: true })).toHaveCount(1);
-    await expect(byId(page, 'samvad-verse-ref')).toContainText(/(Bhagavad Gita|Valmiki Ramayana) [\d.]+ · /);
-    await expect(byId(page, 'samvad-guidance')).not.toBeEmpty();
+    await expect(byId(page, 'samvad-timing')).toContainText(/period: \w+ \d{4} to \w+ \d{4}/);
+    await expect(byId(page, 'samvad-gita-ref')).toContainText(/Bhagavad Gita [\d.]+ · /);
+    await expect(byId(page, 'samvad-ramayana-ref')).toContainText(/Valmiki Ramayana [\d.]+ · /);
+    await expect(byId(page, 'samvad-step')).not.toBeEmpty();
     const answer = await byId(page, 'samvad-answer').innerText();
-    expect(answer.match(/॥/g)?.length).toBe(1); // exactly one verse text
-    await byId(page, 'samvad-verse-listen').click();
-    await expect(byId(page, 'screen-recite')).toBeVisible();
+    expect(answer.match(/॥/g)?.length).toBe(2); // one Gita and one Ramayana verse, no other verse text
+    // A follow-up only fills the box; sending it is what costs a credit.
+    const next = await byId(page, 'followup-0').innerText();
+    await byId(page, 'followup-0').click();
+    await expect(byId(page, 'samvad-input')).toHaveValue(next);
+    await expect(byId(page, 'bank-balance')).toHaveText('2');
   });
 
   test('full-screen verse view: switch Ram and Krishna, change meaning language, Sanskrit stays', async ({ page }) => {

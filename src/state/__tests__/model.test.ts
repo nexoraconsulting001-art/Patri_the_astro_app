@@ -1,5 +1,4 @@
-import { SAMPLE_VERSES } from '@/data/verses';
-import type { Profile, SamvadEntry, User } from '@/domain/types';
+import type { Profile, SamvadAnswer, SamvadEntry, User } from '@/domain/types';
 import { activeProfile, canAsk, hasCompletedSignup, initialState, loggedGuidance, migrate, recentGuidanceVerseIds, reducer, sankalpForToday, type AppState } from '../model';
 
 const ist = (s: string) => new Date(`${s}+05:30`).getTime();
@@ -12,6 +11,11 @@ function signedUp(now = ist('2026-12-15T10:00:00')): AppState {
   s = reducer(s, { type: 'completeSignup', profile: self, name: 'Ananya', mobile: null, now });
   return s;
 }
+
+const reply: SamvadAnswer = {
+  kind: 'answer', headline: 'H', reading: 'R', points: [], window: null, gita: { id: 'gita.2.47', why: 'w' },
+  ramayana: { id: 'valmiki.4.7.9', why: 'w' }, step: 'S', followUps: [], charge: true, source: 'ai',
+};
 
 describe('signup flow', () => {
   it('is not complete until birth details are saved', () => {
@@ -48,7 +52,7 @@ describe('P1-09/P1-11 through the reducer', () => {
   it('asking spends one and records history; at zero nothing is recorded', () => {
     let s = signedUp();
     s = { ...s, bank: { ...s.bank!, balance: 1 } };
-    const answer = { question: 'Q?', headline: 'H', reading: 'R', points: [], timing: '', verse: SAMPLE_VERSES[0], verseWhy: '', guidance: 'G', isSample: true };
+    const answer = reply;
     const entry: SamvadEntry = { id: 'q1', profileId: 'p1', question: 'Q?', answer, askedAt: 0, isSample: true };
     s = reducer(s, { type: 'samvadAnswered', entry, now: ist('2026-12-15T12:00:00') });
     expect(s.bank?.balance).toBe(0);
@@ -57,6 +61,21 @@ describe('P1-09/P1-11 through the reducer', () => {
     s = reducer(s, { type: 'samvadAnswered', entry: { ...entry, id: 'q2' }, now: ist('2026-12-15T12:02:00') });
     expect(s.history).toHaveLength(1);
     expect(s.bank?.balance).toBe(0);
+  });
+});
+
+describe('Samvad replies that cost nothing', () => {
+  it('are kept without using a credit', () => {
+    const s0 = signedUp();
+    const entry: SamvadEntry = { id: 'q1', profileId: 'p1', question: 'Q?', answer: { ...reply, charge: false }, askedAt: 0, isSample: false };
+    const s = reducer(s0, { type: 'samvadAnswered', entry, now: ist('2026-12-15T12:00:00') });
+    expect(s.history).toHaveLength(1);
+    expect(s.bank?.balance).toBe(s0.bank?.balance);
+  });
+  it('sample answers saved in the older shape are dropped on load', () => {
+    const old = { id: 'q0', profileId: 'p1', question: 'Q?', answer: { headline: 'H', verse: {} }, askedAt: 0, isSample: true };
+    const entry = { ...old, id: 'q1', answer: reply };
+    expect(migrate({ ...signedUp(), history: [old, entry] })?.history.map((h) => h.id)).toEqual(['q1']);
   });
 });
 

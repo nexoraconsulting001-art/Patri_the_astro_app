@@ -16,6 +16,11 @@ from __future__ import annotations
 
 from datetime import date, datetime, time, timezone
 
+try:  # FastAPI looks this name up in the module when it reads the endpoint's annotations
+    from starlette.requests import Request
+except ImportError:  # pragma: no cover  (the server extra is optional)
+    Request = None
+
 from .settings import ENGINE_VERSION
 from .chart import BirthInput
 from .kundli import Kundli, compute_kundli
@@ -23,6 +28,7 @@ from .milan import ashtakoota
 from .nakshatra import NAKSHATRAS
 from .panchang import compute_panchang
 from .rashifal import aaj_ka_rashifal
+from .samvad import NAKSHATRA_HI, QuestionLimit, answer
 
 GRAHA_ORDER = ["sun", "moon", "mars", "mercury", "jupiter", "venus", "saturn", "rahu", "ketu"]
 
@@ -42,9 +48,6 @@ MOOD = {"supportive": {"en": "Hopeful", "hi": "आशावान"}, "mixed": {"
         "needs_care": {"en": "Careful", "hi": "सावधान"}}
 TARA_HI = {"janma": "जन्म", "sampat": "संपत्", "vipat": "विपत्", "kshema": "क्षेम", "pratyak": "प्रत्यक्",
            "sadhana": "साधना", "naidhana": "नैधन", "mitra": "मित्र", "parama_mitra": "परम मित्र"}
-NAKSHATRA_HI = ["अश्विनी", "भरणी", "कृत्तिका", "रोहिणी", "मृगशिरा", "आर्द्रा", "पुनर्वसु", "पुष्य", "आश्लेषा", "मघा",
-                "पूर्वा फाल्गुनी", "उत्तरा फाल्गुनी", "हस्त", "चित्रा", "स्वाती", "विशाखा", "अनुराधा", "ज्येष्ठा", "मूल",
-                "पूर्वाषाढ़ा", "उत्तराषाढ़ा", "श्रवण", "धनिष्ठा", "शतभिषा", "पूर्वा भाद्रपद", "उत्तरा भाद्रपद", "रेवती"]
 
 
 class InputError(ValueError):
@@ -184,6 +187,18 @@ def milan_json(a: dict, b: dict) -> dict:
     }
 
 
+def client_address(forwarded: str | None, peer: str | None) -> str:
+    """The caller's address. Only Caddy reaches nginx, and it writes the last X-Forwarded-For entry."""
+    last = (forwarded or "").split(",")[-1].strip()
+    return last or peer or "unknown"
+
+
+def samvad_json(profile: dict, question: str, lang: str, history: list, recent: list, address: str, client=None) -> dict:
+    bi, known = birth_input(profile)
+    return answer(question, bi, known, lang=lang, relation=str(profile.get("relation", "self")), history=history,
+                  recent_verse_ids=recent, address=address, client=client)
+
+
 def create_app():
     from fastapi import Body, FastAPI, HTTPException
 
@@ -219,6 +234,16 @@ def create_app():
     @api.post("/api/milan")
     def milan(a: dict = Body(...), b: dict = Body(...)):
         return guard(milan_json, a, b)
+
+    # A plain (not async) function: FastAPI runs it in a thread, so a slow answer does not hold up other requests.
+    @api.post("/api/samvad")
+    def samvad(request: Request, profile: dict = Body(...), question: str = Body(...), lang: str = Body(default="en"),
+               history: list[dict] = Body(default=[]), recentVerseIds: list[str] = Body(default=[])):
+        address = client_address(request.headers.get("x-forwarded-for"), request.client.host if request.client else None)
+        try:
+            return guard(samvad_json, profile, question, lang, history, recentVerseIds, address)
+        except QuestionLimit as e:
+            raise HTTPException(status_code=429, detail="too many questions for now") from e
 
     @api.post("/api/calc/{slug}")
     def calc(slug: str, profile: dict = Body(...), partner: dict | None = Body(default=None)):

@@ -6,7 +6,7 @@
  */
 import { ENGINE_URL } from '@/config/features';
 import { findVerse } from '@/data/verses';
-import type { Chart, DailyGuidance, MilanResult, Panchang, Profile, Rashifal } from '@/domain/types';
+import type { Chart, DailyGuidance, Language, MilanResult, Panchang, Profile, Rashifal, SamvadAnswer, SamvadEntry } from '@/domain/types';
 
 export interface EngineToday {
   chart: Chart;
@@ -91,4 +91,48 @@ export async function fetchCalc(
   if (slug === 'numerology' ? !profile.birth.date : !canCalculate(profile)) return null;
   if (slug === 'kundli-milan' && !canCalculate(partner)) return null;
   return post<CalcResult>(`/calc/${encodeURIComponent(slug)}`, { profile, partner }, base, fetcher);
+}
+
+/** Claude writes the answer and may be asked twice, so Samvad waits longer than the calculations. */
+const SAMVAD_TIMEOUT_MS = 140_000;
+
+export type SamvadResult = { ok: true; answer: SamvadAnswer } | { ok: false; reason: 'limit' | 'failed' };
+
+/** Asks one question. Unlike the calls above, a failure is reported: a sample answer must never stand in for a real one. */
+export async function askSamvad(
+  input: { profile: Profile; question: string; lang: Language; earlier: SamvadEntry[] },
+  base: string = ENGINE_URL, fetcher: typeof fetch = fetch,
+): Promise<SamvadResult> {
+  const { profile, question, lang, earlier } = input;
+  if (!engineEnabled(base) || !canCalculate(profile)) return { ok: false, reason: 'failed' };
+  const answered = earlier.filter((e) => e.answer.kind === 'answer'); // newest first
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), SAMVAD_TIMEOUT_MS);
+  try {
+    const res = await fetcher(`${base}/samvad`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        // Only what the calculation needs: the name stays on the device.
+        profile: { id: profile.id, relation: profile.relation, birth: profile.birth },
+        question,
+        lang,
+        history: answered.slice(0, 3).reverse().map((e) => ({ question: e.question, headline: e.answer.headline })),
+        recentVerseIds: answered.slice(0, 5).flatMap((e) => [e.answer.gita?.id, e.answer.ramayana?.id]).filter(Boolean),
+      }),
+      signal: ctrl.signal,
+    });
+    if (res.status === 429) return { ok: false, reason: 'limit' };
+    if (!res.ok) return { ok: false, reason: 'failed' };
+    const answer = (await res.json()) as SamvadAnswer;
+    // Never show an answer whose verses the app's library does not hold.
+    if (answer.kind === 'answer' && !(answer.gita && findVerse(answer.gita.id) && answer.ramayana && findVerse(answer.ramayana.id))) {
+      return { ok: false, reason: 'failed' };
+    }
+    return { ok: true, answer };
+  } catch {
+    return { ok: false, reason: 'failed' };
+  } finally {
+    clearTimeout(timer);
+  }
 }

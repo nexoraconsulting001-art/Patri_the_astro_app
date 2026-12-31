@@ -113,6 +113,9 @@ jobs:
           curl -fsS -X POST http://127.0.0.1:8160/api/today -H 'Content-Type: application/json' \
             -d '{"profile":{"id":"ci","birth":{"date":"1990-05-17","time":"10:00","timeUnknown":false,"lat":28.61,"lon":77.21,"timeZone":"Asia/Kolkata","place":"New Delhi"}},"day":"2026-12-23"}' \
             | grep -q '"isSample":false'
+          curl -fsS -X POST http://127.0.0.1:8160/api/samvad -H 'Content-Type: application/json' \
+            -d '{"profile":{"id":"ci","birth":{"date":"1990-05-17","time":"10:00","timeUnknown":false,"lat":28.61,"lon":77.21,"timeZone":"Asia/Kolkata","place":"New Delhi"}},"question":"Will I find a better job?","lang":"en"}' \
+            | grep -q '"source":"template"'
           docker compose -p patri ps
       - name: Stop (never down or prune)
         if: always()

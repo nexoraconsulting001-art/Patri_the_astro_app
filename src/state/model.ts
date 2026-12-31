@@ -91,6 +91,7 @@ export function reducer(state: AppState, action: Action): AppState {
       return state.bank ? { ...state, bank: applyWeeklyTrim(state.bank, action.now) } : state;
     case 'samvadAnswered': {
       if (!state.bank) return state;
+      if (!action.entry.answer.charge) return { ...state, history: [action.entry, ...state.history] };
       const r = spendQuestion(state.bank, action.now);
       if (!r.ok) return { ...state, bank: r.bank };
       return { ...state, bank: r.bank, history: [action.entry, ...state.history] };
@@ -158,18 +159,24 @@ export function loggedGuidance(state: AppState, profileId: string, day: string):
 
 const RENAMED_VERSES: Record<string, string> = { 'ramayana-ayodhya-dharma': 'ramayana-2-19-20' };
 
+/** Samvad entries saved before real answers were samples in another shape; the chat cannot show them. */
+function readableHistory(history: unknown[] | undefined): SamvadEntry[] {
+  return (history ?? []).filter((h): h is SamvadEntry => {
+    const a = (h as SamvadEntry | null)?.answer;
+    return !!a && typeof a === 'object' && typeof a.kind === 'string' && Array.isArray(a.followUps);
+  });
+}
+
 /**
- * Brings a stored state from an older version up to date. Version 1 kept Ask
- * answers as plain text, which the Samvad screen cannot show, so those are dropped.
+ * Brings a stored state from an older version up to date. Answers the
+ * Samvad screen cannot show are dropped.
  */
 export function migrate(raw: unknown): AppState | null {
   if (!raw || typeof raw !== 'object') return null;
   const s = raw as Partial<AppState> & { version?: number; history?: unknown[] };
-  if (s.version === 2) return { ...initialState, ...s } as AppState;
+  const history = readableHistory(s.history);
+  if (s.version === 2) return { ...initialState, ...s, history } as AppState;
   if (s.version !== 1) return null;
-  const history = (s.history ?? []).filter(
-    (h): h is SamvadEntry => !!h && typeof h === 'object' && typeof (h as { answer?: unknown }).answer === 'object',
-  );
   const savedVerses = (s.savedVerses ?? []).map((v) => ({ ...v, verseId: RENAMED_VERSES[v.verseId] ?? v.verseId }));
   return { ...initialState, ...s, version: 2, history, savedVerses, guidanceLog: [] } as AppState;
 }
