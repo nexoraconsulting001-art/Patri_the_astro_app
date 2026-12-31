@@ -11,10 +11,24 @@ services:
       args:
         EXPO_PUBLIC_ENABLE_PHONE_OTP: ${EXPO_PUBLIC_ENABLE_PHONE_OTP:-false}
         EXPO_PUBLIC_ENABLE_APPLE_SIGNIN: ${EXPO_PUBLIC_ENABLE_APPLE_SIGNIN:-false}
+        # The web app calls the engine through nginx on the same origin.
+        EXPO_PUBLIC_ENGINE_URL: ${EXPO_PUBLIC_ENGINE_URL:-/api}
     image: patri-web:${PATRI_IMAGE_TAG:-latest}
+    depends_on:
+      - engine
     restart: unless-stopped
     ports:
       - "127.0.0.1:${PATRI_PORT:-8160}:80"
+    env_file:
+      - path: .env
+        required: false
+
+  # Calculation engine API. No published port: only nginx in "web" reaches it.
+  # Secrets such as ANTHROPIC_API_KEY go in the server's .env, never in the repo.
+  engine:
+    build: ./engine
+    image: patri-engine:${PATRI_IMAGE_TAG:-latest}
+    restart: unless-stopped
     env_file:
       - path: .env
         required: false

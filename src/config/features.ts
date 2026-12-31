@@ -36,6 +36,13 @@ export function getFeatureFlags(): FeatureFlags {
 export const APP_NAME = 'Patri';
 
 /**
+ * Where the calculation engine's API lives, e.g. "/api" on the web build that
+ * nginx serves next to the engine, or a full https URL for the phone apps.
+ * Empty (the default) keeps the placeholder sample data, as in CI.
+ */
+export const ENGINE_URL: string = (process.env.EXPO_PUBLIC_ENGINE_URL ?? '').replace(/\/$/, '');
+
+/**
  * Phase 1 sample build: the verse library holds only placeholder entries that
  * await the automated text and meaning check, so pending entries are shown under the sample mark.
  * Set to false before launch: then only approved verses are served (P4-14).

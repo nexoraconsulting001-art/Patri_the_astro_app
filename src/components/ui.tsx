@@ -90,8 +90,9 @@ export function Card({ children, style, testID }: { children: React.ReactNode; s
 }
 
 /** Shown on every screen or card that uses placeholder data (test P1-14). */
-export function SampleMark() {
+export function SampleMark({ show = true }: { show?: boolean } = {}) {
   const { t } = useStore();
+  if (!show) return null;
   return (
     <View style={styles.sample} testID="sample-data-mark" accessibilityLabel={t('sample.mark')}>
       <Text style={styles.sampleText}>{t('sample.mark')}</Text>

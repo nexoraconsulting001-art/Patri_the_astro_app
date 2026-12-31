@@ -19,7 +19,7 @@ import { colors, fonts, radius, shadow } from '@/theme';
 export default function Today() {
   const { state, dispatch, t } = useStore();
   const router = useRouter();
-  const { profile, chart, day, now, findings, guidance } = useDailyGuidance();
+  const { profile, chart, day, now, findings, guidance, live, basis } = useDailyGuidance();
 
   // Viewing Aaj ka Rashifal earns at most one question per IST day (tests P1-08, P1-09).
   useFocusEffect(
@@ -30,8 +30,8 @@ export default function Today() {
 
   if (!profile || !chart || !guidance) return null;
   const lang = state.language;
-  const rashifal = services.calculation.rashifal(chart.rashi, day);
-  const panchang = services.calculation.panchang(day, profile.birth.place);
+  const rashifal = live?.rashifal ?? services.calculation.rashifal(chart.rashi, day);
+  const panchang = live?.panchang ?? services.calculation.panchang(day, profile.birth.place);
   const rashi = RASHI[chart.rashi];
   const dateLabel = new Date(now).toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
   const notice = state.lastTodayNotice;
@@ -41,7 +41,7 @@ export default function Today() {
 
   return (
     <Screen testID="screen-today">
-      <SampleMark />
+      <SampleMark show={!live} />
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
         <View style={{ flex: 1 }}>
           <Body muted style={{ fontSize: 13 }} testID="today-date">{dateLabel}</Body>
@@ -83,12 +83,12 @@ export default function Today() {
         </View>
         <Text style={{ fontFamily: fonts.bodyBold, fontSize: 16, lineHeight: 24, color: colors.ink, marginVertical: 10 }}>{pick(lang, rashifal.text)}</Text>
         <Row>
-          <Pill label={`${t('today.luckyColour')}: ${pick(lang, rashifal.luckyColour)}`} />
-          <Pill label={`${t('today.luckyNo')}: ${rashifal.luckyNumber}`} />
+          {rashifal.luckyColour ? <Pill label={`${t('today.luckyColour')}: ${pick(lang, rashifal.luckyColour)}`} /> : null}
+          {rashifal.luckyNumber ? <Pill label={`${t('today.luckyNo')}: ${rashifal.luckyNumber}`} /> : null}
           <Pill green label={`${t('today.mood')}: ${pick(lang, rashifal.mood)}`} />
         </Row>
         <Body muted style={{ fontSize: 12, lineHeight: 18, marginTop: 10 }} testID="today-basis">
-          {t('today.basis')} {findings.map((f) => f.text[lang]).join('; ')}
+          {t('today.basis')} {basis ? (lang === 'hi' ? pick(lang, rashifal.why) : basis.join(' ')) : findings.map((f) => f.text[lang]).join('; ')}
         </Body>
       </Card>
 
@@ -111,7 +111,7 @@ export default function Today() {
             testID="sankalp-take"
             variant={sankalp?.done ? 'secondary' : 'primary'}
             label={sankalp?.done ? `✓ ${t('guide.sankalpDone')}` : `+  ${t('guide.sankalp')}`}
-            onPress={() => dispatch({ type: 'setSankalp', text: marg, done: !sankalp?.done, now: Date.now() })}
+            onPress={() => dispatch({ type: 'setSankalp', text: guidance.sankalp ? pick(lang, guidance.sankalp) : marg, done: !sankalp?.done, now: Date.now() })}
           />
         </View>
         <Pressable

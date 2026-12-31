@@ -25,7 +25,7 @@ export default function Kundli() {
 
   return (
     <Screen testID="screen-kundli">
-      <SampleMark />
+      <SampleMark show={chart.isSample} />
       <Title>{t('kundli.title')}</Title>
       <ProfileSwitcher />
       <Body testID="kundli-profile-name" style={{ fontFamily: fonts.bodyBold, marginBottom: 8 }}>
