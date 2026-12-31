@@ -30,9 +30,9 @@ GitHub Actions runs all of this on every push; see `.github/workflows/ci.yml`. D
 | `src/app/` | Screens and navigation (Expo Router). `(app)/` needs sign-in; `(app)/(tabs)/` is the bottom bar. |
 | `src/domain/` | Data models and real rules that need nothing external: question bank, validation, pricing, IST dates. |
 | `src/services/` | Service interfaces and the Phase 1 placeholders. Each later phase swaps one in `src/services/index.ts`. |
-| `src/state/` | App state (reducer) saved on the device. Moves to the database in Phase 3. |
+| `src/state/` | App state. With accounts on, the server keeps it (`engine/patri_engine/accounts/`); otherwise it stays on the device. |
 | `src/i18n/` | English and Hindi text. Sanskrit verses are never translated. |
-| `src/config/features.ts` | Switches: `EXPO_PUBLIC_ENABLE_PHONE_OTP`, `EXPO_PUBLIC_ENABLE_APPLE_SIGNIN` (both off). |
+| `src/config/features.ts` | Switches: `EXPO_PUBLIC_ACCOUNTS`, `EXPO_PUBLIC_ENABLE_PHONE_OTP`, `EXPO_PUBLIC_ENABLE_APPLE_SIGNIN` (all off by default). |
 | `e2e/` | Playwright tests for P1-01 to P1-14. |
 | `deploy/`, `Dockerfile`, `docker-compose.yml` | Web deploy for personal-vm (project `patri`, port 8160). |
 

@@ -17,7 +17,7 @@ from patri_engine.lagna import ascendant_tropical
 from patri_engine.positions import tropical_longitude, true_node_tropical
 from patri_engine.zodiac import distance_to_sign_edge, sign_index
 
-from conftest import require_coverage
+from coverage_helper import require_coverage
 
 REF = json.loads((Path(__file__).parent / "reference" / "swisseph_reference.json").read_text())
 CASES = REF["cases"]

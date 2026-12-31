@@ -383,4 +383,15 @@ test.describe('Approved design: Ram and Krishna guidance', () => {
     for (const secret of ['Ananya', 'Pune', '1995', '06:45', 'dasha']) expect(card).not.toContain(secret);
     await expect(byId(page, 'share-whatsapp')).toBeVisible();
   });
+
+  test('the public About and Privacy pages open without sign-in and link to each other', async ({ page }) => {
+    await page.goto('/about.html');
+    await expect(page.getByRole('heading', { name: 'Patri', exact: true })).toBeVisible();
+    await page.locator('footer').getByRole('link', { name: 'Privacy policy' }).click();
+    await expect(page).toHaveURL(/\/privacy\.html$/);
+    await expect(page.getByRole('heading', { name: 'Privacy policy' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'admin@zigalab.com' })).toHaveAttribute('href', 'mailto:admin@zigalab.com');
+    await page.getByRole('link', { name: 'About Patri' }).click();
+    await expect(page).toHaveURL(/\/about\.html$/);
+  });
 });

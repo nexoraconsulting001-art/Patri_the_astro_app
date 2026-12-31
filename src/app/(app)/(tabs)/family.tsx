@@ -38,7 +38,16 @@ export default function Family() {
               <ChartLine p={p} hi={hi} />
               {active ? <Text style={{ fontFamily: fonts.bodyBold, color: colors.maroon, fontSize: 12, marginTop: 2 }} testID="family-active-mark">{t('family.active')}</Text> : null}
             </View>
-            <Text style={{ fontSize: 22, color: colors.inkSoft }} accessibilityElementsHidden>›</Text>
+            <Pressable
+              onPress={() => router.push({ pathname: '/family-edit/[id]', params: { id: p.id } })}
+              testID={`family-edit-${p.name}`}
+              accessibilityRole="button"
+              accessibilityLabel={`${t('family.edit')}: ${p.name}`}
+              hitSlop={8}
+              style={{ minHeight: 44, minWidth: 44, alignItems: 'center', justifyContent: 'center' }}
+            >
+              <Text style={{ fontFamily: fonts.bodyBold, fontSize: 14, color: colors.maroon }}>{t('family.edit')}</Text>
+            </Pressable>
           </Pressable>
         );
       })}

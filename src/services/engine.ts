@@ -96,14 +96,14 @@ export async function fetchCalc(
 /** Claude writes the answer and may be asked twice, so Samvad waits longer than the calculations. */
 const SAMVAD_TIMEOUT_MS = 140_000;
 
-export type SamvadResult = { ok: true; answer: SamvadAnswer } | { ok: false; reason: 'limit' | 'failed' };
+export type SamvadResult = { ok: true; answer: SamvadAnswer } | { ok: false; reason: 'limit' | 'empty' | 'signedOut' | 'failed' };
 
 /** Asks one question. Unlike the calls above, a failure is reported: a sample answer must never stand in for a real one. */
 export async function askSamvad(
-  input: { profile: Profile; question: string; lang: Language; earlier: SamvadEntry[] },
+  input: { requestId: string; profile: Profile; question: string; lang: Language; earlier: SamvadEntry[] },
   base: string = ENGINE_URL, fetcher: typeof fetch = fetch,
 ): Promise<SamvadResult> {
-  const { profile, question, lang, earlier } = input;
+  const { requestId, profile, question, lang, earlier } = input;
   if (!engineEnabled(base) || !canCalculate(profile)) return { ok: false, reason: 'failed' };
   const answered = earlier.filter((e) => e.answer.kind === 'answer'); // newest first
   const ctrl = new AbortController();
@@ -117,12 +117,15 @@ export async function askSamvad(
         profile: { id: profile.id, relation: profile.relation, birth: profile.birth },
         question,
         lang,
+        requestId, // with accounts on, the same id is charged at most once
         history: answered.slice(0, 3).reverse().map((e) => ({ question: e.question, headline: e.answer.headline })),
         recentVerseIds: answered.slice(0, 5).flatMap((e) => [e.answer.gita?.id, e.answer.ramayana?.id]).filter(Boolean),
       }),
       signal: ctrl.signal,
     });
     if (res.status === 429) return { ok: false, reason: 'limit' };
+    if (res.status === 402) return { ok: false, reason: 'empty' };
+    if (res.status === 401) return { ok: false, reason: 'signedOut' };
     if (!res.ok) return { ok: false, reason: 'failed' };
     const answer = (await res.json()) as SamvadAnswer;
     // Never show an answer whose verses the app's library does not hold.

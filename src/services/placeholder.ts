@@ -258,7 +258,7 @@ export const placeholderExplanation: ExplanationService = {
   },
 };
 
-/** Stand-in sign-in: returns a fixed test user. Phase 3 replaces it with real Google sign-in. */
+/** Stand-in sign-in for builds without accounts: returns a fixed test user. */
 export const placeholderAuth: AuthService = {
   async signIn(provider): Promise<User> {
     return {

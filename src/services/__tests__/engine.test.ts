@@ -75,7 +75,7 @@ describe('askSamvad', () => {
 
   it('sends the last three turns oldest first, and no name', async () => {
     const { f, sent } = respond(200, answer);
-    const r = await askSamvad({ profile, question: 'Next?', lang: 'hi', earlier: [entry(4), entry(3), entry(2), entry(1)] }, '/api', f);
+    const r = await askSamvad({ requestId: 'q-1', profile, question: 'Next?', lang: 'hi', earlier: [entry(4), entry(3), entry(2), entry(1)] }, '/api', f);
     expect(r).toEqual({ ok: true, answer });
     expect(sent[0].url).toBe('/api/samvad');
     expect(sent[0].body.history).toEqual([{ question: 'Q2', headline: 'H2' }, { question: 'Q3', headline: 'H3' }, { question: 'Q4', headline: 'H4' }]);
@@ -83,8 +83,10 @@ describe('askSamvad', () => {
   });
 
   it('says why there is no answer, and never shows a verse the library does not hold', async () => {
-    const ask = (status: number, body: unknown) => askSamvad({ profile, question: 'Q', lang: 'en', earlier: [] }, '/api', respond(status, body).f);
+    const ask = (status: number, body: unknown) => askSamvad({ requestId: 'q-1', profile, question: 'Q', lang: 'en', earlier: [] }, '/api', respond(status, body).f);
     expect(await ask(429, {})).toEqual({ ok: false, reason: 'limit' });
+    expect(await ask(402, {})).toEqual({ ok: false, reason: 'empty' });
+    expect(await ask(401, {})).toEqual({ ok: false, reason: 'signedOut' });
     expect(await ask(500, {})).toEqual({ ok: false, reason: 'failed' });
     expect(await ask(200, { ...answer, gita: { id: 'gita.99.1', why: '' } })).toEqual({ ok: false, reason: 'failed' });
   });

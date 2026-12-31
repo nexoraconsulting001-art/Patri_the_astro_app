@@ -43,6 +43,13 @@ export const APP_NAME = 'Patri';
 export const ENGINE_URL: string = (process.env.EXPO_PUBLIC_ENGINE_URL ?? '').replace(/\/$/, '');
 
 /**
+ * Real sign-in and saved accounts (EXPO_PUBLIC_ACCOUNTS=true). Needs the engine
+ * API with a database, on the same address as the website. Off: the stand-in
+ * sign-in, with everything kept on the device.
+ */
+export const ACCOUNTS_ON: boolean = isOn(process.env.EXPO_PUBLIC_ACCOUNTS) && ENGINE_URL.length > 0;
+
+/**
  * Phase 1 sample build: the verse library holds only placeholder entries that
  * await the automated text and meaning check, so pending entries are shown under the sample mark.
  * Set to false before launch: then only approved verses are served (P4-14).

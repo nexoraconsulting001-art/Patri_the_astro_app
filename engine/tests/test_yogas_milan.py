@@ -163,3 +163,19 @@ def test_varna_direction():
 def test_result_flags_unverified_tables():
     r = ashtakoota(5.0, 200.0)
     assert r.unverified and "vashya" in r.unverified
+
+
+def test_tables_match_drik_panchang_where_checked():
+    import json
+    from pathlib import Path
+    from patri_engine.milan import GANA, VASHYA, YONI_ANIMALS
+    ref = json.loads((Path(__file__).parent / "reference" / "drik_milan.json").read_text())
+    vg = {"Chatushpada": 0, "Manava": 1, "Jalachara": 2, "Vanachara": 3, "Keet": 4}
+    an = {a.title(): i for i, a in enumerate(YONI_ANIMALS)} | {"Hare": YONI_ANIMALS.index("deer")}
+    gg = {"Deva": 0, "Manava": 1, "Rakshasa": 2}
+    for s, boy, girl in ref["vashya"]:
+        assert VASHYA[vg[girl]][vg[boy]] == s, (boy, girl)
+    for s, boy, girl in ref["yoni"]:
+        assert YONI[an[girl]][an[boy]] == s, (boy, girl)
+    for s, boy, girl in ref["gana"]:
+        assert GANA[gg[girl]][gg[boy]] == s, (boy, girl)

@@ -1,8 +1,8 @@
 import { Link, useRouter, type Href } from 'expo-router';
-import React from 'react';
+import React, { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { LanguageToggle } from '@/components/LanguageToggle';
-import { Avatar, Body, Button, Screen, Section } from '@/components/ui';
+import { Avatar, Body, Button, Screen, Section, styles } from '@/components/ui';
 import { CALCULATORS } from '@/data/catalog';
 import { pick } from '@/i18n';
 import { services } from '@/services';
@@ -12,7 +12,9 @@ import { colors, fonts } from '@/theme';
 export default function Menu() {
   const { state, dispatch, t } = useStore();
   const router = useRouter();
-  const user = state.user!;
+  const [failed, setFailed] = useState(false);
+  const user = state.user;
+  if (!user) return null; // signing out: the layout is about to redirect
   return (
     <Screen testID="screen-menu">
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14, marginBottom: 14 }}>
@@ -51,11 +53,18 @@ export default function Menu() {
         label={t('menu.signOut')}
         testID="sign-out"
         onPress={async () => {
-          await services.auth.signOut();
-          dispatch({ type: 'signOut' });
+          setFailed(false);
+          try {
+            await services.auth.signOut();
+          } catch {
+            setFailed(true); // still signed in on the server, so do not pretend otherwise
+            return;
+          }
+          await dispatch({ type: 'signOut' });
           router.replace('/sign-in');
         }}
       />
+      {failed ? <Text style={styles.error} testID="sign-out-error" accessibilityLiveRegion="polite">{t('account.signOutFailed')}</Text> : null}
     </Screen>
   );
 }

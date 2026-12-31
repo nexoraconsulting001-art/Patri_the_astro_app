@@ -13,22 +13,47 @@ services:
         EXPO_PUBLIC_ENABLE_APPLE_SIGNIN: ${EXPO_PUBLIC_ENABLE_APPLE_SIGNIN:-false}
         # The web app calls the engine through nginx on the same origin.
         EXPO_PUBLIC_ENGINE_URL: ${EXPO_PUBLIC_ENGINE_URL:-/api}
+        # Real sign-in and saved accounts. Turn on together with DATABASE_URL below.
+        EXPO_PUBLIC_ACCOUNTS: ${EXPO_PUBLIC_ACCOUNTS:-false}
     image: patri-web:${PATRI_IMAGE_TAG:-latest}
     depends_on:
       - engine
     restart: unless-stopped
     ports:
       - "127.0.0.1:${PATRI_PORT:-8160}:80"
-    env_file:
-      - path: .env
-        required: false
 
   # Calculation engine API. No published port: only nginx in "web" reaches it.
   # Secrets such as ANTHROPIC_API_KEY go in the server's .env, never in the repo.
   engine:
     build: ./engine
     image: patri-engine:${PATRI_IMAGE_TAG:-latest}
+    depends_on:
+      db:
+        condition: service_healthy
+        required: false  # not started when the database is hosted elsewhere
     restart: unless-stopped
     env_file:
       - path: .env
         required: false
+
+  # Accounts database. Starts only with COMPOSE_PROFILES=db in .env; for a hosted
+  # Postgres (e.g. Supabase) leave that out and point DATABASE_URL at it instead.
+  # No published port: only the engine reaches it.
+  db:
+    image: postgres:17-alpine
+    profiles: [db]
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: patri
+      POSTGRES_DB: patri
+      POSTGRES_PASSWORD: ${PATRI_DB_PASSWORD:-}
+    volumes:
+      - patri-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "patri", "-d", "patri"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  patri-db:

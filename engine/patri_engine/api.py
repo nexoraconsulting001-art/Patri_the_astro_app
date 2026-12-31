@@ -28,7 +28,7 @@ from .milan import ashtakoota
 from .nakshatra import NAKSHATRAS
 from .panchang import compute_panchang
 from .rashifal import aaj_ka_rashifal
-from .samvad import NAKSHATRA_HI, QuestionLimit, answer
+from .samvad import CARE, NAKSHATRA_HI, QuestionLimit, answer
 
 GRAHA_ORDER = ["sun", "moon", "mars", "mercury", "jupiter", "venus", "saturn", "rahu", "ketu"]
 
@@ -179,10 +179,42 @@ def samvad_json(profile: dict, question: str, lang: str, history: list, recent: 
                   recent_verse_ids=recent, address=address, client=client)
 
 
+def samvad_for_user(user_id, profile_id: str, request_id: str, question: str, lang: str, history: list, recent: list,
+                    address: str, client=None) -> dict:
+    """Samvad for a signed-in user: their saved birth details, and one credit unless the reply is free.
+
+    Raises LookupError when the profile is not theirs, and NoQuestionsLeft or AlreadyAsked.
+    """
+    from .accounts import charge_question, get_profile
+
+    profile = get_profile(user_id, profile_id)
+    if profile is None:
+        raise LookupError("no such profile")
+    with charge_question(user_id, request_id) as charge:
+        reply = samvad_json(profile, question, lang, history, recent, address, client)
+        if reply["kind"] != "care":  # what someone writes in a crisis is never stored
+            charge.save(profile["id"], question.strip(), reply, free=not reply["charge"])
+    return reply
+
+
 def create_app():
+    from contextlib import asynccontextmanager
+
     from fastapi import Body, FastAPI, HTTPException
 
-    api = FastAPI(title="Patri engine", version=ENGINE_VERSION)
+    from .accounts import AlreadyAsked, NoQuestionsLeft, accounts_enabled, db, require_user, saved_answer
+    from .accounts.routes import router as accounts_router
+
+    @asynccontextmanager
+    async def lifespan(_app):
+        if accounts_enabled():
+            db.migrate()
+        yield
+        db.close_pool()
+
+    api = FastAPI(title="Patri engine", version=ENGINE_VERSION, lifespan=lifespan)
+    if accounts_enabled():
+        api.include_router(accounts_router)
 
     def guard(fn, *args):
         try:
@@ -194,7 +226,7 @@ def create_app():
 
     @api.get("/api/health")
     def health():
-        return {"ok": True, "engine": ENGINE_VERSION}
+        return {"ok": True, "engine": ENGINE_VERSION, "accounts": accounts_enabled()}
 
     @api.post("/api/chart")
     def chart(profile: dict = Body(..., embed=True)):
@@ -218,10 +250,25 @@ def create_app():
     # A plain (not async) function: FastAPI runs it in a thread, so a slow answer does not hold up other requests.
     @api.post("/api/samvad")
     def samvad(request: Request, profile: dict = Body(...), question: str = Body(...), lang: str = Body(default="en"),
-               history: list[dict] = Body(default=[]), recentVerseIds: list[str] = Body(default=[])):
+               history: list[dict] = Body(default=[]), recentVerseIds: list[str] = Body(default=[]),
+               requestId: str = Body(default="", pattern=r"^[A-Za-z0-9_-]{0,64}$")):
+        # A message about self-harm is answered before sign-in, credits and limits, and is not stored.
+        user = require_user(request) if accounts_enabled() and not CARE.search(question) else None
+        if user and not requestId:
+            raise HTTPException(status_code=422, detail="requestId is missing")
         address = client_address(request.headers.get("x-forwarded-for"), request.client.host if request.client else None)
         try:
+            if user:
+                return guard(samvad_for_user, user, str(profile.get("id", "")), requestId, question, lang, history, recentVerseIds, address)
             return guard(samvad_json, profile, question, lang, history, recentVerseIds, address)
+        except LookupError as e:
+            raise HTTPException(status_code=404, detail="no such profile") from e
+        except NoQuestionsLeft as e:
+            raise HTTPException(status_code=402, detail="no questions left") from e
+        except AlreadyAsked as e:  # a retry after a lost reply gets the answer already paid for
+            if (saved := saved_answer(user, requestId)) is not None:
+                return saved
+            raise HTTPException(status_code=409, detail="this question was already sent") from e
         except QuestionLimit as e:
             raise HTTPException(status_code=429, detail="too many questions for now") from e
 
