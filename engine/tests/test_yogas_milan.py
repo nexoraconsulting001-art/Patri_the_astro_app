@@ -115,10 +115,12 @@ def test_tables_are_consistent():
     for i in range(14):
         assert YONI[i][i] == 4
         for j in range(14):
-            assert YONI[i][j] == YONI[j][i]
+            # Symmetric except elephant-buffalo and deer-buffalo, as in the published table.
+            if {i, j} not in ({1, 8}, {10, 8}):
+                assert YONI[i][j] == YONI[j][i], (i, j)
     # Sworn enemies score 0.
     for a, b in [(0, 8), (1, 13), (2, 11), (3, 12), (4, 10), (5, 6), (7, 9)]:
-        assert YONI[a][b] == 0
+        assert YONI[a][b] == 0 and YONI[b][a] == 0
 
 
 def test_vashya_half_signs():

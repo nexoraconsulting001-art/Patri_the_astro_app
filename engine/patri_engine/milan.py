@@ -9,9 +9,12 @@ Tables that differ between published sources follow Drik Panchang, the
 reference chosen for Patri. They were checked on 2026-12-28 by running made-up
 couples through Drik's Kundali Match (tests/reference/drik_milan.json):
 - gana: all nine cells checked;
-- vashya and yoni: the checked cells use Drik's scores; the rest still follow
-  the North Indian tables published by saravali.de and stay UNVERIFIED until
-  checked.
+- vashya: 16 of 25 cells checked. The full table follows the one published at
+  astrotathya.com, which agrees with all 16 (read with the groom as its row);
+- yoni: 28 pairs checked. The full table follows the one published at
+  vedicmatch.in, which agrees with all 28.
+Cells taken from those tables but not seen on Drik stay listed in UNVERIFIED.
+(Checked on 2026-12-31.)
 """
 
 from __future__ import annotations
@@ -22,8 +25,8 @@ from .dignity import SIGN_LORDS, relationship
 from .nakshatra import nakshatra_of
 from .zodiac import degree_in_sign, sign_index
 
-CONVENTION = "drik_panchang_partial_v2"
-UNVERIFIED = ["vashya", "yoni (scores 1-3)"]  # only the cells not yet checked against Drik
+CONVENTION = "drik_panchang_v3"
+UNVERIFIED = ["vashya", "yoni"]  # cells taken from a published table but not yet seen on Drik
 
 # 0 Brahmin, 1 Kshatriya, 2 Vaishya, 3 Shudra (water, fire, earth, air signs)
 VARNA_BY_SIGN = [1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3, 0]
@@ -48,34 +51,36 @@ def vashya_group(moon_lon: float) -> int:
     raise AssertionError(s)
 
 
-# VASHYA[bride][groom]; partly checked against Drik Panchang (see the module docstring).
+# VASHYA[bride][groom]; see the module docstring for where each cell comes from.
 VASHYA = [
     [2.0, 1.0, 1.0, 0.0, 1.0],
     [1.0, 2.0, 0.5, 0.0, 0.0],
     [1.0, 0.5, 2.0, 1.0, 1.0],
-    [0.0, 0.0, 2.0, 2.0, 0.0],
+    [0.0, 0.0, 1.0, 2.0, 0.0],
     [1.0, 1.0, 1.0, 0.0, 2.0],
 ]
 
 YONI_ANIMALS = ["horse", "elephant", "sheep", "serpent", "dog", "cat", "rat", "cow",
                 "buffalo", "tiger", "deer", "monkey", "mongoose", "lion"]
 YONI_BY_NAKSHATRA = [0, 1, 2, 3, 3, 4, 5, 2, 5, 6, 6, 7, 8, 9, 8, 9, 10, 10, 4, 11, 12, 11, 13, 0, 13, 7, 1]
-# Symmetric. 4 = same, 0 = sworn enemies; 1-3 partly checked against Drik Panchang.
+# YONI[bride][groom]. 4 = same, 0 = sworn enemies. From the published table at vedicmatch.in
+# (bride rows), which agrees with every yoni score checked on Drik Panchang. Not symmetric in
+# two pairs (elephant-buffalo, deer-buffalo); those cells are not checked on Drik.
 YONI = [
     [4, 2, 3, 1, 2, 3, 3, 3, 0, 1, 3, 2, 2, 1],
-    [2, 4, 2, 2, 2, 3, 2, 2, 3, 1, 2, 2, 2, 0],
-    [3, 2, 4, 2, 1, 2, 1, 3, 3, 1, 2, 0, 3, 1],
-    [1, 2, 2, 4, 2, 1, 1, 1, 1, 2, 2, 2, 0, 2],
-    [2, 2, 1, 2, 4, 2, 1, 2, 2, 1, 0, 2, 1, 1],
-    [3, 3, 2, 1, 2, 4, 0, 2, 2, 1, 3, 3, 2, 2],
-    [3, 2, 1, 1, 1, 0, 4, 2, 2, 2, 2, 2, 1, 2],
-    [3, 2, 3, 1, 2, 2, 2, 4, 3, 0, 3, 2, 2, 1],
-    [0, 3, 3, 1, 2, 2, 2, 3, 4, 1, 2, 2, 2, 1],
-    [1, 1, 1, 2, 1, 1, 2, 0, 1, 4, 1, 1, 2, 1],
-    [3, 2, 2, 2, 0, 3, 2, 3, 2, 1, 4, 2, 2, 1],
-    [2, 2, 0, 2, 2, 3, 2, 2, 2, 1, 2, 4, 3, 2],
-    [2, 2, 3, 0, 1, 2, 1, 2, 2, 2, 2, 3, 4, 2],
-    [1, 0, 1, 2, 1, 2, 2, 1, 1, 1, 1, 2, 2, 4],
+    [2, 4, 2, 2, 2, 3, 2, 2, 2, 1, 2, 2, 2, 0],
+    [3, 2, 4, 1, 2, 3, 2, 3, 3, 1, 3, 0, 3, 1],
+    [1, 2, 1, 4, 1, 1, 1, 1, 2, 2, 1, 1, 0, 2],
+    [2, 2, 2, 1, 4, 1, 1, 1, 2, 1, 0, 2, 1, 1],
+    [3, 3, 3, 1, 1, 4, 0, 2, 2, 2, 2, 2, 2, 2],
+    [3, 2, 2, 1, 1, 0, 4, 2, 2, 2, 2, 2, 2, 1],
+    [3, 2, 3, 1, 1, 2, 2, 4, 3, 0, 2, 2, 2, 1],
+    [0, 3, 3, 2, 2, 2, 2, 3, 4, 1, 2, 2, 2, 1],
+    [1, 1, 1, 2, 1, 2, 2, 0, 1, 4, 1, 1, 2, 2],
+    [3, 2, 3, 1, 0, 2, 2, 2, 3, 1, 4, 2, 2, 1],
+    [2, 2, 0, 1, 2, 2, 2, 2, 2, 1, 2, 4, 2, 2],
+    [2, 2, 3, 0, 1, 2, 2, 2, 2, 2, 2, 2, 4, 2],
+    [1, 0, 1, 2, 1, 2, 1, 1, 1, 2, 1, 2, 2, 4],
 ]
 
 # 0 deva, 1 manushya, 2 rakshasa
